@@ -1,6 +1,6 @@
 {
- "updated": "30.11.2026 kl. 20:40",
- "note": "Bakteppe: Renteheving på Fed-møtet 08.–09.12 er fullt priset, og dollaren ligger nær 22-måneders topp. Bitcoin-ETF-ene hadde rekordstore uttak på $5,8 mrd. i november, og Strategy går ut av MSCI USA etter børsslutt 30.11.",
+ "updated": "30.11.2026 kl. 21:45",
+ "note": "Bakteppe: Renteheving på Fed-møtet 08.–09.12 er fullt priset, og dollaren ligger nær 22-måneders topp. Bitcoin-ETF-ene hadde rekordstore uttak på $5,8 mrd. i november; Strategy går ut av MSCI USA etter børsslutt 30.11. WSJ melder at SpaceX og Tesla nærmer seg en fusjon.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -324,17 +324,17 @@
    "nm": "SpaceX",
    "name": "SpaceX",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Ned ca. 8,6 % etter åpning onsdag 25.11 og ledet fallet i Dow, etter ca. 2,6 % ned tirsdag. Bredt teknologisalg og nye tollhevinger.",
+   "dir": "blandet",
+   "why": "Opp inntil 3 % 30.11 på WSJ-rapport om aksjefusjon med Tesla til ca. $3,4 bill.; bytteforholdet er uavklart. Fortsatt ned ca. 10 % siste måned.",
    "event": "Mulig fusjonskunngjøring med Tesla (desember)",
    "src": [
     {
-     "t": "Trading Economics 25.11",
-     "u": "https://tradingeconomics.com/united-states/stock-market/news/578299"
+     "t": "24/7 Wall St 30.11",
+     "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
     },
     {
-     "t": "NST/Reuters 13.11",
-     "u": "https://www.nst.com.my/amp/business/corporate/2026/11/1576644/spacex-tesla-merger-talks-progress"
+     "t": "PiQ 30.11",
+     "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
     }
    ]
   },
@@ -360,17 +360,17 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Stengte på $345,82 20.11, ned 23,1 % hittil i år. Fusjonssamtaler med SpaceX går videre; en avtale kan kunngjøres alt i desember, ifølge Bloomberg 12.11.",
+   "dir": "opp",
+   "why": "Opp inntil 4 % til ca. $413 30.11 etter WSJ-rapport om fusjon med SpaceX til ca. $3,4 bill., mulig innen nyttår. Investorer krever trolig ca. 20 % premie.",
    "event": "Generalforsamling 03.12",
    "src": [
     {
-     "t": "AAII 21.11",
-     "u": "https://www.aaii.com/investingideas/article/563690-why-tesla-inc8217s-tsla-stock-is-down-978"
+     "t": "24/7 Wall St 30.11",
+     "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
     },
     {
-     "t": "Interesting Engineering 13.11",
-     "u": "https://interestingengineering.com/culture/tesla-and-spacex-advance-merger-talks"
+     "t": "PiQ 30.11",
+     "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
     }
    ]
   },
