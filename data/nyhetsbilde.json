@@ -1,6 +1,6 @@
 {
- "updated": "27.11.2026 kl. 20:37",
- "note": "Bakteppe: Kjerne-PCE for oktober steg 3,3 % på årsbasis, og markedet priser nesten sikker renteheving på Fed-møtet 08.–09.12. New York-børsen er stengt etter forkortet handelsdag fredag 27.11; ingen vesentlige nye nyheter siden forrige oppdatering.",
+ "updated": "30.11.2026 kl. 15:55",
+ "note": "Bakteppe: Renteheving på Fed-møtet 08.–09.12 er fullt priset, og dollaren ligger nær 22-måneders topp. Strategy går ut av MSCI-indeksene etter børsslutt 30.11, og kryptomarkedet er svakt.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -24,17 +24,13 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Falt ca. 4,9 % til rundt $59 700 tirsdag 24.11, etter bunn ca. $55 300 i helgen. ETF-ene tapte $4,14 mrd. i november.",
-   "event": "Strategy ut av MSCI 30.11",
+   "dir": "ned",
+   "why": "Rundt $59 000 30.11. Strategy, med 851 305 BTC, går ut av MSCI-indeksene etter børsslutt 30.11; JPMorgan anslår ca. $2,8 mrd. i indeksuttak.",
+   "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "Yahoo Finance 24.11",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html"
-    },
-    {
-     "t": "KuCoin 23.11",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-23-2026"
+     "t": "CoinGape 30.11",
+     "u": "https://coingape.com/strategy-faces-msci-index-removal-today-what-happens-to-its-851305-bitcoin/"
     }
    ]
   },
@@ -42,17 +38,13 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $1 730 23.11, opp ca. 5 % siste døgn, men ned 5,2 % siste sju dager.",
+   "dir": "ned",
+   "why": "Rundt $1 640 30.11, ned ca. 3,4 % siste døgn i svakt kryptomarked.",
    "event": "Fed-møte 08.–09.12",
    "src": [
     {
-     "t": "CryptoTicker 23.11",
-     "u": "https://cryptoticker.io/en/crypto-news-gold-price-jumps-3-percent-bitcoin/"
-    },
-    {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+     "t": "CoinGape 30.11",
+     "u": "https://coingape.com/strategy-faces-msci-index-removal-today-what-happens-to-its-851305-bitcoin/"
     }
    ]
   },
@@ -60,13 +52,13 @@
    "nm": "Solana",
    "name": "Solana",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Ned bare 0,4 % siste sju dager til 23.11, langt bedre enn bitcoin (−5,7 %). Solana har fjernet «mainnet-beta»-merket.",
+   "dir": "ned",
+   "why": "Rundt $68 30.11, ned ca. 5,1 % siste døgn, mer enn bitcoin.",
    "event": "–",
    "src": [
     {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+     "t": "CoinGape 30.11",
+     "u": "https://coingape.com/strategy-faces-msci-index-removal-today-what-happens-to-its-851305-bitcoin/"
     }
    ]
   },
