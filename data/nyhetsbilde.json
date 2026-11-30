@@ -1,5 +1,5 @@
 {
- "updated": "30.11.2026 kl. 15:55",
+ "updated": "30.11.2026 kl. 16:41",
  "note": "Bakteppe: Renteheving på Fed-møtet 08.–09.12 er fullt priset, og dollaren ligger nær 22-måneders topp. Strategy går ut av MSCI-indeksene etter børsslutt 30.11, og kryptomarkedet er svakt.",
  "items": [
   {
@@ -322,15 +322,15 @@
    "grp": "stk",
    "dir": "ned",
    "why": "Ned ca. 8,6 % etter åpning onsdag 25.11 og ledet fallet i Dow, etter ca. 2,6 % ned tirsdag. Bredt teknologisalg og nye tollhevinger.",
-   "event": "–",
+   "event": "Mulig fusjonskunngjøring med Tesla (desember)",
    "src": [
     {
      "t": "Trading Economics 25.11",
      "u": "https://tradingeconomics.com/united-states/stock-market/news/578299"
     },
     {
-     "t": "Trading Economics 24.11",
-     "u": "https://tradingeconomics.com/united-states/stock-market/news/504530"
+     "t": "NST/Reuters 13.11",
+     "u": "https://www.nst.com.my/amp/business/corporate/2026/11/1576644/spacex-tesla-merger-talks-progress"
     }
    ]
   },
@@ -356,13 +356,17 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Stengte på $345,82 20.11, ned 7,64 % på dagen, 13,5 % i november og 23,1 % hittil i år.",
+   "dir": "blandet",
+   "why": "Stengte på $345,82 20.11, ned 23,1 % hittil i år. Fusjonssamtaler med SpaceX går videre; en avtale kan kunngjøres alt i desember, ifølge Bloomberg 12.11.",
    "event": "Generalforsamling 03.12",
    "src": [
     {
      "t": "AAII 21.11",
      "u": "https://www.aaii.com/investingideas/article/563690-why-tesla-inc8217s-tsla-stock-is-down-978"
+    },
+    {
+     "t": "Interesting Engineering 13.11",
+     "u": "https://interestingengineering.com/culture/tesla-and-spacex-advance-merger-talks"
     }
    ]
   },
