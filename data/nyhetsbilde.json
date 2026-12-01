@@ -1,22 +1,18 @@
 {
- "updated": "30.11.2026 kl. 21:45",
- "note": "Bakteppe: Renteheving på Fed-møtet 08.–09.12 er fullt priset, og dollaren ligger nær 22-måneders topp. Bitcoin-ETF-ene hadde rekordstore uttak på $5,8 mrd. i november; Strategy går ut av MSCI USA etter børsslutt 30.11. WSJ melder at SpaceX og Tesla nærmer seg en fusjon.",
+ "updated": "01.12.2026 kl. 15:45",
+ "note": "Bakteppe: Markedet priser minst 25 punkters renteheving på Fed-møtet 08.–09.12, og dollarindeksen er på 20-måneders topp. Bitcoin-ETF-ene tapte $1,64 mrd. uka til 27.11. Teknologi og AI-aksjer leder en forsiktig oppgang inn i desember; jobbtall fredag 04.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Falt under $3 500 onsdag 25.11, laveste siden slutten av august 2025, på sterkere dollar og kjerne-PCE på 3,3 %. Markedet priser nesten sikker renteheving i desember.",
-   "event": "Fed 08.–09.12",
+   "why": "Falt til ca. $3 613 01.12 da dollarindeksen nådde 20-måneders topp. Markedet priser minst 25 punkters renteheving neste uke.",
+   "event": "Jobbtall 04.12, Fed 08.–09.12",
    "src": [
     {
-     "t": "Trading Economics 25.11",
-     "u": "https://tradingeconomics.com/commodity/gold/news/505319"
-    },
-    {
-     "t": "Seeking Alpha 25.11",
-     "u": "https://seekingalpha.com/news/4676533-core-pce-price-index-rises-33-yy-slightly-hotter-than-expected"
+     "t": "FinScans 01.12",
+     "u": "https://finscans.com/news/2026/12/01/gold-slips-to-3613-usd-as-us-dollar-hits-20-month-high"
     }
    ]
   },
@@ -24,17 +20,17 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $58 900 30.11, ned ca. 24 % i november – verste måned siden juni 2022. Spot-ETF-ene tapte rekordhøye $5,8 mrd. i november; Strategy går ut av MSCI USA 30.11.",
+   "dir": "blandet",
+   "why": "Hentet seg til nær $61 000 01.12 etter ca. 23 % fall i november; Strategy-aksjen steg etter MSCI-utgangen. Spot-ETF-ene tapte $1,64 mrd. uka til 27.11.",
    "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "Bitcoin.com 30.11",
-     "u": "https://news.bitcoin.com/market-updates/bitcoin-slips-below-59k-strategy-msci-exit-deepens-demand-concerns/"
+     "t": "PiQ 01.12",
+     "u": "https://piqmarkets.com/story/bitcoin-climbs-near-61-000-as-strategy-shares-jump-after-msci-exit"
     },
     {
-     "t": "Finance Magnates 30.11",
-     "u": "https://www.financemagnates.com/trending/etf-investors-pull-58-billion-long-term-holders-capitulate-as-bitcoin-stalls-below-60k/"
+     "t": "Crypto Briefing 30.11",
+     "u": "https://cryptobriefing.com/xrp-spot-etfs-inflow-btc-eth-sol-outflows/"
     }
    ]
   },
@@ -71,16 +67,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,94 23.11, opp 2,9 % siste døgn; ned 2,4 % siste sju dager.",
+   "why": "XRP-ETF-ene fikk $6,98 mill. i innstrømning uka til 27.11 og brøt tre uker med uttak, mens bitcoin-, ether- og solana-fondene tapte.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoTicker 23.11",
-     "u": "https://cryptoticker.io/en/crypto-news-gold-price-jumps-3-percent-bitcoin/"
-    },
-    {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+     "t": "Crypto Briefing 30.11",
+     "u": "https://cryptobriefing.com/xrp-spot-etfs-inflow-btc-eth-sol-outflows/"
     }
    ]
   },
@@ -362,7 +354,7 @@
    "grp": "stk",
    "dir": "opp",
    "why": "Opp inntil 4 % til ca. $413 30.11 etter WSJ-rapport om fusjon med SpaceX til ca. $3,4 bill., mulig innen nyttår. Investorer krever trolig ca. 20 % premie.",
-   "event": "Generalforsamling 03.12",
+   "event": "Generalforsamling 03.12 (ingen fusjonskunngjøring ennå)",
    "src": [
     {
      "t": "24/7 Wall St 30.11",
@@ -378,17 +370,13 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Ned ca. 8 % onsdag 25.11, etter fall på ca. 6 % tirsdag, på bekymring for statlig innflytelse over styringen etter Huangs retur. Broadcom, AMD og Micron ned opptil 8 %.",
-   "event": "Utbytte utbetales 23.12",
+   "dir": "opp",
+   "why": "Opp 3,4 % før børsåpning 01.12 til ca. $157,7 etter rapport om at Trump vurderer statlig eierpost. Stengte på $152,55 mandag.",
+   "event": "Huang i Senatets bankkomité 03.12",
    "src": [
     {
-     "t": "Trading Economics 25.11",
-     "u": "https://tradingeconomics.com/united-states/stock-market/news/578299"
-    },
-    {
-     "t": "Yahoo Finance 24.11",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-november-24-dow-sp-500-nasdaq-chip-stocks-nvidia-140629923.html"
+     "t": "The Coin Republic 01.12",
+     "u": "https://www.thecoinrepublic.com/2026/12/01/nvidia-stock-price-jumps-as-trump-weighs-us-government-stake/"
     }
    ]
   }
