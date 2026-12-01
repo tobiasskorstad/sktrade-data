@@ -1,5 +1,5 @@
 {
- "updated": "01.12.2026 kl. 19:45",
+ "updated": "01.12.2026 kl. 20:45",
  "note": "Bakteppe: Markedet priser ca. 95 % sjanse for en renteheving på 25 punkter 09.12, og 10-årsrenten ligger rundt 5 %. Aksjene steg 01.12 etter verste november siden 2008. Krypto i ekstrem frykt; jobbtall fredag 04.12.",
  "items": [
   {
@@ -103,12 +103,12 @@
    "name": "TRON",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $0,31 10.11, opp ca. 0,4 % siste døgn og fortsatt mer stabil enn resten av markedet.",
+   "why": "En av få mynter i minus 01.12 mens resten av markedet steg ca. 4 %. Har vært mer stabil enn markedet i høst.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 10.11",
-     "u": "https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report"
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
     }
    ]
   },
@@ -116,13 +116,13 @@
    "nm": "Zcash",
    "name": "Zcash",
    "grp": "top",
-   "dir": "ned",
-   "why": "Ned 13,3 % siste sju dager til 23.11, svakest av de store myntene.",
+   "dir": "blandet",
+   "why": "Blant dagens største vinnere 01.12 da markedet steg ca. 4 %, etter et fall på 13,3 % uka til 23.11. Frykt-indeksen står på 12.",
    "event": "–",
    "src": [
     {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
     }
    ]
   },
@@ -130,13 +130,13 @@
    "nm": "Hyperliquid",
    "name": "Hyperliquid",
    "grp": "top",
-   "dir": "ned",
-   "why": "HYPE-ETF-ene tapte $4,3 mill. uka til 13.11, sjette uke på rad med uttak.",
+   "dir": "blandet",
+   "why": "Blant dagens største vinnere 01.12 i et bredt kryptoløft, men HYPE-ETF-ene har hatt uttak flere uker på rad i november.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "The Block 14.11",
-     "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
     }
    ]
   },
@@ -186,13 +186,13 @@
    "nm": "Cardano",
    "name": "Cardano",
    "grp": "top",
-   "dir": "ned",
-   "why": "Rundt $0,176 10.11, ned ca. 1,9 % siste døgn i svakt kryptomarked etter varm KPI.",
+   "dir": "blandet",
+   "why": "Steg mellom 3,4 og 6,2 % siste døgn til 01.12 sammen med SOL og XRP, mens bitcoin var opp 3,7 %.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 10.11",
-     "u": "https://crypto.news/bitcoin-price-falls-below-74000-as-hot-us-cpi-fuels-fed-rate-hike-fears/"
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
     }
    ]
   },
@@ -379,16 +379,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Teknologi ledet oppgangen 01.12 etter rapport om mulig statlig eierpost. Tidligere toppsjef Huang møter tre Huskomiteer bak lukkede dører 01.12; Nvidia vurderer styreendringer.",
-   "event": "Juridisk direktør Teter i Huset 02.12; mulig Senat-høring med Huang 03.12 (ikke bekreftet)",
+   "why": "Tidligere toppsjef Huang ble avhørt bak lukkede dører av to Huskomiteer 01.12; utskrift kan komme 02.12. Teknologi ledet oppgangen 01.12.",
+   "event": "Juridisk direktør Teter i Huset 02.12; Huang i Senatets bankkomité 03.12",
    "src": [
+    {
+     "t": "CBS News 30.11",
+     "u": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+    },
     {
      "t": "The Library 01.12",
      "u": "https://thelibraryestate.com/united-states-markets-mid-morning-update-indexes-climb-as-ai-recovery-extends-into-december-dec-1-2026/"
-    },
-    {
-     "t": "FourWeekMBA 17.11",
-     "u": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/"
     }
    ]
   }
