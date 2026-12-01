@@ -1,396 +1,396 @@
 {
- "updated": "01.12.2026 kl. 18:36",
- "note": "Bakteppe: En renteheving på 25 punkter 09.12 er fullt priset, og markedet ser ca. 68 % sjanse for 50 punkter i januar; 10-årsrenten ca. 4,93 %. Aksjene steg 01.12 etter verste november siden 2008. Krypto i ekstrem frykt; jobbtall fredag 04.12.",
- "items": [
-  {
-   "nm": "Gull (XAU)",
-   "name": "Gull",
-   "grp": "core",
-   "dir": "ned",
-   "why": "Spot falt under $3 600 01.12, etter ca. $3 630 27.11 (laveste på 15 måneder). Renteheving 09.12 er fullt priset, med ca. 68 % sjanse for 50 punkter i januar.",
-   "event": "Jobbtall 04.12, Fed 08.–09.12",
-   "src": [
+  "updated": "01.12.2026 kl. 19:45",
+  "note": "Bakteppe: Markedet priser ca. 95 % sjanse for en renteheving på 25 punkter 09.12, og 10-årsrenten ligger rundt 5 %. Aksjene steg 01.12 etter verste november siden 2008. Krypto i ekstrem frykt; jobbtall fredag 04.12.",
+  "items": [
     {
-     "t": "Trading Economics 01.12",
-     "u": "https://tradingeconomics.com/commodity/gold/news/580045"
-    }
-   ]
-  },
-  {
-   "nm": "Bitcoin",
-   "name": "Bitcoin",
-   "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $60 400–61 200 01.12, opp 0,4 % siste døgn. Spot-ETF-ene tapte $474 mill. 01.12 og rekordhøye $5,8 mrd. i november.",
-   "event": "Fed 08.–09.12",
-   "src": [
-    {
-     "t": "TokenPost 01.12",
-     "u": "https://www.tokenpost.com/news/investing/66170"
+      "nm": "Gull (XAU)",
+      "name": "Gull",
+      "grp": "core",
+      "dir": "ned",
+      "why": "Spot rundt $3 600 01.12, ned ca. 0,7 % på dagen etter et fall på ca. 6,4 % i november. Markedet priser ca. 95 % sjanse for renteheving 09.12.",
+      "event": "Jobbtall 04.12, Fed 08.–09.12",
+      "src": [
+        {
+          "t": "Trading Economics 01.12",
+          "u": "https://tradingeconomics.com/commodity/gold"
+        }
+      ]
     },
     {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
-    }
-   ]
-  },
-  {
-   "nm": "Ethereum",
-   "name": "Ethereum",
-   "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $1 700 01.12, opp 2,0 % siste døgn. Ether-ETF-ene tapte $112,6 mill. 01.12 og $284 mill. siste sju dager.",
-   "event": "Fed-møte 08.–09.12",
-   "src": [
-    {
-     "t": "TokenPost 01.12",
-     "u": "https://www.tokenpost.com/news/investing/66170"
+      "nm": "Bitcoin",
+      "name": "Bitcoin",
+      "grp": "core",
+      "dir": "blandet",
+      "why": "Rundt $60 400–61 200 01.12, opp 0,4 % siste døgn. Spot-ETF-ene tapte $474 mill. 01.12 og rekordhøye $5,8 mrd. i november.",
+      "event": "Fed 08.–09.12",
+      "src": [
+        {
+          "t": "TokenPost 01.12",
+          "u": "https://www.tokenpost.com/news/investing/66170"
+        },
+        {
+          "t": "CoinAlertNews 01.12",
+          "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+        }
+      ]
     },
     {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
-    }
-   ]
-  },
-  {
-   "nm": "Solana",
-   "name": "Solana",
-   "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $73,7 01.12, opp 3,2 % siste døgn og 2,4 % siste uke, sterkere enn bitcoin.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
-    }
-   ]
-  },
-  {
-   "nm": "XRP",
-   "name": "XRP",
-   "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $0,955 01.12, opp 1,8 % siste døgn. XRP-ETF-ene fikk $6,98 mill. inn uka til 27.11, mens BTC-, ETH- og SOL-fondene tapte.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+      "nm": "Ethereum",
+      "name": "Ethereum",
+      "grp": "core",
+      "dir": "blandet",
+      "why": "Rundt $1 700 01.12, opp 2,0 % siste døgn. Ether-ETF-ene tapte $112,6 mill. 01.12 og $284 mill. siste sju dager.",
+      "event": "Fed-møte 08.–09.12",
+      "src": [
+        {
+          "t": "TokenPost 01.12",
+          "u": "https://www.tokenpost.com/news/investing/66170"
+        },
+        {
+          "t": "CoinAlertNews 01.12",
+          "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+        }
+      ]
     },
     {
-     "t": "Crypto Briefing 30.11",
-     "u": "https://cryptobriefing.com/xrp-spot-etfs-inflow-btc-eth-sol-outflows/"
-    }
-   ]
-  },
-  {
-   "nm": "BNB",
-   "name": "BNB",
-   "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $564 01.12, opp 1,2 % siste døgn, men ned fra ca. $592 18.11.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
-    }
-   ]
-  },
-  {
-   "nm": "TRON",
-   "name": "TRON",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $0,31 10.11, opp ca. 0,4 % siste døgn og fortsatt mer stabil enn resten av markedet.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinDesk 10.11",
-     "u": "https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report"
-    }
-   ]
-  },
-  {
-   "nm": "Zcash",
-   "name": "Zcash",
-   "grp": "top",
-   "dir": "ned",
-   "why": "Ned 13,3 % siste sju dager til 23.11, svakest av de store myntene.",
-   "event": "–",
-   "src": [
-    {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
-    }
-   ]
-  },
-  {
-   "nm": "Hyperliquid",
-   "name": "Hyperliquid",
-   "grp": "top",
-   "dir": "ned",
-   "why": "HYPE-ETF-ene tapte $4,3 mill. uka til 13.11, sjette uke på rad med uttak.",
-   "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
-   "src": [
-    {
-     "t": "The Block 14.11",
-     "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
-    }
-   ]
-  },
-  {
-   "nm": "Dogecoin",
-   "name": "Dogecoin",
-   "grp": "top",
-   "dir": "ned",
-   "why": "Ned 6,1 % siste sju dager til 23.11, mer enn bitcoin.",
-   "event": "–",
-   "src": [
-    {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
-    }
-   ]
-  },
-  {
-   "nm": "Monero",
-   "name": "Monero",
-   "grp": "top",
-   "dir": "opp",
-   "why": "Eneste store mynt som steg siste sju dager til 23.11, opp 1,6 %.",
-   "event": "–",
-   "src": [
-    {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
-    }
-   ]
-  },
-  {
-   "nm": "Chainlink",
-   "name": "Chainlink",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "Ned 2,6 % siste sju dager til 23.11, mindre enn bitcoin.",
-   "event": "–",
-   "src": [
-    {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
-    }
-   ]
-  },
-  {
-   "nm": "Cardano",
-   "name": "Cardano",
-   "grp": "top",
-   "dir": "ned",
-   "why": "Rundt $0,176 10.11, ned ca. 1,9 % siste døgn i svakt kryptomarked etter varm KPI.",
-   "event": "–",
-   "src": [
-    {
-     "t": "crypto.news 10.11",
-     "u": "https://crypto.news/bitcoin-price-falls-below-74000-as-hot-us-cpi-fuels-fed-rate-hike-fears/"
-    }
-   ]
-  },
-  {
-   "nm": "Stellar",
-   "name": "Stellar",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "Lite ferske nyheter. Følger i hovedsak resten av kryptomarkedet.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinMarketCap",
-     "u": "https://coinmarketcap.com/ja/cmc-ai/stellar/latest-updates/"
-    }
-   ]
-  },
-  {
-   "nm": "NEAR",
-   "name": "NEAR",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $3,36 18.11 og blant dagens vinnere, med $1,1 mill. i likviderte shortposisjoner. Elliptic-saken om hvitvasking fra 10.11 henger igjen.",
-   "event": "–",
-   "src": [
-    {
-     "t": "Analytics Insight 18.11",
-     "u": "https://www.analyticsinsight.net/news/crypto-market-today-xrp-solana-near-rise-as-bitcoin-holds-near-usd-64500"
-    }
-   ]
-  },
-  {
-   "nm": "Bitcoin Cash",
-   "name": "Bitcoin Cash",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "Lite ferske nyheter. Følger bitcoin.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinMarketCap",
-     "u": "https://coinmarketcap.com/cmc-ai/bitcoin-cash/latest-updates/"
-    }
-   ]
-  },
-  {
-   "nm": "Litecoin",
-   "name": "Litecoin",
-   "grp": "top",
-   "dir": "opp",
-   "why": "Opp 20,7 % siste 30 dager. Halveringen i 2027 vil redusere nye mynter.",
-   "event": "Halvering 2027",
-   "src": [
-    {
-     "t": "24/7 Wall St 12.10",
-     "u": "https://www.aol.com/articles/cardano-avalanche-litecoin-more-20-190027000.html"
-    }
-   ]
-  },
-  {
-   "nm": "Uniswap",
-   "name": "Uniswap",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "Hackeren flyttet 7,0 mill. UNI 29.10, og UNI falt med markedet 30.10. Standard Chartered venter skifte mot desentraliserte børser og holder kursmål $100 for 2030.",
-   "event": "–",
-   "src": [
-    {
-     "t": "CoinDesk 30.10",
-     "u": "https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead"
+      "nm": "Solana",
+      "name": "Solana",
+      "grp": "core",
+      "dir": "blandet",
+      "why": "Rundt $73,7 01.12, opp 3,2 % siste døgn og 2,4 % siste uke, sterkere enn bitcoin.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinAlertNews 01.12",
+          "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+        }
+      ]
     },
     {
-     "t": "CryptoTicker 29.10",
-     "u": "https://cryptoticker.io/en/crypto-crash-binance-hack-timeline-liquidations"
-    }
-   ]
-  },
-  {
-   "nm": "Avalanche",
-   "name": "Avalanche",
-   "grp": "top",
-   "dir": "blandet",
-   "why": "AVAX var eneste krypto-ETF-kategori med innstrømning uka til 13.11, men bare $227 000. NYSE-avtalen fra 10.11 står fortsatt.",
-   "event": "–",
-   "src": [
-    {
-     "t": "The Block 14.11",
-     "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
-    }
-   ]
-  },
-  {
-   "nm": "Sui",
-   "name": "Sui",
-   "grp": "top",
-   "dir": "ned",
-   "why": "Falt 11,5 % siste uke og 5,2 % på en dag 13.10, mer enn resten av markedet.",
-   "event": "–",
-   "src": [
-    {
-     "t": "24/7 Wall St 15.10",
-     "u": "https://www.aol.com/articles/bitcoin-fell-2-week-5-143938000.html"
+      "nm": "XRP",
+      "name": "XRP",
+      "grp": "core",
+      "dir": "blandet",
+      "why": "Rundt $0,955 01.12, opp 1,8 % siste døgn. XRP-ETF-ene fikk $6,98 mill. inn uka til 27.11, mens BTC-, ETH- og SOL-fondene tapte.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinAlertNews 01.12",
+          "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+        },
+        {
+          "t": "Crypto Briefing 30.11",
+          "u": "https://cryptobriefing.com/xrp-spot-etfs-inflow-btc-eth-sol-outflows/"
+        }
+      ]
     },
     {
-     "t": "KuCoin 29.10",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
-    }
-   ]
-  },
-  {
-   "nm": "Gram (Toncoin)",
-   "name": "Gram (Toncoin)",
-   "grp": "top",
-   "dir": "opp",
-   "why": "Opp 5–8 % siste døgn til 11.11 etter at Telegram-grunnleggeren meldte over 700 000 nye lommebøker på 48 timer.",
-   "event": "Opplåsing 24.03.2027",
-   "src": [
-    {
-     "t": "CoinDesk 11.11",
-     "u": "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
+      "nm": "BNB",
+      "name": "BNB",
+      "grp": "core",
+      "dir": "blandet",
+      "why": "Rundt $564 01.12, opp 1,2 % siste døgn, men ned fra ca. $592 18.11.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinAlertNews 01.12",
+          "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+        }
+      ]
     },
     {
-     "t": "KuCoin 11.11",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-11-2026"
-    }
-   ]
-  },
-  {
-   "nm": "SpaceX",
-   "name": "SpaceX",
-   "grp": "stk",
-   "dir": "blandet",
-   "why": "Opp inntil 3 % 30.11 på WSJ-rapport om aksjefusjon med Tesla til ca. $3,4 bill.; bytteforholdet er uavklart. Fortsatt ned ca. 10 % siste måned.",
-   "event": "Mulig fusjonskunngjøring med Tesla (desember)",
-   "src": [
-    {
-     "t": "24/7 Wall St 30.11",
-     "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
+      "nm": "TRON",
+      "name": "TRON",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "Rundt $0,31 10.11, opp ca. 0,4 % siste døgn og fortsatt mer stabil enn resten av markedet.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinDesk 10.11",
+          "u": "https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report"
+        }
+      ]
     },
     {
-     "t": "PiQ 30.11",
-     "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
-    }
-   ]
-  },
-  {
-   "nm": "Microsoft",
-   "name": "Microsoft",
-   "grp": "stk",
-   "dir": "ned",
-   "why": "Ned opptil 4 % onsdag 25.11 i bredt teknologifall. Anthropic, der Microsoft er blant ankerinvestorene, lå ca. 8 % under IPO-prisen på $83.",
-   "event": "–",
-   "src": [
-    {
-     "t": "Trading Economics 25.11",
-     "u": "https://tradingeconomics.com/united-states/stock-market/news/578299"
+      "nm": "Zcash",
+      "name": "Zcash",
+      "grp": "top",
+      "dir": "ned",
+      "why": "Ned 13,3 % siste sju dager til 23.11, svakest av de store myntene.",
+      "event": "–",
+      "src": [
+        {
+          "t": "Santiment 23.11",
+          "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+        }
+      ]
     },
     {
-     "t": "Stock Titan 20.11",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026"
-    }
-   ]
-  },
-  {
-   "nm": "Tesla",
-   "name": "Tesla",
-   "grp": "stk",
-   "dir": "opp",
-   "why": "Opp inntil 4 % til ca. $413 30.11 etter WSJ-rapport om fusjon med SpaceX til ca. $3,4 bill., mulig innen nyttår. Investorer krever trolig ca. 20 % premie.",
-   "event": "Generalforsamling 03.12 (ingen fusjonskunngjøring ennå)",
-   "src": [
-    {
-     "t": "24/7 Wall St 30.11",
-     "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
+      "nm": "Hyperliquid",
+      "name": "Hyperliquid",
+      "grp": "top",
+      "dir": "ned",
+      "why": "HYPE-ETF-ene tapte $4,3 mill. uka til 13.11, sjette uke på rad med uttak.",
+      "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
+      "src": [
+        {
+          "t": "The Block 14.11",
+          "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
+        }
+      ]
     },
     {
-     "t": "PiQ 30.11",
-     "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
-    }
-   ]
-  },
-  {
-   "nm": "Nvidia",
-   "name": "Nvidia",
-   "grp": "stk",
-   "dir": "blandet",
-   "why": "Teknologi ledet oppgangen 01.12 etter rapport om mulig statlig eierpost. Tidligere toppsjef Huang møter tre Huskomiteer bak lukkede dører 01.12; Nvidia vurderer styreendringer.",
-   "event": "Huang vitner i Kongressen 02.12",
-   "src": [
-    {
-     "t": "The Library 01.12",
-     "u": "https://thelibraryestate.com/united-states-markets-mid-morning-update-indexes-climb-as-ai-recovery-extends-into-december-dec-1-2026/"
+      "nm": "Dogecoin",
+      "name": "Dogecoin",
+      "grp": "top",
+      "dir": "ned",
+      "why": "Ned 6,1 % siste sju dager til 23.11, mer enn bitcoin.",
+      "event": "–",
+      "src": [
+        {
+          "t": "Santiment 23.11",
+          "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+        }
+      ]
     },
     {
-     "t": "Newsquawk 17.11",
-     "u": "https://www.newsquawk.com/headlines/former-nvidia-nvda-ceo-jensen-huang-will-appear-before-us-house-panels-on-december-1"
+      "nm": "Monero",
+      "name": "Monero",
+      "grp": "top",
+      "dir": "opp",
+      "why": "Eneste store mynt som steg siste sju dager til 23.11, opp 1,6 %.",
+      "event": "–",
+      "src": [
+        {
+          "t": "Santiment 23.11",
+          "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+        }
+      ]
+    },
+    {
+      "nm": "Chainlink",
+      "name": "Chainlink",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "Ned 2,6 % siste sju dager til 23.11, mindre enn bitcoin.",
+      "event": "–",
+      "src": [
+        {
+          "t": "Santiment 23.11",
+          "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+        }
+      ]
+    },
+    {
+      "nm": "Cardano",
+      "name": "Cardano",
+      "grp": "top",
+      "dir": "ned",
+      "why": "Rundt $0,176 10.11, ned ca. 1,9 % siste døgn i svakt kryptomarked etter varm KPI.",
+      "event": "–",
+      "src": [
+        {
+          "t": "crypto.news 10.11",
+          "u": "https://crypto.news/bitcoin-price-falls-below-74000-as-hot-us-cpi-fuels-fed-rate-hike-fears/"
+        }
+      ]
+    },
+    {
+      "nm": "Stellar",
+      "name": "Stellar",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "Lite ferske nyheter. Følger i hovedsak resten av kryptomarkedet.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinMarketCap",
+          "u": "https://coinmarketcap.com/ja/cmc-ai/stellar/latest-updates/"
+        }
+      ]
+    },
+    {
+      "nm": "NEAR",
+      "name": "NEAR",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "Rundt $3,36 18.11 og blant dagens vinnere, med $1,1 mill. i likviderte shortposisjoner. Elliptic-saken om hvitvasking fra 10.11 henger igjen.",
+      "event": "–",
+      "src": [
+        {
+          "t": "Analytics Insight 18.11",
+          "u": "https://www.analyticsinsight.net/news/crypto-market-today-xrp-solana-near-rise-as-bitcoin-holds-near-usd-64500"
+        }
+      ]
+    },
+    {
+      "nm": "Bitcoin Cash",
+      "name": "Bitcoin Cash",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "Lite ferske nyheter. Følger bitcoin.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinMarketCap",
+          "u": "https://coinmarketcap.com/cmc-ai/bitcoin-cash/latest-updates/"
+        }
+      ]
+    },
+    {
+      "nm": "Litecoin",
+      "name": "Litecoin",
+      "grp": "top",
+      "dir": "opp",
+      "why": "Opp 20,7 % siste 30 dager. Halveringen i 2027 vil redusere nye mynter.",
+      "event": "Halvering 2027",
+      "src": [
+        {
+          "t": "24/7 Wall St 12.10",
+          "u": "https://www.aol.com/articles/cardano-avalanche-litecoin-more-20-190027000.html"
+        }
+      ]
+    },
+    {
+      "nm": "Uniswap",
+      "name": "Uniswap",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "Hackeren flyttet 7,0 mill. UNI 29.10, og UNI falt med markedet 30.10. Standard Chartered venter skifte mot desentraliserte børser og holder kursmål $100 for 2030.",
+      "event": "–",
+      "src": [
+        {
+          "t": "CoinDesk 30.10",
+          "u": "https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead"
+        },
+        {
+          "t": "CryptoTicker 29.10",
+          "u": "https://cryptoticker.io/en/crypto-crash-binance-hack-timeline-liquidations"
+        }
+      ]
+    },
+    {
+      "nm": "Avalanche",
+      "name": "Avalanche",
+      "grp": "top",
+      "dir": "blandet",
+      "why": "AVAX var eneste krypto-ETF-kategori med innstrømning uka til 13.11, men bare $227 000. NYSE-avtalen fra 10.11 står fortsatt.",
+      "event": "–",
+      "src": [
+        {
+          "t": "The Block 14.11",
+          "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
+        }
+      ]
+    },
+    {
+      "nm": "Sui",
+      "name": "Sui",
+      "grp": "top",
+      "dir": "ned",
+      "why": "Falt 11,5 % siste uke og 5,2 % på en dag 13.10, mer enn resten av markedet.",
+      "event": "–",
+      "src": [
+        {
+          "t": "24/7 Wall St 15.10",
+          "u": "https://www.aol.com/articles/bitcoin-fell-2-week-5-143938000.html"
+        },
+        {
+          "t": "KuCoin 29.10",
+          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
+        }
+      ]
+    },
+    {
+      "nm": "Gram (Toncoin)",
+      "name": "Gram (Toncoin)",
+      "grp": "top",
+      "dir": "opp",
+      "why": "Opp 5–8 % siste døgn til 11.11 etter at Telegram-grunnleggeren meldte over 700 000 nye lommebøker på 48 timer.",
+      "event": "Opplåsing 24.03.2027",
+      "src": [
+        {
+          "t": "CoinDesk 11.11",
+          "u": "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
+        },
+        {
+          "t": "KuCoin 11.11",
+          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-11-2026"
+        }
+      ]
+    },
+    {
+      "nm": "SpaceX",
+      "name": "SpaceX",
+      "grp": "stk",
+      "dir": "blandet",
+      "why": "Opp inntil 3 % 30.11 på WSJ-rapport om aksjefusjon med Tesla til ca. $3,4 bill.; bytteforholdet er uavklart. Fortsatt ned ca. 10 % siste måned.",
+      "event": "Mulig fusjonskunngjøring med Tesla (desember)",
+      "src": [
+        {
+          "t": "24/7 Wall St 30.11",
+          "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
+        },
+        {
+          "t": "PiQ 30.11",
+          "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
+        }
+      ]
+    },
+    {
+      "nm": "Microsoft",
+      "name": "Microsoft",
+      "grp": "stk",
+      "dir": "ned",
+      "why": "Ned opptil 4 % onsdag 25.11 i bredt teknologifall. Anthropic, der Microsoft er blant ankerinvestorene, lå ca. 8 % under IPO-prisen på $83.",
+      "event": "–",
+      "src": [
+        {
+          "t": "Trading Economics 25.11",
+          "u": "https://tradingeconomics.com/united-states/stock-market/news/578299"
+        },
+        {
+          "t": "Stock Titan 20.11",
+          "u": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026"
+        }
+      ]
+    },
+    {
+      "nm": "Tesla",
+      "name": "Tesla",
+      "grp": "stk",
+      "dir": "opp",
+      "why": "Opp inntil 4 % til ca. $413 30.11 etter WSJ-rapport om fusjon med SpaceX til ca. $3,4 bill., mulig innen nyttår. Investorer krever trolig ca. 20 % premie.",
+      "event": "Generalforsamling 03.12 (ingen fusjonskunngjøring ennå)",
+      "src": [
+        {
+          "t": "24/7 Wall St 30.11",
+          "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
+        },
+        {
+          "t": "PiQ 30.11",
+          "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
+        }
+      ]
+    },
+    {
+      "nm": "Nvidia",
+      "name": "Nvidia",
+      "grp": "stk",
+      "dir": "blandet",
+      "why": "Teknologi ledet oppgangen 01.12 etter rapport om mulig statlig eierpost. Tidligere toppsjef Huang møter tre Huskomiteer bak lukkede dører 01.12; Nvidia vurderer styreendringer.",
+      "event": "Juridisk direktør Teter i Huset 02.12; mulig Senat-høring med Huang 03.12 (ikke bekreftet)",
+      "src": [
+        {
+          "t": "The Library 01.12",
+          "u": "https://thelibraryestate.com/united-states-markets-mid-morning-update-indexes-climb-as-ai-recovery-extends-into-december-dec-1-2026/"
+        },
+        {
+          "t": "FourWeekMBA 17.11",
+          "u": "https://fourweekmba.com/ai-huang-faces-3-house-panels-dec-1-20-days-after-nvidia-exit/"
+        }
+      ]
     }
-   ]
-  }
- ]
+  ]
 }
