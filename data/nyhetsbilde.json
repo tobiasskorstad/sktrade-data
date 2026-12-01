@@ -1,15 +1,19 @@
 {
- "updated": "01.12.2026 kl. 20:45",
- "note": "Bakteppe: Markedet priser ca. 95 % sjanse for en renteheving på 25 punkter 09.12, og 10-årsrenten ligger rundt 5 %. Aksjene steg 01.12 etter verste november siden 2008. Krypto i ekstrem frykt; jobbtall fredag 04.12.",
+ "updated": "01.12.2026 kl. 21:45",
+ "note": "Bakteppe: 10-årsrenten steg til 5,06 % 01.12 på sterke jobb- og industritall, og markedet venter renteheving 09.12. Brent steg over 4 % til ca. $91 etter nye angrep i Hormuzstredet. Aksjene steg likevel, ledet av teknologi; jobbtall fredag 04.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Spot rundt $3 600 01.12, ned ca. 0,7 % på dagen etter et fall på ca. 6,4 % i november. Markedet priser ca. 95 % sjanse for renteheving 09.12.",
+   "why": "Rundt $3 641 01.12, ned ca. 0,7 % på dagen, mens 10-årsrenten steg til 5,06 %. Falt ca. 6,4 % i november; markedet venter renteheving 09.12.",
    "event": "Jobbtall 04.12, Fed 08.–09.12",
    "src": [
+    {
+     "t": "Yahoo Finance 01.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+    },
     {
      "t": "Trading Economics 01.12",
      "u": "https://tradingeconomics.com/commodity/gold"
@@ -379,16 +383,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Tidligere toppsjef Huang ble avhørt bak lukkede dører av to Huskomiteer 01.12; utskrift kan komme 02.12. Teknologi ledet oppgangen 01.12.",
-   "event": "Juridisk direktør Teter i Huset 02.12; Huang i Senatets bankkomité 03.12",
+   "why": "Opp over 3 % 01.12 mens toppsjef Huang ble avhørt bak lukkede dører; komitéleder Mast krever skadevurdering av hva som nådde Kina. Nasdaq opp ca. 1,4 %.",
+   "event": "Åpen høring med Huang torsdag 03.12",
    "src": [
     {
-     "t": "CBS News 30.11",
-     "u": "https://www.cbsnews.com/news/nvidia-jensen-huang-closed-door-testimony-house-committees/"
+     "t": "Yahoo Finance 01.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
     },
     {
-     "t": "The Library 01.12",
-     "u": "https://thelibraryestate.com/united-states-markets-mid-morning-update-indexes-climb-as-ai-recovery-extends-into-december-dec-1-2026/"
+     "t": "BNN Bloomberg 01.12",
+     "u": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
     }
    ]
   }
