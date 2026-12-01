@@ -1,15 +1,19 @@
 {
- "updated": "01.12.2026 kl. 15:45",
- "note": "Bakteppe: Markedet priser minst 25 punkters renteheving på Fed-møtet 08.–09.12, og dollarindeksen er på 20-måneders topp. Bitcoin-ETF-ene tapte $1,64 mrd. uka til 27.11. Teknologi og AI-aksjer leder en forsiktig oppgang inn i desember; jobbtall fredag 04.12.",
+ "updated": "01.12.2026 kl. 16:40",
+ "note": "Bakteppe: Prediksjonsmarkeder priser 94 % sjanse for 25 punkters renteheving 09.12; 10-årsrenten 4,93 % og WTI-olje ca. $83,4. Aksjefutures steg 0,7 % før åpning 01.12, ledet av teknologi. ISM og JOLTS i dag, jobbtall fredag 04.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "ned",
-   "why": "Falt til ca. $3 613 01.12 da dollarindeksen nådde 20-måneders topp. Markedet priser minst 25 punkters renteheving neste uke.",
+   "dir": "blandet",
+   "why": "Gullfutures opp 0,68 % til $3 690,6 tidlig 01.12, etter at spot falt til ca. $3 613 på sterk dollar. Markedet priser renteheving 09.12.",
    "event": "Jobbtall 04.12, Fed 08.–09.12",
    "src": [
+    {
+     "t": "Company Chronicle 01.12",
+     "u": "https://thecompanychronicle.com/story/before-the-bell-december-1-2026"
+    },
     {
      "t": "FinScans 01.12",
      "u": "https://finscans.com/news/2026/12/01/gold-slips-to-3613-usd-as-us-dollar-hits-20-month-high"
@@ -21,12 +25,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Hentet seg til nær $61 000 01.12 etter ca. 23 % fall i november; Strategy-aksjen steg etter MSCI-utgangen. Spot-ETF-ene tapte $1,64 mrd. uka til 27.11.",
+   "why": "Opp 3,3 % siste døgn til ca. $61 240 tidlig 01.12 etter ca. 23 % fall i november. Spot-ETF-ene tapte $1,64 mrd. uka til 27.11.",
    "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "PiQ 01.12",
-     "u": "https://piqmarkets.com/story/bitcoin-climbs-near-61-000-as-strategy-shares-jump-after-msci-exit"
+     "t": "Company Chronicle 01.12",
+     "u": "https://thecompanychronicle.com/story/before-the-bell-december-1-2026"
     },
     {
      "t": "Crypto Briefing 30.11",
@@ -38,13 +42,13 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $1 640 30.11, ned ca. 3,4 % siste døgn i svakt kryptomarked.",
+   "dir": "blandet",
+   "why": "Opp 3,4 % siste døgn til ca. $1 711 tidlig 01.12, i takt med bitcoin, etter svak november.",
    "event": "Fed-møte 08.–09.12",
    "src": [
     {
-     "t": "CoinGape 30.11",
-     "u": "https://coingape.com/strategy-faces-msci-index-removal-today-what-happens-to-its-851305-bitcoin/"
+     "t": "Company Chronicle 01.12",
+     "u": "https://thecompanychronicle.com/story/before-the-bell-december-1-2026"
     }
    ]
   },
@@ -371,12 +375,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "opp",
-   "why": "Opp 3,4 % før børsåpning 01.12 til ca. $157,7 etter rapport om at Trump vurderer statlig eierpost. Stengte på $152,55 mandag.",
+   "why": "Opp 3,4 % før åpning 01.12 til ca. $157,7 på rapport om mulig statlig eierpost. Huang avhøres under ed i Kongressen i dag om eksportkontroll.",
    "event": "Huang i Senatets bankkomité 03.12",
    "src": [
     {
      "t": "The Coin Republic 01.12",
      "u": "https://www.thecoinrepublic.com/2026/12/01/nvidia-stock-price-jumps-as-trump-weighs-us-government-stake/"
+    },
+    {
+     "t": "Company Chronicle 01.12",
+     "u": "https://thecompanychronicle.com/story/before-the-bell-december-1-2026"
     }
    ]
   }
