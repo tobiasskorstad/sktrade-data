@@ -1,22 +1,18 @@
 {
- "updated": "01.12.2026 kl. 21:45",
- "note": "Bakteppe: 10-årsrenten steg til 5,06 % 01.12 på sterke jobb- og industritall, og markedet venter renteheving 09.12. Brent steg over 4 % til ca. $91 etter nye angrep i Hormuzstredet. Aksjene steg likevel, ledet av teknologi; jobbtall fredag 04.12.",
+ "updated": "02.12.2026 kl. 15:50",
+ "note": "Bakteppe: 10-årsrenten holder seg på 5,06 % og markedet venter renteheving 09.12; jobbtall fredag 04.12. Brent steg mot $95–96 02.12 etter nye angrep i Hormuzstredet. Warren Buffett døde 01.12, 96 år gammel.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $3 641 01.12, ned ca. 0,7 % på dagen, mens 10-årsrenten steg til 5,06 %. Falt ca. 6,4 % i november; markedet venter renteheving 09.12.",
+   "dir": "blandet",
+   "why": "Spot rundt $3 623 02.12, opp 0,5 % på morgenen, etter fall 01.12. 10-årsrenten på 5,06 % og ventet renteheving 09.12 holder igjen.",
    "event": "Jobbtall 04.12, Fed 08.–09.12",
    "src": [
     {
-     "t": "Yahoo Finance 01.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
-    },
-    {
-     "t": "Trading Economics 01.12",
-     "u": "https://tradingeconomics.com/commodity/gold"
+     "t": "Eurasia Business News 02.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
     }
    ]
   },
@@ -25,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $60 400–61 200 01.12, opp 0,4 % siste døgn. Spot-ETF-ene tapte $474 mill. 01.12 og rekordhøye $5,8 mrd. i november.",
+   "why": "Hentet seg fra ca. $58 000 til over $61 200, men falt tilbake til ca. $59 800 02.12. Likvidasjoner $384 mill. siste døgn; frykt-indeksen står på 12.",
    "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "TokenPost 01.12",
-     "u": "https://www.tokenpost.com/news/investing/66170"
+     "t": "KuCoin 02.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
     },
     {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+     "t": "Eurasia Business News 02.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
     }
    ]
   },
@@ -43,16 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 700 01.12, opp 2,0 % siste døgn. Ether-ETF-ene tapte $112,6 mill. 01.12 og $284 mill. siste sju dager.",
+   "why": "Rundt $1 663–1 686 02.12, omtrent flatt siste døgn. Ether-ETF-ene tapte $112,6 mill. 01.12.",
    "event": "Fed-møte 08.–09.12",
    "src": [
     {
-     "t": "TokenPost 01.12",
-     "u": "https://www.tokenpost.com/news/investing/66170"
+     "t": "KuCoin 02.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
     },
     {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+     "t": "Eurasia Business News 02.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
     }
    ]
   },
@@ -61,12 +57,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $73,7 01.12, opp 3,2 % siste døgn og 2,4 % siste uke, sterkere enn bitcoin.",
+   "why": "Rundt $73,1 02.12, litt ned fra $73,7 dagen før, etter at kryptomarkedet ga fra seg tirsdagens løft.",
    "event": "–",
    "src": [
     {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+     "t": "Eurasia Business News 02.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
     }
    ]
   },
@@ -75,16 +71,16 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,955 01.12, opp 1,8 % siste døgn. XRP-ETF-ene fikk $6,98 mill. inn uka til 27.11, mens BTC-, ETH- og SOL-fondene tapte.",
+   "why": "Rundt $0,95 02.12, litt ned. XRP Ledger har utsatt sin innebygde utlånsprotokoll av sikkerhetshensyn.",
    "event": "–",
    "src": [
     {
-     "t": "CoinAlertNews 01.12",
-     "u": "https://coinalertnews.com/news/2026/12/01/crypto-recap-etf-record-outflows"
+     "t": "Eurasia Business News 02.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
     },
     {
-     "t": "Crypto Briefing 30.11",
-     "u": "https://cryptobriefing.com/xrp-spot-etfs-inflow-btc-eth-sol-outflows/"
+     "t": "KuCoin 02.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
     }
    ]
   },
@@ -135,12 +131,12 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "blandet",
-   "why": "Blant dagens største vinnere 01.12 i et bredt kryptoløft, men HYPE-ETF-ene har hatt uttak flere uker på rad i november.",
+   "why": "Fidelity har registrert et Hyperliquid-fond i Delaware, et mulig første steg mot en HYPE-ETF (meldt 02.12). HYPE-ETF-ene hadde uttak flere uker i november.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "CryptoTicker 01.12",
-     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+     "t": "KuCoin 02.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
     }
    ]
   },
@@ -329,16 +325,12 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Opp inntil 3 % 30.11 på WSJ-rapport om aksjefusjon med Tesla til ca. $3,4 bill.; bytteforholdet er uavklart. Fortsatt ned ca. 10 % siste måned.",
+   "why": "WSJ meldte 29.11 om aksjebyttefusjon med Tesla; SpaceX-aksjen priset til $137,5 gir ca. 3,1 SpaceX-aksjer per Tesla-aksje. Ingen vilkår avtalt, fullføring tidligst neste år.",
    "event": "Mulig fusjonskunngjøring med Tesla (desember)",
    "src": [
     {
-     "t": "24/7 Wall St 30.11",
-     "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
-    },
-    {
-     "t": "PiQ 30.11",
-     "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
+     "t": "WiseVoter 02.12",
+     "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
     }
    ]
   },
@@ -347,16 +339,12 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned opptil 4 % onsdag 25.11 i bredt teknologifall. Anthropic, der Microsoft er blant ankerinvestorene, lå ca. 8 % under IPO-prisen på $83.",
+   "why": "Falt 2,4 % til ca. $475 01.12, mens Nasdaq steg 1,3 %. EU skal ifølge meldinger utpeke Azure som «portvokter» under DMA-loven.",
    "event": "–",
    "src": [
     {
-     "t": "Trading Economics 25.11",
-     "u": "https://tradingeconomics.com/united-states/stock-market/news/578299"
-    },
-    {
-     "t": "Stock Titan 20.11",
-     "u": "https://www.stocktitan.net/articles/stock-market-today-live-november-20-2026"
+     "t": "MarketBeat 01.12",
+     "u": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-stock-price-down-24-whats-next-2026-12-01/"
     }
    ]
   },
@@ -365,16 +353,12 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "opp",
-   "why": "Opp inntil 4 % til ca. $413 30.11 etter WSJ-rapport om fusjon med SpaceX til ca. $3,4 bill., mulig innen nyttår. Investorer krever trolig ca. 20 % premie.",
-   "event": "Generalforsamling 03.12 (ingen fusjonskunngjøring ennå)",
+   "why": "Stengte på $424,46 01.12, opp ca. 6 % og høyeste siden juli, på fusjonssamtaler med SpaceX. Ingen vilkår er avtalt; flertall av alle aksjer må godkjenne.",
+   "event": "Generalforsamling 03.12",
    "src": [
     {
-     "t": "24/7 Wall St 30.11",
-     "u": "https://247wallst.com/personal-finance/2026/11/30/elon-musk-is-barred-from-the-negotiations-as-spacex-and-tesla-are-reportedly-nearing-a-3-4-trillion-merger-heres-what-a-20-premium-would-mean-for-a-67-year-old-with-400000-in-tesla-stock/"
-    },
-    {
-     "t": "PiQ 30.11",
-     "u": "https://piqmarkets.com/story/tesla-rises-4-as-report-says-spacex-merger-could-close-by-year-end"
+     "t": "WiseVoter 02.12",
+     "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
     }
    ]
   },
@@ -383,16 +367,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Opp over 3 % 01.12 mens toppsjef Huang ble avhørt bak lukkede dører; komitéleder Mast krever skadevurdering av hva som nådde Kina. Nasdaq opp ca. 1,4 %.",
+   "why": "Steg 2,8 % 01.12 og løftet S&P 500, men falt i førhandelen 02.12 etter over 11 timer lukket avhør av Huang om brikkesalg som kan ha nådd Kina.",
    "event": "Åpen høring med Huang torsdag 03.12",
    "src": [
     {
-     "t": "Yahoo Finance 01.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+     "t": "KSAT/AP 02.12",
+     "u": "https://www.ksat.com/business/2026/12/02/asian-stocks-are-mixed-after-a-tech-led-rebound-on-wall-street/"
     },
     {
-     "t": "BNN Bloomberg 01.12",
-     "u": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/01/world-markets-are-mixed-after-technology-stocks-led-gains-on-wall-street/"
+     "t": "Eurasia Business News 02.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/02/stock-market-today-december-2-2026-stocks-waver-as-investors-mourn-buffett-and-ai-rally-faces-pressure/"
     }
    ]
   }
