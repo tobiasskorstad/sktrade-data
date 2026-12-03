@@ -1,388 +1,388 @@
 {
-  "updated": "03.12.2026 kl. 19:40",
-  "note": "Bakteppe: 10-årsrenten rundt 5,06 % og dollarindeksen 104,8; markedet venter renteheving 09.12. Jobbtall fredag 04.12 (ventet 90 000). NSA-varsel om kvanterisiko utløste kryptofall og over $2 mrd. i likvideringer 03.12; bitcoin hentet seg delvis inn utover dagen.",
-  "items": [
+ "updated": "03.12.2026 kl. 19:40",
+ "note": "Bakteppe: 10-årsrenten rundt 5,06 % og dollarindeksen 104,8; markedet venter renteheving 09.12. Jobbtall fredag 04.12 (ventet 90 000). NSA-varsel om kvanterisiko utløste kryptofall og over $2 mrd. i likvideringer 03.12; bitcoin hentet seg delvis inn utover dagen.",
+ "items": [
+  {
+   "nm": "Gull (XAU)",
+   "name": "Gull",
+   "grp": "core",
+   "dir": "blandet",
+   "why": "Spot steg 1,5 % til $3 661 02.12. Dollarindeksen 104,8 og 10-årsrenten 5,06 % 03.12, med ventet renteheving 09.12, holder igjen.",
+   "event": "Jobbtall 04.12, Fed 08.–09.12",
+   "src": [
     {
-      "nm": "Gull (XAU)",
-      "name": "Gull",
-      "grp": "core",
-      "dir": "blandet",
-      "why": "Spot steg 1,5 % til $3 661 02.12. Dollarindeksen 104,8 og 10-årsrenten 5,06 % 03.12, med ventet renteheving 09.12, holder igjen.",
-      "event": "Jobbtall 04.12, Fed 08.–09.12",
-      "src": [
-        {
-          "t": "ATFX 03.12",
-          "u": "https://www.atfxcapital.com/en/analysis/market-news/20261203-daily-market-highlight"
-        }
-      ]
-    },
-    {
-      "nm": "Bitcoin",
-      "name": "Bitcoin",
-      "grp": "core",
-      "dir": "ned",
-      "why": "Falt til $50 730 03.12 etter NSA-varsel om kvanterisiko, hentet seg til ca. $54 400 i New York-formiddagen. Over $2 mrd. likvidert; ETF-ene fikk $190 mill. inn 02.12 etter ti uttaksdager.",
-      "event": "Jobbtall 04.12, Fed 08.–09.12",
-      "src": [
-        {
-          "t": "TradingNews 03.12",
-          "u": "https://www.tradingnews.com/news/bitcoin-btc-usd-at-54382-eyes-61300-usd-upside-target-after-nsa-quantum-warning-sparks-2b-wipeout"
-        },
-        {
-          "t": "The Block 03.12",
-          "u": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
-        }
-      ]
-    },
-    {
-      "nm": "Ethereum",
-      "name": "Ethereum",
-      "grp": "core",
-      "dir": "ned",
-      "why": "Rundt $1 515 03.12, ned 8,6 % siste døgn i det brede krypto-fallet etter kvantevarselet og økte renteheving-forventninger.",
-      "event": "Fed 08.–09.12",
-      "src": [
-        {
-          "t": "The Coin Republic 03.12",
-          "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
-        },
-        {
-          "t": "CoinDesk 03.12",
-          "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
-        }
-      ]
-    },
-    {
-      "nm": "Solana",
-      "name": "Solana",
-      "grp": "core",
-      "dir": "ned",
-      "why": "Rundt $63–65 03.12, ned ca. 11 % siste døgn, mer enn bitcoin i starten av fallet.",
-      "event": "–",
-      "src": [
-        {
-          "t": "The Coin Republic 03.12",
-          "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
-        },
-        {
-          "t": "CoinDesk 03.12",
-          "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
-        }
-      ]
-    },
-    {
-      "nm": "XRP",
-      "name": "XRP",
-      "grp": "core",
-      "dir": "ned",
-      "why": "Rundt $0,86 03.12, ned over 5 % i det brede krypto-fallet.",
-      "event": "–",
-      "src": [
-        {
-          "t": "The Coin Republic 03.12",
-          "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
-        },
-        {
-          "t": "CoinDesk 03.12",
-          "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
-        }
-      ]
-    },
-    {
-      "nm": "BNB",
-      "name": "BNB",
-      "grp": "core",
-      "dir": "ned",
-      "why": "Rundt $508 03.12, ned fra ca. $564 01.12, i det brede krypto-fallet.",
-      "event": "–",
-      "src": [
-        {
-          "t": "The Coin Republic 03.12",
-          "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
-        }
-      ]
-    },
-    {
-      "nm": "TRON",
-      "name": "TRON",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "En av få mynter i minus 01.12 mens resten av markedet steg ca. 4 %. Har vært mer stabil enn markedet i høst.",
-      "event": "–",
-      "src": [
-        {
-          "t": "CryptoTicker 01.12",
-          "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
-        }
-      ]
-    },
-    {
-      "nm": "Zcash",
-      "name": "Zcash",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Blant dagens største vinnere 01.12 da markedet steg ca. 4 %, etter et fall på 13,3 % uka til 23.11. Frykt-indeksen står på 12.",
-      "event": "–",
-      "src": [
-        {
-          "t": "CryptoTicker 01.12",
-          "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
-        }
-      ]
-    },
-    {
-      "nm": "Hyperliquid",
-      "name": "Hyperliquid",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Fidelity har registrert et Hyperliquid-fond i Delaware, et mulig første steg mot en HYPE-ETF (meldt 02.12). HYPE-ETF-ene hadde uttak flere uker i november.",
-      "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
-      "src": [
-        {
-          "t": "KuCoin 02.12",
-          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
-        }
-      ]
-    },
-    {
-      "nm": "Dogecoin",
-      "name": "Dogecoin",
-      "grp": "top",
-      "dir": "ned",
-      "why": "Ned 6,1 % siste sju dager til 23.11, mer enn bitcoin.",
-      "event": "–",
-      "src": [
-        {
-          "t": "Santiment 23.11",
-          "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
-        }
-      ]
-    },
-    {
-      "nm": "Monero",
-      "name": "Monero",
-      "grp": "top",
-      "dir": "opp",
-      "why": "Eneste store mynt som steg siste sju dager til 23.11, opp 1,6 %.",
-      "event": "–",
-      "src": [
-        {
-          "t": "Santiment 23.11",
-          "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
-        }
-      ]
-    },
-    {
-      "nm": "Chainlink",
-      "name": "Chainlink",
-      "grp": "top",
-      "dir": "ned",
-      "why": "Rundt $8,28 03.12, ned ca. 7 % på døgnet i det brede krypto-fallet etter kvantevarselet.",
-      "event": "–",
-      "src": [
-        {
-          "t": "The Block 03.12",
-          "u": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
-        }
-      ]
-    },
-    {
-      "nm": "Cardano",
-      "name": "Cardano",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Steg mellom 3,4 og 6,2 % siste døgn til 01.12 sammen med SOL og XRP, mens bitcoin var opp 3,7 %.",
-      "event": "–",
-      "src": [
-        {
-          "t": "CryptoTicker 01.12",
-          "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
-        }
-      ]
-    },
-    {
-      "nm": "Stellar",
-      "name": "Stellar",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Lite ferske nyheter. Følger i hovedsak resten av kryptomarkedet.",
-      "event": "–",
-      "src": [
-        {
-          "t": "CoinMarketCap",
-          "u": "https://coinmarketcap.com/ja/cmc-ai/stellar/latest-updates/"
-        }
-      ]
-    },
-    {
-      "nm": "NEAR",
-      "name": "NEAR",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Rundt $3,36 18.11 og blant dagens vinnere, med $1,1 mill. i likviderte shortposisjoner. Elliptic-saken om hvitvasking fra 10.11 henger igjen.",
-      "event": "–",
-      "src": [
-        {
-          "t": "Analytics Insight 18.11",
-          "u": "https://www.analyticsinsight.net/news/crypto-market-today-xrp-solana-near-rise-as-bitcoin-holds-near-usd-64500"
-        }
-      ]
-    },
-    {
-      "nm": "Bitcoin Cash",
-      "name": "Bitcoin Cash",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Lite ferske nyheter. Følger bitcoin.",
-      "event": "–",
-      "src": [
-        {
-          "t": "CoinMarketCap",
-          "u": "https://coinmarketcap.com/cmc-ai/bitcoin-cash/latest-updates/"
-        }
-      ]
-    },
-    {
-      "nm": "Litecoin",
-      "name": "Litecoin",
-      "grp": "top",
-      "dir": "opp",
-      "why": "Opp 20,7 % siste 30 dager. Halveringen i 2027 vil redusere nye mynter.",
-      "event": "Halvering 2027",
-      "src": [
-        {
-          "t": "24/7 Wall St 12.10",
-          "u": "https://www.aol.com/articles/cardano-avalanche-litecoin-more-20-190027000.html"
-        }
-      ]
-    },
-    {
-      "nm": "Uniswap",
-      "name": "Uniswap",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "Hackeren flyttet 7,0 mill. UNI 29.10, og UNI falt med markedet 30.10. Standard Chartered venter skifte mot desentraliserte børser og holder kursmål $100 for 2030.",
-      "event": "–",
-      "src": [
-        {
-          "t": "CoinDesk 30.10",
-          "u": "https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead"
-        },
-        {
-          "t": "CryptoTicker 29.10",
-          "u": "https://cryptoticker.io/en/crypto-crash-binance-hack-timeline-liquidations"
-        }
-      ]
-    },
-    {
-      "nm": "Avalanche",
-      "name": "Avalanche",
-      "grp": "top",
-      "dir": "blandet",
-      "why": "AVAX var eneste krypto-ETF-kategori med innstrømning uka til 13.11, men bare $227 000. NYSE-avtalen fra 10.11 står fortsatt.",
-      "event": "–",
-      "src": [
-        {
-          "t": "The Block 14.11",
-          "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
-        }
-      ]
-    },
-    {
-      "nm": "Sui",
-      "name": "Sui",
-      "grp": "top",
-      "dir": "ned",
-      "why": "Falt 11,5 % siste uke og 5,2 % på en dag 13.10, mer enn resten av markedet.",
-      "event": "–",
-      "src": [
-        {
-          "t": "24/7 Wall St 15.10",
-          "u": "https://www.aol.com/articles/bitcoin-fell-2-week-5-143938000.html"
-        },
-        {
-          "t": "KuCoin 29.10",
-          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
-        }
-      ]
-    },
-    {
-      "nm": "Gram (Toncoin)",
-      "name": "Gram (Toncoin)",
-      "grp": "top",
-      "dir": "opp",
-      "why": "Opp 5–8 % siste døgn til 11.11 etter at Telegram-grunnleggeren meldte over 700 000 nye lommebøker på 48 timer.",
-      "event": "Opplåsing 24.03.2027",
-      "src": [
-        {
-          "t": "CoinDesk 11.11",
-          "u": "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
-        },
-        {
-          "t": "KuCoin 11.11",
-          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-11-2026"
-        }
-      ]
-    },
-    {
-      "nm": "SpaceX",
-      "name": "SpaceX",
-      "grp": "stk",
-      "dir": "blandet",
-      "why": "WSJ meldte 29.11 om aksjebyttefusjon med Tesla; SpaceX-aksjen priset til $137,5 gir ca. 3,1 SpaceX-aksjer per Tesla-aksje. Ingen vilkår avtalt, fullføring tidligst neste år.",
-      "event": "Mulig fusjonskunngjøring med Tesla (desember)",
-      "src": [
-        {
-          "t": "WiseVoter 02.12",
-          "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
-        }
-      ]
-    },
-    {
-      "nm": "Microsoft",
-      "name": "Microsoft",
-      "grp": "stk",
-      "dir": "ned",
-      "why": "Falt 2,4 % til ca. $475 01.12, mens Nasdaq steg 1,3 %. EU skal ifølge meldinger utpeke Azure som «portvokter» under DMA-loven.",
-      "event": "–",
-      "src": [
-        {
-          "t": "MarketBeat 01.12",
-          "u": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-stock-price-down-24-whats-next-2026-12-01/"
-        }
-      ]
-    },
-    {
-      "nm": "Tesla",
-      "name": "Tesla",
-      "grp": "stk",
-      "dir": "opp",
-      "why": "Opp nesten 14 % siden Musk bekreftet fusjonssamtaler med SpaceX. Generalforsamlingen 03.12 stemmer ikke over fusjonen; ISS og Glass Lewis anbefaler å stemme mot styreleder Denholm.",
-      "event": "Generalforsamling 03.12 kl. 22 norsk tid, Q4-tall slutten av jan.",
-      "src": [
-        {
-          "t": "Reuters/WHBL 03.12",
-          "u": "https://whbl.com/2026/12/03/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom/"
-        },
-        {
-          "t": "WiseVoter 02.12",
-          "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
-        }
-      ]
-    },
-    {
-      "nm": "Nvidia",
-      "name": "Nvidia",
-      "grp": "stk",
-      "dir": "ned",
-      "why": "Huang sa i Senatet 03.12 at datamaskiner med Nvidia-brikker smugles, men nektet for bevisst salg til Kina. Aksjen lå lavere under det meste av høringen.",
-      "event": "Lukket høring i Etterretningskomiteen 09.12",
-      "src": [
-        {
-          "t": "The Next Web 03.12",
-          "u": "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling"
-        }
-      ]
+     "t": "ATFX 03.12",
+     "u": "https://www.atfxcapital.com/en/analysis/market-news/20261203-daily-market-highlight"
     }
-  ]
+   ]
+  },
+  {
+   "nm": "Bitcoin",
+   "name": "Bitcoin",
+   "grp": "core",
+   "dir": "ned",
+   "why": "Falt til $50 730 03.12 etter NSA-varsel om kvanterisiko, hentet seg til ca. $54 400 i New York-formiddagen. Over $2 mrd. likvidert; ETF-ene fikk $190 mill. inn 02.12 etter ti uttaksdager.",
+   "event": "Jobbtall 04.12, Fed 08.–09.12",
+   "src": [
+    {
+     "t": "TradingNews 03.12",
+     "u": "https://www.tradingnews.com/news/bitcoin-btc-usd-at-54382-eyes-61300-usd-upside-target-after-nsa-quantum-warning-sparks-2b-wipeout"
+    },
+    {
+     "t": "The Block 03.12",
+     "u": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+    }
+   ]
+  },
+  {
+   "nm": "Ethereum",
+   "name": "Ethereum",
+   "grp": "core",
+   "dir": "ned",
+   "why": "Rundt $1 515 03.12, ned 8,6 % siste døgn i det brede krypto-fallet etter kvantevarselet og økte renteheving-forventninger.",
+   "event": "Fed 08.–09.12",
+   "src": [
+    {
+     "t": "The Coin Republic 03.12",
+     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+    },
+    {
+     "t": "CoinDesk 03.12",
+     "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+    }
+   ]
+  },
+  {
+   "nm": "Solana",
+   "name": "Solana",
+   "grp": "core",
+   "dir": "ned",
+   "why": "Rundt $63–65 03.12, ned ca. 11 % siste døgn, mer enn bitcoin i starten av fallet.",
+   "event": "–",
+   "src": [
+    {
+     "t": "The Coin Republic 03.12",
+     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+    },
+    {
+     "t": "CoinDesk 03.12",
+     "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+    }
+   ]
+  },
+  {
+   "nm": "XRP",
+   "name": "XRP",
+   "grp": "core",
+   "dir": "ned",
+   "why": "Rundt $0,86 03.12, ned over 5 % i det brede krypto-fallet.",
+   "event": "–",
+   "src": [
+    {
+     "t": "The Coin Republic 03.12",
+     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+    },
+    {
+     "t": "CoinDesk 03.12",
+     "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+    }
+   ]
+  },
+  {
+   "nm": "BNB",
+   "name": "BNB",
+   "grp": "core",
+   "dir": "ned",
+   "why": "Rundt $508 03.12, ned fra ca. $564 01.12, i det brede krypto-fallet.",
+   "event": "–",
+   "src": [
+    {
+     "t": "The Coin Republic 03.12",
+     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+    }
+   ]
+  },
+  {
+   "nm": "TRON",
+   "name": "TRON",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "En av få mynter i minus 01.12 mens resten av markedet steg ca. 4 %. Har vært mer stabil enn markedet i høst.",
+   "event": "–",
+   "src": [
+    {
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+    }
+   ]
+  },
+  {
+   "nm": "Zcash",
+   "name": "Zcash",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Blant dagens største vinnere 01.12 da markedet steg ca. 4 %, etter et fall på 13,3 % uka til 23.11. Frykt-indeksen står på 12.",
+   "event": "–",
+   "src": [
+    {
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+    }
+   ]
+  },
+  {
+   "nm": "Hyperliquid",
+   "name": "Hyperliquid",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Fidelity har registrert et Hyperliquid-fond i Delaware, et mulig første steg mot en HYPE-ETF (meldt 02.12). HYPE-ETF-ene hadde uttak flere uker i november.",
+   "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
+   "src": [
+    {
+     "t": "KuCoin 02.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
+    }
+   ]
+  },
+  {
+   "nm": "Dogecoin",
+   "name": "Dogecoin",
+   "grp": "top",
+   "dir": "ned",
+   "why": "Ned 6,1 % siste sju dager til 23.11, mer enn bitcoin.",
+   "event": "–",
+   "src": [
+    {
+     "t": "Santiment 23.11",
+     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+    }
+   ]
+  },
+  {
+   "nm": "Monero",
+   "name": "Monero",
+   "grp": "top",
+   "dir": "opp",
+   "why": "Eneste store mynt som steg siste sju dager til 23.11, opp 1,6 %.",
+   "event": "–",
+   "src": [
+    {
+     "t": "Santiment 23.11",
+     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+    }
+   ]
+  },
+  {
+   "nm": "Chainlink",
+   "name": "Chainlink",
+   "grp": "top",
+   "dir": "ned",
+   "why": "Rundt $8,28 03.12, ned ca. 7 % på døgnet i det brede krypto-fallet etter kvantevarselet.",
+   "event": "–",
+   "src": [
+    {
+     "t": "The Block 03.12",
+     "u": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+    }
+   ]
+  },
+  {
+   "nm": "Cardano",
+   "name": "Cardano",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Steg mellom 3,4 og 6,2 % siste døgn til 01.12 sammen med SOL og XRP, mens bitcoin var opp 3,7 %.",
+   "event": "–",
+   "src": [
+    {
+     "t": "CryptoTicker 01.12",
+     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+    }
+   ]
+  },
+  {
+   "nm": "Stellar",
+   "name": "Stellar",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Lite ferske nyheter. Følger i hovedsak resten av kryptomarkedet.",
+   "event": "–",
+   "src": [
+    {
+     "t": "CoinMarketCap",
+     "u": "https://coinmarketcap.com/ja/cmc-ai/stellar/latest-updates/"
+    }
+   ]
+  },
+  {
+   "nm": "NEAR",
+   "name": "NEAR",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Rundt $3,36 18.11 og blant dagens vinnere, med $1,1 mill. i likviderte shortposisjoner. Elliptic-saken om hvitvasking fra 10.11 henger igjen.",
+   "event": "–",
+   "src": [
+    {
+     "t": "Analytics Insight 18.11",
+     "u": "https://www.analyticsinsight.net/news/crypto-market-today-xrp-solana-near-rise-as-bitcoin-holds-near-usd-64500"
+    }
+   ]
+  },
+  {
+   "nm": "Bitcoin Cash",
+   "name": "Bitcoin Cash",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Lite ferske nyheter. Følger bitcoin.",
+   "event": "–",
+   "src": [
+    {
+     "t": "CoinMarketCap",
+     "u": "https://coinmarketcap.com/cmc-ai/bitcoin-cash/latest-updates/"
+    }
+   ]
+  },
+  {
+   "nm": "Litecoin",
+   "name": "Litecoin",
+   "grp": "top",
+   "dir": "opp",
+   "why": "Opp 20,7 % siste 30 dager. Halveringen i 2027 vil redusere nye mynter.",
+   "event": "Halvering 2027",
+   "src": [
+    {
+     "t": "24/7 Wall St 12.10",
+     "u": "https://www.aol.com/articles/cardano-avalanche-litecoin-more-20-190027000.html"
+    }
+   ]
+  },
+  {
+   "nm": "Uniswap",
+   "name": "Uniswap",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "Hackeren flyttet 7,0 mill. UNI 29.10, og UNI falt med markedet 30.10. Standard Chartered venter skifte mot desentraliserte børser og holder kursmål $100 for 2030.",
+   "event": "–",
+   "src": [
+    {
+     "t": "CoinDesk 30.10",
+     "u": "https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead"
+    },
+    {
+     "t": "CryptoTicker 29.10",
+     "u": "https://cryptoticker.io/en/crypto-crash-binance-hack-timeline-liquidations"
+    }
+   ]
+  },
+  {
+   "nm": "Avalanche",
+   "name": "Avalanche",
+   "grp": "top",
+   "dir": "blandet",
+   "why": "AVAX var eneste krypto-ETF-kategori med innstrømning uka til 13.11, men bare $227 000. NYSE-avtalen fra 10.11 står fortsatt.",
+   "event": "–",
+   "src": [
+    {
+     "t": "The Block 14.11",
+     "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
+    }
+   ]
+  },
+  {
+   "nm": "Sui",
+   "name": "Sui",
+   "grp": "top",
+   "dir": "ned",
+   "why": "Falt 11,5 % siste uke og 5,2 % på en dag 13.10, mer enn resten av markedet.",
+   "event": "–",
+   "src": [
+    {
+     "t": "24/7 Wall St 15.10",
+     "u": "https://www.aol.com/articles/bitcoin-fell-2-week-5-143938000.html"
+    },
+    {
+     "t": "KuCoin 29.10",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
+    }
+   ]
+  },
+  {
+   "nm": "Gram (Toncoin)",
+   "name": "Gram (Toncoin)",
+   "grp": "top",
+   "dir": "opp",
+   "why": "Opp 5–8 % siste døgn til 11.11 etter at Telegram-grunnleggeren meldte over 700 000 nye lommebøker på 48 timer.",
+   "event": "Opplåsing 24.03.2027",
+   "src": [
+    {
+     "t": "CoinDesk 11.11",
+     "u": "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
+    },
+    {
+     "t": "KuCoin 11.11",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-11-2026"
+    }
+   ]
+  },
+  {
+   "nm": "SpaceX",
+   "name": "SpaceX",
+   "grp": "stk",
+   "dir": "blandet",
+   "why": "WSJ meldte 29.11 om aksjebyttefusjon med Tesla; SpaceX-aksjen priset til $137,5 gir ca. 3,1 SpaceX-aksjer per Tesla-aksje. Ingen vilkår avtalt, fullføring tidligst neste år.",
+   "event": "Mulig fusjonskunngjøring med Tesla (desember)",
+   "src": [
+    {
+     "t": "WiseVoter 02.12",
+     "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
+    }
+   ]
+  },
+  {
+   "nm": "Microsoft",
+   "name": "Microsoft",
+   "grp": "stk",
+   "dir": "ned",
+   "why": "Falt 2,4 % til ca. $475 01.12, mens Nasdaq steg 1,3 %. EU skal ifølge meldinger utpeke Azure som «portvokter» under DMA-loven.",
+   "event": "–",
+   "src": [
+    {
+     "t": "MarketBeat 01.12",
+     "u": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-stock-price-down-24-whats-next-2026-12-01/"
+    }
+   ]
+  },
+  {
+   "nm": "Tesla",
+   "name": "Tesla",
+   "grp": "stk",
+   "dir": "opp",
+   "why": "Opp nesten 14 % siden Musk bekreftet fusjonssamtaler med SpaceX. Generalforsamlingen 03.12 stemmer ikke over fusjonen; ISS og Glass Lewis anbefaler å stemme mot styreleder Denholm.",
+   "event": "Generalforsamling 03.12 kl. 22 norsk tid, Q4-tall slutten av jan.",
+   "src": [
+    {
+     "t": "Reuters/WHBL 03.12",
+     "u": "https://whbl.com/2026/12/03/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom/"
+    },
+    {
+     "t": "WiseVoter 02.12",
+     "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
+    }
+   ]
+  },
+  {
+   "nm": "Nvidia",
+   "name": "Nvidia",
+   "grp": "stk",
+   "dir": "ned",
+   "why": "Huang sa i Senatet 03.12 at datamaskiner med Nvidia-brikker smugles, men nektet for bevisst salg til Kina. Aksjen lå lavere under det meste av høringen.",
+   "event": "Lukket høring i Etterretningskomiteen 09.12",
+   "src": [
+    {
+     "t": "The Next Web 03.12",
+     "u": "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling"
+    }
+   ]
+  }
+ ]
 }
