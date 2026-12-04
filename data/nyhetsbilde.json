@@ -1,6 +1,6 @@
 {
- "updated": "04.12.2026 kl. 16:42",
- "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +90 000), ledigheten 4,0 %. 10-årsrenten er rundt 5,0 %, og en renteheving 09.12 regnes fortsatt som priset inn. Nasdaq var ned ca. 2 % og Dow svakt opp 04.12 etter OpenAI-meldingen; olje falt ca. 2,5 % til $82.",
+ "updated": "04.12.2026 kl. 17:45",
+ "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +90 000), ledigheten 4,0 %. En renteheving 09.12 regnes fortsatt som priset inn. Nasdaq var ned 1–2,5 % 04.12 etter OpenAI-meldingen; krypto falt videre etter jobbtallene.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -21,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Var nede i $50 042 03.–04.12, laveste på to år. ETF-ene hadde $716 mill. i uttak 03.12, og $2,8 mrd. ble likvidert på ett døgn.",
+   "why": "Falt under $52 000 etter jobbtallene 04.12, rundt $51 600 på ettermiddagen. Bitcoin- og ether-ETF-ene hadde samlet $871 mill. i uttak 03.12.",
    "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "M. Cronin 04.12",
-     "u": "https://www.michaelrcronin.com/post/bitcoin-hits-new-52-week-low-near-50-000-as-quantum-warnings-and-etf-outflows-spark-2-8-billion-li"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     },
     {
-     "t": "KuCoin 04.12",
-     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+     "t": "The Library 04.12",
+     "u": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-extends-its-slide-as-etf-outflows-accelerate-and-risk-aversion-spreads-dec-4-2026/"
     }
    ]
   },
@@ -39,16 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $1 615 04.12, ned ca. 3 % siste døgn, mindre enn bitcoin. Krypto samlet er under $2 billioner etter kvantevarselet.",
+   "why": "Rundt $1 575 ettermiddag 04.12, ned ca. 6 % siste døgn. Ether-ETF-ene hadde $155 mill. i uttak 03.12.",
    "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "Analytics Insight 04.12",
-     "u": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     },
     {
-     "t": "KuCoin 04.12",
-     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+     "t": "The Library 04.12",
+     "u": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-extends-its-slide-as-etf-outflows-accelerate-and-risk-aversion-spreads-dec-4-2026/"
     }
    ]
   },
@@ -135,12 +135,12 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "blandet",
-   "why": "Fidelity har registrert et Hyperliquid-fond i Delaware, et mulig første steg mot en HYPE-ETF (meldt 02.12). HYPE-ETF-ene hadde uttak flere uker i november.",
+   "why": "BlackRock-rapport 04.12 rangerer Hyperliquid først av sju kjeder på inntekt, $748 mill. siste 12 mnd. HYPE likevel ned 7,4 % til $62,40.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "KuCoin 02.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-2-2026"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
@@ -149,12 +149,12 @@
    "name": "Dogecoin",
    "grp": "top",
    "dir": "ned",
-   "why": "Ned 6,1 % siste sju dager til 23.11, mer enn bitcoin.",
+   "why": "Rundt $0,055 04.12, ned ca. 7 % siste døgn. Bloomberg Intelligence mener fallet i memecoins kan tyde på at bunnen nærmer seg.",
    "event": "–",
    "src": [
     {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
@@ -162,13 +162,13 @@
    "nm": "Monero",
    "name": "Monero",
    "grp": "top",
-   "dir": "opp",
-   "why": "Eneste store mynt som steg siste sju dager til 23.11, opp 1,6 %.",
+   "dir": "ned",
+   "why": "Rundt $348 04.12, ned ca. 9 % siste døgn i det brede krypto-fallet.",
    "event": "–",
    "src": [
     {
-     "t": "Santiment 23.11",
-     "u": "https://santimentdata.substack.com/p/santiment-weekly-nov-23-multi-market"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
@@ -218,13 +218,17 @@
    "nm": "NEAR",
    "name": "NEAR",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $3,36 18.11 og blant dagens vinnere, med $1,1 mill. i likviderte shortposisjoner. Elliptic-saken om hvitvasking fra 10.11 henger igjen.",
+   "dir": "opp",
+   "why": "Rundt $3,29 04.12, opp ca. 6–10 % siste døgn mens resten av markedet falt.",
    "event": "–",
    "src": [
     {
-     "t": "Analytics Insight 18.11",
-     "u": "https://www.analyticsinsight.net/news/crypto-market-today-xrp-solana-near-rise-as-bitcoin-holds-near-usd-64500"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
+    },
+    {
+     "t": "The Library 04.12",
+     "u": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-extends-its-slide-as-etf-outflows-accelerate-and-risk-aversion-spreads-dec-4-2026/"
     }
    ]
   },
@@ -246,13 +250,13 @@
    "nm": "Litecoin",
    "name": "Litecoin",
    "grp": "top",
-   "dir": "opp",
-   "why": "Opp 20,7 % siste 30 dager. Halveringen i 2027 vil redusere nye mynter.",
+   "dir": "blandet",
+   "why": "Rundt $39,81 04.12, ned 6,3 % siste døgn. Hashdex la LTC inn i NCIQ-fondet 01.12.",
    "event": "Halvering 2027",
    "src": [
     {
-     "t": "24/7 Wall St 12.10",
-     "u": "https://www.aol.com/articles/cardano-avalanche-litecoin-more-20-190027000.html"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
@@ -279,12 +283,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "AVAX var eneste krypto-ETF-kategori med innstrømning uka til 13.11, men bare $227 000. NYSE-avtalen fra 10.11 står fortsatt.",
+   "why": "Rundt $6,10 04.12, ned 6,2 % siste døgn. Hashdex la AVAX inn i NCIQ-fondet 01.12.",
    "event": "–",
    "src": [
     {
-     "t": "The Block 14.11",
-     "u": "https://www.theblock.co/news/markets/2026-11-14-bitcoin-etfs-lose-1-billion-for-the-second-week-in-a-row-as-crypto-funds-except-one-440337"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
@@ -292,17 +296,13 @@
    "nm": "Sui",
    "name": "Sui",
    "grp": "top",
-   "dir": "ned",
-   "why": "Falt 11,5 % siste uke og 5,2 % på en dag 13.10, mer enn resten av markedet.",
+   "dir": "blandet",
+   "why": "Hashdex la SUI inn i NCIQ-fondet 01.12, sammen med BNB, LTC og AVAX. Ellers følger SUI det brede krypto-fallet.",
    "event": "–",
    "src": [
     {
-     "t": "24/7 Wall St 15.10",
-     "u": "https://www.aol.com/articles/bitcoin-fell-2-week-5-143938000.html"
-    },
-    {
-     "t": "KuCoin 29.10",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-october-29-2026"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
