@@ -1,18 +1,18 @@
 {
- "updated": "03.12.2026 kl. 21:40",
- "note": "Bakteppe: 10-årsrenten rundt 5,06 % og dollarindeksen 104,8; markedet venter renteheving 09.12. Jobbtall fredag 04.12 (ventet 90 000). NSA-varsel om kvanterisiko utløste kryptofall og over $2 mrd. i likvideringer 03.12; bitcoin hentet seg delvis inn utover dagen.",
+ "updated": "04.12.2026 kl. 15:37",
+ "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +90 000), ledigheten 4,0 %. 10-årsrenten falt til ca. 5,03 %; en renteheving på 0,25 prosentpoeng 09.12 er fortsatt fullt priset. Kryptomarkedet er under $2 billioner etter kvantevarselet, og AI-aksjer faller på meldinger om at OpenAI bommer på inntektsmål.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Spot steg 1,5 % til $3 661 02.12. Dollarindeksen 104,8 og 10-årsrenten 5,06 % 03.12, med ventet renteheving 09.12, holder igjen.",
-   "event": "Jobbtall 04.12, Fed 08.–09.12",
+   "why": "Steg nesten 3 % 03.12 som trygg havn under kryptofallet. Spot $3 705 04.12 etter svake jobbtall; renteheving 09.12 er fortsatt fullt priset.",
+   "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "ATFX 03.12",
-     "u": "https://www.atfxcapital.com/en/analysis/market-news/20261203-daily-market-highlight"
+     "t": "Reuters/MarketScreener 04.12",
+     "u": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
     }
    ]
   },
@@ -21,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Falt til $50 730 03.12 etter NSA-varsel om kvanterisiko, hentet seg til ca. $54 400 i New York-formiddagen. Over $2 mrd. likvidert; ETF-ene fikk $190 mill. inn 02.12 etter ti uttaksdager.",
-   "event": "Jobbtall 04.12, Fed 08.–09.12",
+   "why": "Var nede i $50 042 03.–04.12, laveste på to år. ETF-ene hadde $716 mill. i uttak 03.12, og $2,8 mrd. ble likvidert på ett døgn.",
+   "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "TradingNews 03.12",
-     "u": "https://www.tradingnews.com/news/bitcoin-btc-usd-at-54382-eyes-61300-usd-upside-target-after-nsa-quantum-warning-sparks-2b-wipeout"
+     "t": "M. Cronin 04.12",
+     "u": "https://www.michaelrcronin.com/post/bitcoin-hits-new-52-week-low-near-50-000-as-quantum-warnings-and-etf-outflows-spark-2-8-billion-li"
     },
     {
-     "t": "The Block 03.12",
-     "u": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+     "t": "KuCoin 04.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
     }
    ]
   },
@@ -39,16 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $1 515 03.12, ned 8,6 % siste døgn i det brede krypto-fallet etter kvantevarselet og økte renteheving-forventninger.",
+   "why": "Rundt $1 615 04.12, ned ca. 3 % siste døgn, mindre enn bitcoin. Krypto samlet er under $2 billioner etter kvantevarselet.",
    "event": "Fed 08.–09.12",
    "src": [
     {
-     "t": "The Coin Republic 03.12",
-     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+     "t": "Analytics Insight 04.12",
+     "u": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion"
     },
     {
-     "t": "CoinDesk 03.12",
-     "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+     "t": "KuCoin 04.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
     }
    ]
   },
@@ -57,16 +57,16 @@
    "name": "Solana",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $63–65 03.12, ned ca. 11 % siste døgn, mer enn bitcoin i starten av fallet.",
-   "event": "–",
+   "why": "Rundt $68,65 04.12, ned 3,8 % siste døgn. Solana har varslet kvantebeskyttelse med mål om mars 2027.",
+   "event": "Kvantebeskyttelse mars 2027",
    "src": [
     {
-     "t": "The Coin Republic 03.12",
-     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+     "t": "Analytics Insight 04.12",
+     "u": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion"
     },
     {
-     "t": "CoinDesk 03.12",
-     "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+     "t": "KuCoin 04.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
     }
    ]
   },
@@ -75,16 +75,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $0,86 03.12, ned over 5 % i det brede krypto-fallet.",
+   "why": "Rundt $0,86 04.12, ned 8,2 % siste døgn i det brede krypto-fallet.",
    "event": "–",
    "src": [
     {
-     "t": "The Coin Republic 03.12",
-     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
-    },
-    {
-     "t": "CoinDesk 03.12",
-     "u": "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces"
+     "t": "Analytics Insight 04.12",
+     "u": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion"
     }
    ]
   },
@@ -93,12 +89,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $508 03.12, ned fra ca. $564 01.12, i det brede krypto-fallet.",
+   "why": "Rundt $519 04.12, ned 8,0 % siste døgn i det brede krypto-fallet.",
    "event": "–",
    "src": [
     {
-     "t": "The Coin Republic 03.12",
-     "u": "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+     "t": "Analytics Insight 04.12",
+     "u": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion"
     }
    ]
   },
@@ -120,13 +116,17 @@
    "nm": "Zcash",
    "name": "Zcash",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Blant dagens største vinnere 01.12 da markedet steg ca. 4 %, etter et fall på 13,3 % uka til 23.11. Frykt-indeksen står på 12.",
+   "dir": "opp",
+   "why": "Opp 18–21 % siste døgn til 04.12, rundt $939, etter lansering av signaturordningen Bonsai. Kvantesikre mynter steg mens resten falt.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoTicker 01.12",
-     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+     "t": "KuCoin 04.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+    },
+    {
+     "t": "Analytics Insight 04.12",
+     "u": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-tumble-triggers-broad-sell-off-as-market-value-falls-below-usd-2-trillion"
     }
    ]
   },
@@ -310,17 +310,13 @@
    "nm": "Gram (Toncoin)",
    "name": "Gram (Toncoin)",
    "grp": "top",
-   "dir": "opp",
-   "why": "Opp 5–8 % siste døgn til 11.11 etter at Telegram-grunnleggeren meldte over 700 000 nye lommebøker på 48 timer.",
-   "event": "Opplåsing 24.03.2027",
+   "dir": "blandet",
+   "why": "Opplåsing av ca. 1,19 % av sirkulerende mengde 06.12. Ellers følger GRAM det brede krypto-fallet.",
+   "event": "Opplåsing 06.12",
    "src": [
     {
-     "t": "CoinDesk 11.11",
-     "u": "https://www.coindesk.com/markets/2026/11/11/bitcoin-sits-out-stock-rebound-as-etf-outflows-extend-to-fourth-day"
-    },
-    {
-     "t": "KuCoin 11.11",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-november-11-2026"
+     "t": "KuCoin 04.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
     }
    ]
   },
@@ -329,12 +325,12 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "blandet",
-   "why": "WSJ meldte 29.11 om aksjebyttefusjon med Tesla; SpaceX-aksjen priset til $137,5 gir ca. 3,1 SpaceX-aksjer per Tesla-aksje. Ingen vilkår avtalt, fullføring tidligst neste år.",
-   "event": "Mulig fusjonskunngjøring med Tesla (desember)",
+   "why": "Teslas styreleder sa 03.12 at det ikke er enighet om fusjonen og ingen garanti for avtale. Partene sikter ifølge CNBC mot vilkår før jul.",
+   "event": "Mulig fusjonsavtale med Tesla før jul",
    "src": [
     {
-     "t": "WiseVoter 02.12",
-     "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
+     "t": "Yahoo Finance 03.12",
+     "u": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
     }
    ]
   },
@@ -343,12 +339,12 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Falt 2,4 % til ca. $475 01.12, mens Nasdaq steg 1,3 %. EU skal ifølge meldinger utpeke Azure som «portvokter» under DMA-loven.",
+   "why": "Ned ca. 2 % før åpning 04.12 etter WSJ-melding om at OpenAI, der Microsoft er største eier, står på ca. $50 mrd. i årlig inntekt, under eget mål.",
    "event": "–",
    "src": [
     {
-     "t": "MarketBeat 01.12",
-     "u": "https://www.marketbeat.com/instant-alerts/price-microsoft-nasdaq-msft-stock-price-down-24-whats-next-2026-12-01/"
+     "t": "Blockonomi 04.12",
+     "u": "https://blockonomi.com/todays-market-movers-nvidia-oracle-microsoft-slide-on-openai-sales-miss-as-sentinelone-surges/"
     }
    ]
   },
@@ -356,17 +352,13 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "opp",
-   "why": "Opp nesten 14 % siden Musk bekreftet fusjonssamtaler med SpaceX. Generalforsamlingen 03.12 stemmer ikke over fusjonen; ISS og Glass Lewis anbefaler å stemme mot styreleder Denholm.",
-   "event": "Generalforsamling 03.12 kl. 22 norsk tid, Q4-tall slutten av jan.",
+   "dir": "blandet",
+   "why": "Generalforsamlingen 03.12 gjenvalgte Musk, Denholm og Straubel. Denholm sa det ikke er enighet om SpaceX-fusjonen; partene sikter ifølge CNBC mot vilkår før jul.",
+   "event": "Mulig fusjonsavtale før jul, Q4-tall slutten av jan.",
    "src": [
     {
-     "t": "Reuters/WHBL 03.12",
-     "u": "https://whbl.com/2026/12/03/tesla-shareholders-set-to-meet-as-spacex-merger-talks-loom/"
-    },
-    {
-     "t": "WiseVoter 02.12",
-     "u": "https://wisevoter.com/world/us/2026/12/02/tesla-spacex-discuss-stock-swap-merger"
+     "t": "Yahoo Finance 03.12",
+     "u": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
     }
    ]
   },
@@ -375,12 +367,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Huang sa i Senatet 03.12 at datamaskiner med Nvidia-brikker smugles, men nektet for bevisst salg til Kina. Aksjen lå lavere under det meste av høringen.",
-   "event": "Lukket høring i Etterretningskomiteen 09.12",
+   "why": "Falt ca. 7 % 04.12 etter Semafor-melding om forsinket kvartalsrapport (10-Q) og svak OpenAI-inntekt. Sluttkurs 03.12 var $150,57.",
+   "event": "Frist 10-Q med utsettelse 09.12; lukket høring 09.12",
    "src": [
     {
-     "t": "The Next Web 03.12",
-     "u": "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling"
+     "t": "Trading & Inv. News 04.12",
+     "u": "https://www.tradingandinvestmentnews.co.uk/nvidia-10-q-delay-shares-fall/"
+    },
+    {
+     "t": "Yahoo Finance 04.12",
+     "u": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
     }
    ]
   }
