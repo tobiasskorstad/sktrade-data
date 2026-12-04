@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:18+00:00",
+ "updated": "2026-12-04T02:30+00:00",
  "failed": [],
  "markets": [
   {
@@ -9,8 +9,8 @@
    "tv": "TVC:SILVER",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4759
+   "last": 20790,
+   "n": 4760
   },
   {
    "key": "COPPER",
@@ -19,8 +19,8 @@
    "tv": "COMEX:HG1!",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4760
+   "last": 20790,
+   "n": 4761
   },
   {
    "key": "PLATINUM",
@@ -29,8 +29,8 @@
    "tv": "TVC:PLATINUM",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4475
+   "last": 20790,
+   "n": 4476
   },
   {
    "key": "WTI",
@@ -39,8 +39,8 @@
    "tv": "TVC:USOIL",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4758
+   "last": 20790,
+   "n": 4759
   },
   {
    "key": "BRENT",
@@ -49,8 +49,8 @@
    "tv": "TVC:UKOIL",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4708
+   "last": 20790,
+   "n": 4709
   },
   {
    "key": "NATGAS",
@@ -59,8 +59,8 @@
    "tv": "NYMEX:NG1!",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4761
+   "last": 20790,
+   "n": 4762
   },
   {
    "key": "WHEAT",
@@ -69,8 +69,8 @@
    "tv": "CBOT:ZW1!",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4759
+   "last": 20790,
+   "n": 4760
   },
   {
    "key": "SP500",
@@ -79,8 +79,8 @@
    "tv": "SP:SPX",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4760
+   "last": 20790,
+   "n": 4761
   },
   {
    "key": "NDX",
@@ -89,8 +89,8 @@
    "tv": "NASDAQ:NDX",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20789,
-   "n": 4760
+   "last": 20790,
+   "n": 4761
   },
   {
    "key": "EUR",
@@ -99,8 +99,8 @@
    "tv": "FX:EURUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20789,
-   "n": 4908
+   "last": 20791,
+   "n": 4910
   },
   {
    "key": "JPY",
@@ -109,8 +109,8 @@
    "tv": "FX_IDC:JPYUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20789,
-   "n": 4908
+   "last": 20791,
+   "n": 4910
   },
   {
    "key": "GOOGL",
