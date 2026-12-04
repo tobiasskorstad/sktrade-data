@@ -1,6 +1,6 @@
 {
- "updated": "04.12.2026 kl. 20:41",
- "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +90 000), ledigheten 4,0 %. En renteheving 09.12 regnes fortsatt som priset inn. AI-uro etter OpenAI-meldingen trakk Nasdaq 100 ned 1,5 % og S&P 500 ned 0,8 % 04.12, mens Dow var opp 0,2 %; krypto falt videre.",
+ "updated": "04.12.2026 kl. 21:41",
+ "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +86 000–90 000), ledigheten 4,0 %. En renteheving 09.12 regnes fortsatt som priset inn. AI-salget forsterket seg utover 04.12: Nasdaq 100-fondet QQQ var ned 2,6 % og S&P 500-fondet SPY ned 1,4 % kl. 19 norsk tid; krypto falt videre.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -371,16 +371,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Falt ca. 7 % 04.12 etter Semafor-melding om forsinket kvartalsrapport (10-Q) og svak OpenAI-inntekt. Sluttkurs 03.12 var $150,57.",
+   "why": "Ned ca. 8 % til rundt $138,83 04.12 etter Semafor-melding om at 10-Q-fristen trolig blir sprukket, svak OpenAI-inntekt og granskingen av Jensen Huang.",
    "event": "Frist 10-Q med utsettelse 09.12; lukket høring 09.12",
    "src": [
     {
-     "t": "Trading & Inv. News 04.12",
-     "u": "https://www.tradingandinvestmentnews.co.uk/nvidia-10-q-delay-shares-fall/"
+     "t": "Motley Fool 04.12",
+     "u": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/"
     },
     {
-     "t": "Yahoo Finance 04.12",
-     "u": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"
+     "t": "StockTitan 04.12",
+     "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-4-2026"
     }
    ]
   }
