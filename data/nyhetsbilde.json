@@ -1,15 +1,19 @@
 {
- "updated": "04.12.2026 kl. 18:41",
- "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +90 000), ledigheten 4,0 %. En renteheving 09.12 regnes fortsatt som priset inn. Nasdaq var ned 1–2,5 % 04.12 etter OpenAI-meldingen; krypto falt videre etter jobbtallene.",
+ "updated": "04.12.2026 kl. 19:41",
+ "note": "Bakteppe: Jobbtallene 04.12 viste −6 000 arbeidsplasser (ventet +90 000), ledigheten 4,0 %. En renteheving 09.12 regnes fortsatt som priset inn. Ny AI-uro etter OpenAI-meldingen trakk Nasdaq og gull ned 04.12; krypto falt videre.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Steg nesten 3 % 03.12 som trygg havn under kryptofallet. Spot $3 705 04.12 etter svake jobbtall; renteheving 09.12 er fortsatt fullt priset.",
+   "why": "Falt under $3 700 04.12 da AI-salget etter OpenAI-meldingen spredte seg, etter å ha hentet seg inn på svake jobbtall. Ligger likevel an til andre ukeoppgang på rad.",
    "event": "Fed 08.–09.12",
    "src": [
+    {
+     "t": "Trading Economics 04.12",
+     "u": "https://tradingeconomics.com/commodity/gold/news/509288"
+    },
     {
      "t": "Reuters/MarketScreener 04.12",
      "u": "https://www.marketscreener.com/news/gold-pares-losses-sharply-after-weak-us-jobs-data-eases-higher-rate-worries-ce7851d2dd8af226"
