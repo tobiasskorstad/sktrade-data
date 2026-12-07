@@ -1,6 +1,6 @@
 {
- "updated": "07.12.2026 kl. 17:36",
- "note": "Bakteppe: Fed ventes å heve renten 09.12 (ca. 95 % sannsynlighet ifølge CME FedWatch), og KPI for november kommer 10.12. Dollarindeksen nådde årets høyeste 04.12. Krypto falt kraftig i helgen, bitcoin under $41 000, men hentet seg inn til rundt $48 000 07.12; Nvidia ned igjen før åpning.",
+ "updated": "07.12.2026 kl. 18:36",
+ "note": "Bakteppe: Fed ventes å heve renten 09.12 (ca. 95 % sannsynlighet ifølge CME FedWatch), og KPI for november kommer 10.12. Dollarindeksen nådde årets høyeste 04.12. Krypto falt kraftig i helgen, bitcoin under $41 000, men hentet seg inn til rundt $48 000 07.12; Nvidia ned ca. 5–6 % før åpning 07.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -371,9 +371,13 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Stengte 04.12 på $138,81 (−7,8 %) og var ned ca. 4 % før åpning 07.12 etter CBS-melding om FBI-etterforskning av Alice Huang. Justisministeren sier Jensen Huang ikke er mål.",
+   "why": "Stengte 04.12 på $138,81 (−7,8 %) og lå rundt $131 (−5,6 %) før åpning 07.12 etter melding om FBI-etterforskning av Alice Huang. Justisministeren sier det ikke finnes bevis mot Jensen Huang.",
    "event": "Frist 10-Q 09.12; lukket høring 10.12",
    "src": [
+    {
+     "t": "Blockonomi 07.12",
+     "u": "https://blockonomi.com/nvidia-nvda-stock-slips-to-131-premarket-as-doj-probe-adds-pressure/"
+    },
     {
      "t": "Forbes 07.12",
      "u": "https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang/"
