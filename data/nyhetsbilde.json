@@ -1,6 +1,6 @@
 {
- "updated": "08.12.2026 kl. 17:36",
- "note": "Bakteppe: Fed-møtet startet 08.12, og Polymarket priser 97 % sjanse for heving til 4,00–4,25 % 09.12; KPI for november kommer 10.12. Tiårsrenten rundt 4,99 %, WTI rundt $82. Aksjene startet svakt 08.12 etter Nasdaq-fallet på 1,5 % dagen før; krypto i ekstrem frykt.",
+ "updated": "08.12.2026 kl. 18:40",
+ "note": "Bakteppe: Fed-møtet startet 08.12, og markedet priser en heving på 0,25 prosentpoeng 09.12; KPI for november kommer 10.12. S&P 500 lå flatt formiddag 08.12 etter et lite løft fra skyselskapene. Krypto er fortsatt i ekstrem frykt, med bitcoin rundt $46 300.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -77,12 +77,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $465 07.12, opp ca. 6 % på døgnet, men under $519 fra 04.12.",
+   "why": "Rundt $439 ettermiddag 08.12, ned 2,4 % på døgnet og godt under $519 fra 04.12.",
    "event": "–",
    "src": [
     {
-     "t": "CoinAlert News 07.12",
-     "u": "https://coinalertnews.com/news/2026/12/07/bitcoin-dogecoin-crypto-market-rally"
+     "t": "Cointelegraph 08.12",
+     "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates"
     }
    ]
   },
@@ -159,9 +159,13 @@
    "name": "Monero",
    "grp": "top",
    "dir": "opp",
-   "why": "Opp 9,9 % morgen 08.12 etter ca. 20 % oppgang søndag. Prosjektet bekreftet 05.12 en plan for kvantesikker kryptografi (FCMP++).",
+   "why": "Rundt $333 ettermiddag 08.12, opp 6,7 % og størst blant de store myntene. Prosjektet bekreftet 05.12 en plan for kvantesikker kryptografi (FCMP++).",
    "event": "–",
    "src": [
+    {
+     "t": "Cointelegraph 08.12",
+     "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates"
+    },
     {
      "t": "CoinDesk 08.12",
      "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
@@ -173,12 +177,12 @@
    "name": "Chainlink",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $8,28 03.12, ned ca. 7 % på døgnet i det brede krypto-fallet etter kvantevarselet.",
+   "why": "Rundt $7,27 ettermiddag 08.12, ned 2,3 % på døgnet og under $8,28 fra 03.12.",
    "event": "–",
    "src": [
     {
-     "t": "The Block 03.12",
-     "u": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+     "t": "Cointelegraph 08.12",
+     "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates"
     }
    ]
   },
@@ -334,17 +338,17 @@
    "nm": "Microsoft",
    "name": "Microsoft",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Falt 8,7 % uken til 04.12, til ca. $450, verste uke siden mars 2020, etter M365-utfallet og svakere OpenAI-vekst. Steg litt 07.12.",
+   "dir": "blandet",
+   "why": "Opp 2,4 % formiddag 08.12 og ledet skyselskapenes rekyl, etter −8,7 % til ca. $450 uken til 04.12, verste uke siden mars 2020.",
    "event": "–",
    "src": [
     {
-     "t": "Mitrade 06.12",
-     "u": "https://www.mitrade.com/insights/news/live-news/article-8-2297895-20261206"
+     "t": "Reuters/MarketScreener 08.12",
+     "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
     },
     {
-     "t": "Yahoo Finance 07.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+     "t": "Mitrade 06.12",
+     "u": "https://www.mitrade.com/insights/news/live-news/article-8-2297895-20261206"
     }
    ]
   },
@@ -353,9 +357,13 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 1,4 % tidlig 08.12 etter −10,4 % til $368,12 dagen før. Uten SpaceX-fusjonen øker presset for å forsvare robotaxi- og robotsatsingen.",
+   "why": "Ned 3,3 % formiddag 08.12 etter −10,4 % til $368,12 dagen før, da fusjonssamtalene med SpaceX ble avsluttet.",
    "event": "Q4-tall slutten av jan.",
    "src": [
+    {
+     "t": "Reuters/MarketScreener 08.12",
+     "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
+    },
     {
      "t": "Schwab 08.12",
      "u": "https://www.schwab.com/learn/story/stock-market-update-open"
@@ -367,12 +375,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Svinget mellom pluss og minus 08.12 etter fire fall på rad (ca. −16 %). Semafor melder at 10-Q kan bli utsatt igjen; Trump forsvarte selskapet.",
+   "why": "Flat formiddag 08.12 etter fire fall på rad (over −16 %). Selskapet har utsatt 10-Q, som nå skal leveres onsdag 09.12.",
    "event": "Frist 10-Q 09.12; lukket høring 10.12",
    "src": [
     {
-     "t": "Schwab 08.12",
-     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+     "t": "Reuters/MarketScreener 08.12",
+     "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
     },
     {
      "t": "Yahoo Finance 08.12",
