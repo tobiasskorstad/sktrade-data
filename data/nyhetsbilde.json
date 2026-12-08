@@ -1,18 +1,18 @@
 {
- "updated": "07.12.2026 kl. 21:36",
- "note": "Bakteppe: Fed ventes å heve renten 09.12 (ca. 95 % sannsynlighet ifølge CME FedWatch), og KPI for november kommer 10.12. Dollarindeksen nådde årets høyeste 04.12. Krypto falt kraftig i helgen, bitcoin under $41 000, men hentet seg inn til rundt $48 000 07.12; Nvidia ned ca. 5–6 % før åpning 07.12.",
+ "updated": "08.12.2026 kl. 15:37",
+ "note": "Bakteppe: Fed starter rentemøtet 08.12, og markedet priser ca. 95 % sannsynlighet for renteheving 09.12; KPI for november kommer 10.12. Tiårsrenten rundt 5,0 %, og Brent nær $92 etter fall i november. Nasdaq falt ca. 1,5 % 07.12 da Nvidia og Tesla trakk ned; krypto er stabil i ekstrem frykt (indeks 4).",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Spot falt 0,5 % til $3 771 morgen 07.12 på sterk dollar og priset renteheving, etter ca. 3,7 % oppgang forrige uke.",
+   "why": "Holdt seg rundt $3 780 07.12 (−0,1 %) mens aksjene falt. Sterk dollar og priset renteheving holder igjen.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "Discovery Alert 07.12",
-     "u": "https://discoveryalert.com/news/gold-price-fed-hike-cpi-december-2026/"
+     "t": "Yahoo Finance 07.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"
     }
    ]
   },
@@ -21,16 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Falt under $41 000 i helgen, laveste på nesten tre år, men hentet seg inn til rundt $48 200 07.12 (+9,5 % på døgnet). Frykt-indeksen står på 8.",
+   "why": "Rundt $47 500 morgen 08.12, lite endret. Spot-ETF-ene fikk $214 mill. inn 07.12, første innstrømning siden onsdag, men frykt-indeksen står på 4.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "KuCoin 07.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026"
-    },
-    {
-     "t": "CoinAlert News 07.12",
-     "u": "https://coinalertnews.com/news/2026/12/07/bitcoin-dogecoin-crypto-market-rally"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -39,16 +35,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 494 07.12, opp 7,3 % på døgnet etter helgefallet. ETH/BTC har steget ca. 14 %.",
+   "why": "Rundt $1 448 morgen 08.12 (−0,3 %). Negativ finansieringsrente og mye handel i salgsopsjoner til $800 for 18.12.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "CoinAlert News 07.12",
-     "u": "https://coinalertnews.com/news/2026/12/07/bitcoin-dogecoin-crypto-market-rally"
-    },
-    {
-     "t": "Benzinga/TradingView 06.12",
-     "u": "https://www.tradingview.com/news/benzinga:2474e425a094b:0-bitcoin-ethereum-xrp-dogecoin-recover-as-investors-grapple-extreme-fear-analyst-says-a-btc-retest-of-58-000-wouldn-t-be-weird/"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -57,16 +49,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $62 07.12, opp ca. 5 % på døgnet, men fortsatt under nivået $68,65 fra 04.12.",
+   "why": "Rundt $60,03 morgen 08.12, ned 1,5 %, og fortsatt under $68,65 fra 04.12.",
    "event": "Kvantebeskyttelse mars 2027",
    "src": [
     {
-     "t": "CoinAlert News 07.12",
-     "u": "https://coinalertnews.com/news/2026/12/07/bitcoin-dogecoin-crypto-market-rally"
-    },
-    {
-     "t": "Benzinga/TradingView 06.12",
-     "u": "https://www.tradingview.com/news/benzinga:2474e425a094b:0-bitcoin-ethereum-xrp-dogecoin-recover-as-investors-grapple-extreme-fear-analyst-says-a-btc-retest-of-58-000-wouldn-t-be-weird/"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -75,12 +63,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,80 07.12, opp ca. 7 % på døgnet etter helgefallet, men under $0,86 fra 04.12.",
+   "why": "Rundt $0,80 morgen 08.12, opp 2,3 %, men under $0,86 fra 04.12.",
    "event": "–",
    "src": [
     {
-     "t": "CoinAlert News 07.12",
-     "u": "https://coinalertnews.com/news/2026/12/07/bitcoin-dogecoin-crypto-market-rally"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -116,17 +104,13 @@
    "nm": "Zcash",
    "name": "Zcash",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $798 07.12, ned ca. 3 % på døgnet. Utvikleren ZODL motsetter seg en sikkerhetsavstemning blant eierne som avsluttes 08.12.",
+   "dir": "ned",
+   "why": "Falt 8,3 % morgen 08.12, mest blant de store myntene. Eieravstemningen om sikkerhetstiltak, som utvikleren ZODL motsetter seg, avsluttes 08.12.",
    "event": "Avstemning avsluttes 08.12",
    "src": [
     {
-     "t": "KuCoin 07.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026"
-    },
-    {
-     "t": "CoinAlert News 07.12",
-     "u": "https://coinalertnews.com/news/2026/12/07/bitcoin-dogecoin-crypto-market-rally"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -135,9 +119,13 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "blandet",
-   "why": "BlackRock-rapport 04.12 rangerer Hyperliquid først av sju kjeder på inntekt, $748 mill. siste 12 mnd. HYPE likevel ned 7,4 % til $62,40.",
+   "why": "Rundt $59,42 morgen 08.12 (+0,3 %). BlackRock-rapport 04.12 rangerte Hyperliquid først på inntekt, $748 mill. siste 12 mnd.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
+    {
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+    },
     {
      "t": "Bitcoin Sistemi 04.12",
      "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
@@ -167,12 +155,12 @@
    "name": "Monero",
    "grp": "top",
    "dir": "opp",
-   "why": "Opp ca. 20 % siste døgn til kvelden 06.12, blant de største vinnerne i krypto-rekylen.",
+   "why": "Opp 9,9 % morgen 08.12 etter ca. 20 % oppgang søndag. Prosjektet bekreftet 05.12 en plan for kvantesikker kryptografi (FCMP++).",
    "event": "–",
    "src": [
     {
-     "t": "Benzinga/TradingView 06.12",
-     "u": "https://www.tradingview.com/news/benzinga:2474e425a094b:0-bitcoin-ethereum-xrp-dogecoin-recover-as-investors-grapple-extreme-fear-analyst-says-a-btc-retest-of-58-000-wouldn-t-be-weird/"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -255,12 +243,12 @@
    "name": "Litecoin",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $39,81 04.12, ned 6,3 % siste døgn. Hashdex la LTC inn i NCIQ-fondet 01.12.",
+   "why": "Opp 2,5 % morgen 08.12, mens åpne posisjoner i terminmarkedet steg 19,4 %. Hashdex la LTC inn i NCIQ-fondet 01.12.",
    "event": "Halvering 2027",
    "src": [
     {
-     "t": "Bitcoin Sistemi 04.12",
-     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
+     "t": "CoinDesk 08.12",
+     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
     }
    ]
   },
@@ -329,12 +317,12 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Teslas styreleder sa 03.12 at det ikke er enighet om fusjonen og ingen garanti for avtale. Partene sikter ifølge CNBC mot vilkår før jul.",
-   "event": "Mulig fusjonsavtale med Tesla før jul",
+   "why": "Tesla og SpaceX avsluttet fusjonssamtalene 07.12 uten enighet om vilkår. SpaceX steg opptil 3,5 % før åpning, men ga tilbake gevinsten.",
+   "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 03.12",
-     "u": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+     "t": "Yahoo Finance 07.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
     }
    ]
   },
@@ -343,12 +331,16 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 2 % før åpning 04.12 etter WSJ-melding om at OpenAI, der Microsoft er største eier, står på ca. $50 mrd. i årlig inntekt, under eget mål.",
+   "why": "Falt 8,7 % uken til 04.12, til ca. $450, verste uke siden mars 2020, etter M365-utfallet og svakere OpenAI-vekst. Steg litt 07.12.",
    "event": "–",
    "src": [
     {
-     "t": "Blockonomi 04.12",
-     "u": "https://blockonomi.com/todays-market-movers-nvidia-oracle-microsoft-slide-on-openai-sales-miss-as-sentinelone-surges/"
+     "t": "Mitrade 06.12",
+     "u": "https://www.mitrade.com/insights/news/live-news/article-8-2297895-20261206"
+    },
+    {
+     "t": "Yahoo Finance 07.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
     }
    ]
   },
@@ -356,13 +348,13 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Generalforsamlingen 03.12 gjenvalgte Musk, Denholm og Straubel. Denholm sa det ikke er enighet om SpaceX-fusjonen; partene sikter ifølge CNBC mot vilkår før jul.",
-   "event": "Mulig fusjonsavtale før jul, Q4-tall slutten av jan.",
+   "dir": "ned",
+   "why": "Stengte 07.12 på $368,12 (−10,4 %), ca. $175 mrd. i tapt verdi, etter at fusjonssamtalene med SpaceX ble avsluttet uten enighet.",
+   "event": "Q4-tall slutten av jan.",
    "src": [
     {
-     "t": "Yahoo Finance 03.12",
-     "u": "https://finance.yahoo.com/technology/article/tesla-leaves-shareholders-in-the-dark-on-potential-spacex-merger-225848049.html"
+     "t": "Yahoo Finance 07.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
     }
    ]
   },
@@ -371,16 +363,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Stengte 04.12 på $138,81 (−7,8 %) og lå rundt $131 (−5,6 %) før åpning 07.12 etter melding om FBI-etterforskning av Alice Huang. Justisministeren sier det ikke finnes bevis mot Jensen Huang.",
+   "why": "Stengte 07.12 på $130,87 (−5,7 %), ca. 16 % ned på fire dager, etter utsatt 10-Q. Citigroup kuttet kursmålet fra $240 til $190.",
    "event": "Frist 10-Q 09.12; lukket høring 10.12",
    "src": [
     {
-     "t": "Blockonomi 07.12",
-     "u": "https://blockonomi.com/nvidia-nvda-stock-slips-to-131-premarket-as-doj-probe-adds-pressure/"
-    },
-    {
-     "t": "Forbes 07.12",
-     "u": "https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang/"
+     "t": "Yahoo Finance 07.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
     }
    ]
   }
