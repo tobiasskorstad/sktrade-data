@@ -1,18 +1,18 @@
 {
- "updated": "08.12.2026 kl. 16:36",
- "note": "Bakteppe: Fed starter rentemøtet 08.12, og markedet priser ca. 95 % sannsynlighet for renteheving 09.12; KPI for november kommer 10.12. Tiårsrenten rundt 5,0 %, og Brent nær $92 etter fall i november. Nasdaq falt ca. 1,5 % 07.12 da Nvidia og Tesla trakk ned; krypto er stabil i ekstrem frykt (indeks 4).",
+ "updated": "08.12.2026 kl. 17:36",
+ "note": "Bakteppe: Fed-møtet startet 08.12, og Polymarket priser 97 % sjanse for heving til 4,00–4,25 % 09.12; KPI for november kommer 10.12. Tiårsrenten rundt 4,99 %, WTI rundt $82. Aksjene startet svakt 08.12 etter Nasdaq-fallet på 1,5 % dagen før; krypto i ekstrem frykt.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Holdt seg rundt $3 780 07.12 (−0,1 %) mens aksjene falt. Sterk dollar og priset renteheving holder igjen.",
+   "why": "Rundt $3 790 morgen 08.12 (+0,1 %), lite endret foran Fed. Sterk dollar og priset renteheving holder igjen.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "Yahoo Finance 07.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html"
+     "t": "Schwab 08.12",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
     }
    ]
   },
@@ -21,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $47 500 morgen 08.12, lite endret. Spot-ETF-ene fikk $214 mill. inn 07.12, første innstrømning siden onsdag, men frykt-indeksen står på 4.",
+   "why": "Falt til rundt $46 300 08.12 etter forsøk over $48 000. ETF-ene fikk $214 mill. inn 07.12 etter $1,8 mrd. ut på fem dager til 04.12.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "CoinDesk 08.12",
-     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+     "t": "crypto.news 08.12",
+     "u": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
     }
    ]
   },
@@ -35,12 +35,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 448 morgen 08.12 (−0,3 %). Negativ finansieringsrente og mye handel i salgsopsjoner til $800 for 18.12.",
+   "why": "Rundt $1 412 08.12, ned ca. 3 % på døgnet. Negativ finansieringsrente og mye handel i salgsopsjoner foran Fed.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "CoinDesk 08.12",
-     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+     "t": "crypto.news 08.12",
+     "u": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
     }
    ]
   },
@@ -105,12 +105,16 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "ned",
-   "why": "Falt 8,3 % morgen 08.12, mest blant de store myntene. Eieravstemningen om sikkerhetstiltak, som utvikleren ZODL motsetter seg, avsluttes 08.12.",
-   "event": "Avstemning avsluttes 08.12",
+   "why": "Eieravstemningen 08.12 ga over 99 % støtte til tre kvantesikringstiltak, men utvikleren ZODL avviser avstemningen som bindende. ZEC rundt $739 (−5 %).",
+   "event": "Bonsai-signaturer «innen uker»",
    "src": [
     {
-     "t": "CoinDesk 08.12",
-     "u": "https://www.coindesk.com/markets/2026/12/08/bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision"
+     "t": "KuCoin 08.12",
+     "u": "https://www.kucoin.com/news/flash/zcash-holders-vote-over-99-support-for-three-post-quantum-security-measures"
+    },
+    {
+     "t": "crypto.news 06.12",
+     "u": "https://crypto.news/zcash-zodl-rejects-coinholder-quantum-security-vote/"
     }
    ]
   },
@@ -349,12 +353,12 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Stengte 07.12 på $368,12 (−10,4 %), ca. $175 mrd. i tapt verdi, etter at fusjonssamtalene med SpaceX ble avsluttet uten enighet.",
+   "why": "Ned 1,4 % tidlig 08.12 etter −10,4 % til $368,12 dagen før. Uten SpaceX-fusjonen øker presset for å forsvare robotaxi- og robotsatsingen.",
    "event": "Q4-tall slutten av jan.",
    "src": [
     {
-     "t": "Yahoo Finance 07.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+     "t": "Schwab 08.12",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
     }
    ]
   },
@@ -363,12 +367,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Stengte 07.12 på $130,87 (−5,7 %), ca. 16 % ned på fire dager, etter utsatt 10-Q. Citigroup kuttet kursmålet fra $240 til $190.",
+   "why": "Svinget mellom pluss og minus 08.12 etter fire fall på rad (ca. −16 %). Semafor melder at 10-Q kan bli utsatt igjen; Trump forsvarte selskapet.",
    "event": "Frist 10-Q 09.12; lukket høring 10.12",
    "src": [
     {
-     "t": "Yahoo Finance 07.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+     "t": "Schwab 08.12",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+    },
+    {
+     "t": "Yahoo Finance 08.12",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html"
     }
    ]
   }
