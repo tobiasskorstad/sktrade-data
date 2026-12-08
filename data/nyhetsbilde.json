@@ -1,6 +1,6 @@
 {
- "updated": "08.12.2026 kl. 19:41",
- "note": "Bakteppe: Fed-møtet startet 08.12, og markedet priser en heving på 0,25 prosentpoeng 09.12; KPI for november kommer 10.12. S&P 500 lå flatt formiddag 08.12 etter et lite løft fra skyselskapene. Krypto er fortsatt i ekstrem frykt, med bitcoin rundt $46 300.",
+ "updated": "08.12.2026 kl. 20:45",
+ "note": "Bakteppe: FedWatch priser 100 % sjanse for renteheving 09.12 (vedtak kl. 20 norsk tid), med 6,5 % sjanse for 0,5 prosentpoeng. Indeksene ga fra seg en liten morgengevinst 08.12 da chipaksjene snudde ned. KPI for november kommer 10.12; krypto er fortsatt i ekstrem frykt.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -375,16 +375,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Flat formiddag 08.12 etter fire fall på rad (over −16 %). Selskapet har utsatt 10-Q, som nå skal leveres onsdag 09.12.",
-   "event": "Frist 10-Q 09.12; lukket høring 10.12",
+   "why": "Snudde til minus 08.12 da chipaksjene svekket seg, etter fire fall på rad (over −16 %). Forsinket 10-Q skal leveres innen kl. 17:30 ET 09.12.",
+   "event": "10-Q 09.12; lukket høring 10.12",
    "src": [
     {
-     "t": "Reuters/MarketScreener 08.12",
-     "u": "https://www.marketscreener.com/news/s-p-500-nasdaq-edge-higher-as-hyperscalers-lead-recovery-ahead-of-fed-meeting-ce7850dada8ff221"
+     "t": "Kiplinger 08.12",
+     "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
     },
     {
      "t": "Yahoo Finance 08.12",
-     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-4-day-losing-streak-as-trump-defends-company-chip-sector-rises-133924753.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     }
    ]
   }
