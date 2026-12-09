@@ -1,6 +1,6 @@
 {
- "updated": "08.12.2026 kl. 21:35",
- "note": "Bakteppe: FedWatch priser 100 % sjanse for renteheving 09.12 (vedtak kl. 20 norsk tid), med 6,5 % sjanse for 0,5 prosentpoeng. Indeksene ga fra seg en liten morgengevinst 08.12 da chipaksjene snudde ned. KPI for november kommer 10.12; krypto er fortsatt i ekstrem frykt.",
+ "updated": "09.12.2026 kl. 15:42",
+ "note": "Bakteppe: FedWatch priset 94,9 % for renteheving på 0,25 prosentpoeng i kveld (vedtak kl. 20 norsk tid); Trump-rådgiver skal ha presset Fed-styret til rentekutt. S&P 500 steg 0,5 % 08.12, og 10-årsrenten falt under 5 %. KPI kommer 10.12, og en nedstengning av statsforvaltningen kan starte 11.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -21,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Falt til rundt $46 300 08.12 etter forsøk over $48 000. ETF-ene fikk $214 mill. inn 07.12 etter $1,8 mrd. ut på fem dager til 04.12.",
+   "why": "Rundt $47 500 morgen 09.12. ETF-ene fikk $418 mill. inn 08.12, ca. $632 mill. på to dager, men Binance fikk inn 115 000 BTC første uke i desember.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "crypto.news 08.12",
-     "u": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
+     "t": "crypto.news 09.12",
+     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
     }
    ]
   },
@@ -35,12 +35,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 412 08.12, ned ca. 3 % på døgnet. Negativ finansieringsrente og mye handel i salgsopsjoner foran Fed.",
+   "why": "Rundt $1 419 morgen 09.12, ned 2,1 % på døgnet. Holder seg over $1 400 foran Fed-vedtaket.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "crypto.news 08.12",
-     "u": "https://crypto.news/bitcoin-fed-rate-hike-preview/"
+     "t": "crypto.news 09.12",
+     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
     }
    ]
   },
@@ -77,12 +77,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $439 ettermiddag 08.12, ned 2,4 % på døgnet og godt under $519 fra 04.12.",
+   "why": "Rundt $446 morgen 09.12, ned 1,5 % på døgnet og fortsatt godt under $519 fra 04.12.",
    "event": "–",
    "src": [
     {
-     "t": "Cointelegraph 08.12",
-     "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates"
+     "t": "crypto.news 09.12",
+     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
     }
    ]
   },
@@ -177,12 +177,12 @@
    "name": "Chainlink",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $7,27 ettermiddag 08.12, ned 2,3 % på døgnet og under $8,28 fra 03.12.",
+   "why": "Rundt $7,18 morgen 09.12, ned 3,5 % på døgnet og blant de svakeste store myntene.",
    "event": "–",
    "src": [
     {
-     "t": "Cointelegraph 08.12",
-     "u": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates"
+     "t": "crypto.news 09.12",
+     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
     }
    ]
   },
@@ -310,13 +310,13 @@
    "nm": "Gram (Toncoin)",
    "name": "Gram (Toncoin)",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Opplåsing av ca. 1,19 % av sirkulerende mengde 06.12. Ellers følger GRAM det brede krypto-fallet.",
-   "event": "Opplåsing 06.12",
+   "dir": "ned",
+   "why": "Rundt $0,75 morgen 09.12, ned 5,1 % på døgnet og svakest blant de store myntene, etter opplåsingen 06.12.",
+   "event": "–",
    "src": [
     {
-     "t": "KuCoin 04.12",
-     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-4-2026"
+     "t": "crypto.news 09.12",
+     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
     }
    ]
   },
@@ -374,17 +374,17 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Snudde til minus 08.12 da chipaksjene svekket seg, etter fire fall på rad (over −16 %). Forsinket 10-Q skal leveres innen kl. 17:30 ET 09.12.",
-   "event": "10-Q 09.12; lukket høring 10.12",
+   "dir": "blandet",
+   "why": "Steg litt før åpning 09.12 og kan bryte fem fall på rad. Den forsinkede 10-Q-rapporten skal leveres i dag, etter svakheter i internkontrollen.",
+   "event": "10-Q 09.12; høring 10.12",
    "src": [
+    {
+     "t": "Yahoo Finance 09.12",
+     "u": "https://finance.yahoo.com/markets/article/nvidia-stock-poised-to-snap-5-day-losing-streak-as-investors-await-financial-10-q-report-130215904.html"
+    },
     {
      "t": "Kiplinger 08.12",
      "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
-    },
-    {
-     "t": "Yahoo Finance 08.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
     }
    ]
   }
