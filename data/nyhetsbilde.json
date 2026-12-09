@@ -1,6 +1,6 @@
 {
- "updated": "09.12.2026 kl. 17:41",
- "note": "Bakteppe: Fed ventes å heve renten 0,25 prosentpoeng til 4,00–4,25 % i kveld kl. 20 norsk tid; signalene for 2027 blir viktigst. S&P 500 var nær flat kl. 17.35, 10-årsrenten rundt 4,97 % og WTI-olje ca. $82,4. KPI kommer 10.12, og en nedstengning av statsforvaltningen kan starte 11.12.",
+ "updated": "09.12.2026 kl. 18:41",
+ "note": "Bakteppe: Fed ventes å heve renten 0,25 prosentpoeng til 4,00–4,25 % kl. 20 norsk tid; signalene for 2027 blir viktigst. Canadas sentralbank hevet i dag til 2,75 %. Ved 17.30-tiden var S&P 500 flat, 10-årsrenten 4,97 % og WTI-olje $82,4. KPI kommer 10.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -25,16 +25,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "opp",
-   "why": "Rundt $50 700 ved 17.30-tiden 09.12, ca. 25 % over bunnen 04.12. To ekstra rentehevinger i 2027 er priset inn; mildere Fed-signaler kan løfte kursen.",
+   "why": "Rundt $50 690 ved 17.30-tiden 09.12. ETF-er fikk inn $632 mill. 07.–08.12 etter $1,25 mrd. ut 03.–04.12, og shortposisjoner for $320 mill. ble tvangslukket.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "Yahoo Finance 09.12",
+     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html"
     },
     {
-     "t": "CoinDesk marked 09.12",
-     "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
+     "t": "CoinDesk 09.12",
+     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     }
    ]
   },
@@ -43,12 +43,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 515 ved 17.30-tiden 09.12, opp fra ca. $1 419 i morges. Litt ned fra $1 536 tidligere på ettermiddagen, i påvente av Fed.",
+   "why": "Rundt $1 515 ved 17.30-tiden 09.12, opp ca. 7 % på døgnet. Ether-ETF-er hadde likevel $33,6 mill. i uttak 08.12.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "Yahoo Finance 09.12",
+     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html"
+    },
+    {
+     "t": "CryptoTicker 09.12",
+     "u": "https://cryptoticker.io/en/bitcoin-price-first-etf-inflow-since-wednesday-48200-fed-day/"
     }
    ]
   },
@@ -57,12 +61,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $62,3 ved 17.30-tiden 09.12, opp fra $60 dagen før. Følger bitcoins rekyl foran Fed, men ligger under $68,65 fra 04.12.",
-   "event": "Kvantebeskyttelse mars 2027",
+   "why": "Rundt $62,6 ved 16.30-tiden 09.12, ca. 20 % over bunnen i desember. Solana-ETF-er hadde $12 mill. i netto uttak 08.12.",
+   "event": "Fed 09.12; kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "crypto.news 09.12",
+     "u": "https://crypto.news/solana-price-rebound-december-9"
     }
    ]
   },
@@ -351,12 +355,16 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 3,4 % til $460 ettermiddag 09.12 uten klar utløsende nyhet, etter oppgangen dagen før.",
+   "why": "Ned ca. 3,7 % til $460 ved 17-tiden 09.12. Cleveland Research peker på problemer med Copilot og Microsoft 365, nylig driftsstans og svakere gjennomslag i sky og KI.",
    "event": "–",
    "src": [
     {
-     "t": "Investing.com 09.12",
-     "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+     "t": "GuruFocus 09.12",
+     "u": "https://www.gurufocus.com/news/9248205/microsoft-msft-shares-drop-37-on-analyst-warning-over-outage-and-ai-win-rates"
+    },
+    {
+     "t": "Seeking Alpha 09.12",
+     "u": "https://seekingalpha.com/news/4680863-microsoft-shares-fall-as-cleveland-research-highlights"
     }
    ]
   },
@@ -379,16 +387,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Opp ca. 2 % til $132,5 ettermiddag 09.12, etter over 17 % fall på fem dager. Den forsinkede 10-Q-rapporten har frist i dag.",
-   "event": "10-Q 09.12; høring 10.12",
+   "why": "Opp ca. 2 % til rundt $132 ettermiddag 09.12. Semafor melder at den forsinkede 10-Q-rapporten er i rute; svakheter i internkontrollen er varslet.",
+   "event": "10-Q-frist 09.12 kl. 23.30; høring 10.12",
    "src": [
     {
-     "t": "Investing.com 09.12",
-     "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+     "t": "Yahoo Finance 09.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-2-amid-151804073.html"
     },
     {
-     "t": "Upstox 09.12",
-     "u": "https://upstox.com/news/market-news/us-stocks/us-markets-open-in-green-ahead-of-federal-policy-decision-chip-stocks-snap-loosing-streak-micron-jumps-8/article-204767/"
+     "t": "Yahoo Finance marked 09.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-151620914.html"
     }
    ]
   }
