@@ -1,6 +1,6 @@
 {
- "updated": "09.12.2026 kl. 18:41",
- "note": "Bakteppe: Fed ventes å heve renten 0,25 prosentpoeng til 4,00–4,25 % kl. 20 norsk tid; signalene for 2027 blir viktigst. Canadas sentralbank hevet i dag til 2,75 %. Ved 17.30-tiden var S&P 500 flat, 10-årsrenten 4,97 % og WTI-olje $82,4. KPI kommer 10.12.",
+ "updated": "09.12.2026 kl. 19:41",
+ "note": "Bakteppe: Fed ventes å heve renten 0,25 prosentpoeng til 4,00–4,25 % kl. 20 norsk tid; beslutningen var ikke kjent ved oppdatering. USAs boligsalg falt i november til laveste nivå siden 2010. KPI 10.12 ventes å vise 3,7 % årsvekst.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -107,12 +107,12 @@
    "name": "TRON",
    "grp": "top",
    "dir": "blandet",
-   "why": "En av få mynter i minus 01.12 mens resten av markedet steg ca. 4 %. Har vært mer stabil enn markedet i høst.",
+   "why": "Rundt $0,27 ved 17.30-tiden 09.12, opp 1,2 % på døgnet. Steg klart mindre enn bitcoin (+6,6 %).",
    "event": "–",
    "src": [
     {
-     "t": "CryptoTicker 01.12",
-     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+     "t": "CoinDesk 09.12",
+     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     }
    ]
   },
@@ -337,16 +337,16 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Opp ca. 2 % til $138 ettermiddag 09.12, første dag etter at salgssperren utløp. Opptil 797,6 mill. aksjer (5,9 %) kan nå selges.",
+   "why": "Steg ca. 2 % til $138 ettermiddag 09.12 etter at salgssperren for opptil 797,6 mill. aksjer utløp. BNP Paribas startet dekning med undervekt og kursmål $100.",
    "event": "Opplåsing etter Q4-tall (ingen dato)",
    "src": [
     {
-     "t": "24/7 Wall St. 09.12",
-     "u": "https://247wallst.com/investing/2026/12/09/spacex-stock-rallied-into-its-lockup-expiration-just-like-it-did-in-august/"
+     "t": "24/7 Wall St. (BNP) 09.12",
+     "u": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/"
     },
     {
-     "t": "Investing.com 09.12",
-     "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+     "t": "24/7 Wall St. 09.12",
+     "u": "https://247wallst.com/investing/2026/12/09/spacex-stock-rallied-into-its-lockup-expiration-just-like-it-did-in-august/"
     }
    ]
   },
@@ -373,9 +373,13 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 1,9 % til $358 ettermiddag 09.12. Faller videre etter −10,4 % 07.12, da fusjonssamtalene med SpaceX ble avsluttet.",
+   "why": "Ned 1–2 % til rundt $360 ved 17.30-tiden 09.12, etter −10,4 % 07.12 da fusjonssamtalene med SpaceX ble avsluttet. BNP Paribas har nedgradert, med kursmål $268.",
    "event": "Q4-tall slutten av jan.",
    "src": [
+    {
+     "t": "Yahoo Finance 09.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html"
+    },
     {
      "t": "Investing.com 09.12",
      "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
