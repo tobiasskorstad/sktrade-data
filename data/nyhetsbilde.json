@@ -1,22 +1,18 @@
 {
- "updated": "09.12.2026 kl. 20:41",
- "note": "Bakteppe: Fed hevet renten 0,25 prosentpoeng til 4,00–4,25 % (12–0) og anslår to hevinger til i 2027. Dollaren steg 0,4 %, mens aksjer, gull og bitcoin falt etter beslutningen. KPI 10.12 ventes å vise 3,7 % årsvekst.",
+ "updated": "09.12.2026 kl. 21:41",
+ "note": "Bakteppe: Fed hevet renten 0,25 prosentpoeng til 4,00–4,25 % (12–0) og anslår minst to hevinger i 2027. Under pressekonferansen hentet gull og bitcoin seg inn, mens dollaren ga fra seg oppgangen. KPI 10.12 ventes å vise 3,7 % årsvekst.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "ned",
-   "why": "Falt 0,9 % til $3 761 ved 20.30-tiden 09.12 etter at Fed hevet renten og anslo to hevinger til i 2027. Dollaren er nær toårstopp.",
+   "dir": "blandet",
+   "why": "Falt først 0,9 % til $3 761 etter Fed-hevingen 09.12, men snudde til pluss 0,8 % ved 21-tiden da Warsh sa at inflasjonen ikke har forverret seg.",
    "event": "KPI 10.12",
    "src": [
     {
      "t": "CoinDesk 09.12",
      "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-    },
-    {
-     "t": "GSM Global News 09.12",
-     "u": "https://gsmglobalnews.com/article/d20261209-fomchike1.html"
     }
    ]
   },
@@ -25,7 +21,7 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Falt tilbake under $50 000 etter Fed-hevingen 09.12, men er fortsatt opp ca. 4,6 % på døgnet. ETF-er fikk inn $632 mill. 07.–08.12.",
+   "why": "Svinger rundt $50 000 etter Fed-hevingen 09.12, opp ca. 4,8 % på døgnet. Over $471 mill. i girede kryptoposisjoner ble likvidert.",
    "event": "KPI 10.12",
    "src": [
     {
@@ -33,8 +29,8 @@
      "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     },
     {
-     "t": "Yahoo Finance 09.12",
-     "u": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-reclaims-50-000-ahead-163500888.html"
+     "t": "Bitcoin.com 09.12",
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
     }
    ]
   },
