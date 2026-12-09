@@ -1,15 +1,19 @@
 {
- "updated": "09.12.2026 kl. 16:42",
- "note": "Bakteppe: Fed ventes å heve renten 0,25 prosentpoeng i kveld kl. 20 norsk tid (FedWatch ca. 95 %); signalene for 2027 blir viktigst. S&P 500 var flat kl. 16.35, 10-årsrenten rundt 4,97 % og WTI-olje ca. $82,6. KPI kommer 10.12, og en nedstengning av statsforvaltningen kan starte 11.12.",
+ "updated": "09.12.2026 kl. 17:41",
+ "note": "Bakteppe: Fed ventes å heve renten 0,25 prosentpoeng til 4,00–4,25 % i kveld kl. 20 norsk tid; signalene for 2027 blir viktigst. S&P 500 var nær flat kl. 17.35, 10-årsrenten rundt 4,97 % og WTI-olje ca. $82,4. KPI kommer 10.12, og en nedstengning av statsforvaltningen kan starte 11.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $3 793 ettermiddag 09.12, opp nær 1 % da dollaren tok en pause. Priset renteheving og $1,6 mrd. ut av gull-ETF-er i november demper.",
+   "why": "Terminprisen rundt $3 809 ved 17.30-tiden 09.12, opp 0,3 %. Priset renteheving og $1,6 mrd. ut av gull-ETF-er i november demper.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
+    {
+     "t": "Yahoo Finance 09.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+    },
     {
      "t": "Business Upturn 09.12",
      "u": "https://businessupturn.com/usa/money/us-markets/gold-rises-nearly-1-to-3-793-investors-position-ahead-of-federal-reserve-decision/"
@@ -21,7 +25,7 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "opp",
-   "why": "Over $50 000 ved børsåpning 09.12, ca. 25 % over bunnen 04.12. ETF-ene fikk over $600 mill. inn på to dager, etter $7 mrd. ut på seks uker.",
+   "why": "Rundt $50 700 ved 17.30-tiden 09.12, ca. 25 % over bunnen 04.12. To ekstra rentehevinger i 2027 er priset inn; mildere Fed-signaler kan løfte kursen.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
@@ -30,7 +34,7 @@
     },
     {
      "t": "CoinDesk marked 09.12",
-     "u": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+     "u": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000"
     }
    ]
   },
@@ -39,16 +43,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 536 ettermiddag 09.12, opp fra ca. $1 419 i morges. Steg med bitcoin, men terminmarkedet er fortsatt forsiktig foran Fed.",
+   "why": "Rundt $1 515 ved 17.30-tiden 09.12, opp fra ca. $1 419 i morges. Litt ned fra $1 536 tidligere på ettermiddagen, i påvente av Fed.",
    "event": "Fed 09.12, KPI 10.12",
    "src": [
     {
      "t": "CoinDesk 09.12",
      "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-    },
-    {
-     "t": "CoinDesk marked 09.12",
-     "u": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
     }
    ]
   },
@@ -57,7 +57,7 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $62,8 ettermiddag 09.12, opp fra $60 dagen før. Følger bitcoins rekyl foran Fed, men ligger under $68,65 fra 04.12.",
+   "why": "Rundt $62,3 ved 17.30-tiden 09.12, opp fra $60 dagen før. Følger bitcoins rekyl foran Fed, men ligger under $68,65 fra 04.12.",
    "event": "Kvantebeskyttelse mars 2027",
    "src": [
     {
@@ -71,7 +71,7 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,82 ettermiddag 09.12, opp fra $0,80 dagen før, men under $0,86 fra 04.12. Steg mindre enn bitcoin.",
+   "why": "Rundt $0,81 ved 17.30-tiden 09.12, opp fra $0,80 dagen før, men under $0,86 fra 04.12. Steg mindre enn bitcoin.",
    "event": "–",
    "src": [
     {
@@ -135,12 +135,12 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "opp",
-   "why": "Opp 5,7 % ved 14-tiden 09.12 og senere rundt $63,9, sterkest blant de store. Kjøpte tilbake egne tokens for $96 mill. på 30 dager.",
+   "why": "Rundt $63,4 ved 17.30-tiden 09.12 og blant de sterkeste store myntene. Kjøpte tilbake egne tokens for $96 mill. på 30 dager.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "CryptoTicker 09.12",
-     "u": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
+     "t": "CoinDesk 09.12",
+     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
     },
     {
      "t": "CoinDesk marked 09.12",
