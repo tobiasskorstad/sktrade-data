@@ -1,18 +1,18 @@
 {
- "updated": "10.12.2026 kl. 18:46",
- "note": "Bakteppe: Børsfallet har økt 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 18.15-tiden var Dow ned 2,4 %, S&P 500 2,1 % og Nasdaq 2,0 %. Markedet priser ca. 80 % sjanse for ny renteheving i januar.",
+ "updated": "10.12.2026 kl. 19:46",
+ "note": "Bakteppe: Børsfallet har økt videre 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 19.25-tiden var Dow ned 2,7 %, Nasdaq 2,5 % og S&P 500 2,5 %. Dollarindeksen var tidligere på sitt høyeste siden mars 2025.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Spotgull rundt $3 734 ved 17.40-tiden 10.12, ned 2,6 %. Dollaren er opp 0,7 %, og Fed varsler flere hevinger i 2027.",
+   "why": "Gullprisen (terminkontrakt) rundt $3 746 ved 19.25-tiden 10.12, ned 1,5 %. Dollaren steg opptil 0,9 %, og Fed varsler flere hevinger i 2027.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Bloomberg/SWI 10.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-ai-jitters,-fed-bets-rattle-trading:-markets-wrap/92516573"
+     "t": "Yahoo Finance 10.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     }
    ]
   },
@@ -21,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $47 600 10.12, ned ca. 6 % på døgnet. Likvideringer i kryptomarkedet passerte $528 mill. ETF-ene hadde derimot inngang tre dager på rad til og med 09.12.",
+   "why": "Rundt $47 640 ved 19.25-tiden 10.12, ned 6,4 % på døgnet. Faller med aksjer etter Fed-hevingen, men ETF-ene hadde inngang tre dager på rad til og med 09.12.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Bitcoin.com 10.12",
-     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
+     "t": "Yahoo Finance 10.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     },
     {
      "t": "Crypto Briefing 10.12",
@@ -156,13 +156,13 @@
    "nm": "Dogecoin",
    "name": "Dogecoin",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Opp 1,2 % på døgnet ved 14-tiden 09.12, svakere enn det brede markedet (+3,0 %).",
+   "dir": "ned",
+   "why": "Rundt $0,048 ved 17.30-tiden 10.12, ned 4,3 % på døgnet. Nesten alle DOGE-likvideringer siste 12 timer ($0,66 mill.) var kjøpsposisjoner.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoTicker 09.12",
-     "u": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/72295"
     }
    ]
   },
@@ -348,17 +348,17 @@
    "nm": "SpaceX",
    "name": "SpaceX",
    "grp": "stk",
-   "dir": "opp",
-   "why": "Rundt $139,8 ved 17.20-tiden 10.12, opp 1,3 % i et fallende marked. Cochise County godkjente arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
+   "dir": "blandet",
+   "why": "Har gitt fra seg det meste av dagens oppgang, meldt ved 19-tiden 10.12. Cochise County godkjente arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
    "event": "NROL-53-oppskyting 11.12",
    "src": [
     {
-     "t": "Benzinga 10.12",
-     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64042024/spacex-stock-climbs-whats-going-on"
+     "t": "AOL 10.12",
+     "u": "https://www.aol.com/articles/stock-market-sell-off-wipes-175229000.html"
     },
     {
-     "t": "Bloomberg/SWI 10.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-ai-jitters,-fed-bets-rattle-trading:-markets-wrap/92516573"
+     "t": "Benzinga 10.12",
+     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64042024/spacex-stock-climbs-whats-going-on"
     }
    ]
   },
@@ -367,16 +367,16 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Falt videre fra åpningen 10.12, etter −4,0 % til $457,89 dagen før. Nscale-datasenteret på pause og uro for Copilot og Azure trekker ned.",
+   "why": "Faller videre 10.12 med markedet, etter −4,0 % til $457,89 dagen før. Cleveland Research tviler på Copilot-etterspørselen og ser svakere Azure-salg innen KI.",
    "event": "–",
    "src": [
     {
-     "t": "Briefs 10.12",
-     "u": "https://www.briefs.co/news/stocks-fall-after-cpi-keeps-pressure-on-the-fed/"
+     "t": "AOL 10.12",
+     "u": "https://www.aol.com/articles/stock-market-sell-off-wipes-175229000.html"
     },
     {
-     "t": "JournalArta 10.12",
-     "u": "https://journalarta.com/en/2026/12/10/microsoft-msft-stock-slides-3-98-down-14/"
+     "t": "Yahoo/GuruFocus 10.12",
+     "u": "https://finance.yahoo.com/technology/articles/microsoft-shares-fall-copilot-azure-111840528.html"
     }
    ]
   },
@@ -385,12 +385,12 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Rundt $352 før åpning 10.12 (+0,9 %), etter et fall på nesten $76 over fire dager da fusjonssamtalene med SpaceX ble avsluttet.",
+   "why": "Har gitt fra seg det meste av dagens oppgang, meldt ved 19-tiden 10.12. Ned ca. 15 % i desember etter at fusjonssamtalene med SpaceX brøt sammen mandag.",
    "event": "Q4-tall slutten av jan.",
    "src": [
     {
-     "t": "CM Elite Group 10.12",
-     "u": "https://www.cmelitegroup.com/trends-and-insights/tesla-edges-higher-premarket-after-four-day-slide-tied-to-end-of-spacex-merger-talks/"
+     "t": "AOL 10.12",
+     "u": "https://www.aol.com/articles/stock-market-sell-off-wipes-175229000.html"
     }
    ]
   },
@@ -399,12 +399,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 4,3 % ved 18.15-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
+   "why": "Ned ca. 5,2 % ved 19.25-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
    "event": "Lukket høring 10.12 kl. 20",
    "src": [
     {
-     "t": "FinanceFeeds 10.12",
-     "u": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi"
+     "t": "Yahoo Finance 10.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     },
     {
      "t": "StockAnalysis 10.12",
