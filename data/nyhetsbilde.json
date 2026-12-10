@@ -1,18 +1,18 @@
 {
- "updated": "09.12.2026 kl. 21:41",
- "note": "Bakteppe: Fed hevet renten 0,25 prosentpoeng til 4,00–4,25 % (12–0) og anslår minst to hevinger i 2027. Under pressekonferansen hentet gull og bitcoin seg inn, mens dollaren ga fra seg oppgangen. KPI 10.12 ventes å vise 3,7 % årsvekst.",
+ "updated": "10.12.2026 kl. 15:37",
+ "note": "Bakteppe: KPI for november kom som ventet, 3,7 % årsvekst og −0,1 % fra oktober, dagen etter at Fed hevet renten til 4,00–4,25 %. Likevel falt Nasdaq-futures ca. 1,2 %. Tiårsrenten er rundt 4,96 % og Brent rundt $90.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Falt først 0,9 % til $3 761 etter Fed-hevingen 09.12, men snudde til pluss 0,8 % ved 21-tiden da Warsh sa at inflasjonen ikke har forverret seg.",
-   "event": "KPI 10.12",
+   "why": "Spotgull rundt $3 778 etter KPI 10.12, ned ca. 1,4 %. Sterkere dollar og høyere renter etter Fed-hevingen trekker ned, men noe er hentet inn.",
+   "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "Upstox 10.12",
+     "u": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
     }
    ]
   },
@@ -21,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Svinger rundt $50 000 etter Fed-hevingen 09.12, opp ca. 4,8 % på døgnet. Over $471 mill. i girede kryptoposisjoner ble likvidert.",
-   "event": "KPI 10.12",
+   "why": "Tilbake til rundt $48 100 etter KPI 10.12, fra toppen på $51 082 dagen før. Bitcoin-ETF-er fikk inn $177 mill. 09.12, tredje dag på rad.",
+   "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "Coindoo 10.12",
+     "u": "https://coindoo.com/us-cpi-holds-at-3-7-as-bitcoin-nurses-a-fed-hangover/"
     },
     {
-     "t": "Bitcoin.com 09.12",
-     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-slips-below-50k-after-fed-rate-hike-crypto-liquidations-471m/"
+     "t": "Crypto Briefing 10.12",
+     "u": "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million"
     }
    ]
   },
@@ -39,16 +39,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 490 etter Fed-hevingen 09.12, opp ca. 3,8 % på døgnet. Ether-ETF-er hadde $33,6 mill. i uttak 08.12.",
-   "event": "KPI 10.12",
+   "why": "Rundt $1 473 før KPI 10.12, opp ca. 0,5 % på døgnet mens bitcoin falt rundt 2 %.",
+   "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
-    },
-    {
-     "t": "CryptoTicker 09.12",
-     "u": "https://cryptoticker.io/en/bitcoin-price-first-etf-inflow-since-wednesday-48200-fed-day/"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/crypto-market-today-bitcoin-price-bitway-hyperliquid/"
     }
    ]
   },
@@ -56,17 +52,17 @@
    "nm": "Solana",
    "name": "Solana",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $61,4 etter Fed-hevingen 09.12, opp ca. 2 % på døgnet. Solana-ETF-er hadde $12 mill. i netto uttak 08.12.",
-   "event": "KPI 10.12; kvantebeskyttelse 31.03.2027",
+   "dir": "ned",
+   "why": "Rundt $60,3 før KPI 10.12, ned ca. 2,9 % på døgnet. Solana-ETF-er hadde $9,4 mill. i uttak 09.12.",
+   "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "crypto.news kurser 10.12",
+     "u": "https://crypto.news/"
     },
     {
-     "t": "crypto.news 09.12",
-     "u": "https://crypto.news/solana-price-rebound-december-9"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/71879"
     }
    ]
   },
@@ -75,16 +71,16 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,81 ved 17.30-tiden 09.12, opp fra $0,80 dagen før, men under $0,86 fra 04.12. Steg mindre enn bitcoin.",
+   "why": "Rundt $0,80 før KPI 10.12, ned ca. 1 % på døgnet. XRP-ETF-ene hadde ingen netto strømmer 09.12.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/crypto-market-today-bitcoin-price-bitway-hyperliquid/"
     },
     {
-     "t": "CryptoTicker 09.12",
-     "u": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/71879"
     }
    ]
   },
@@ -93,12 +89,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "blandet",
-   "why": "Opp 2,5 % på døgnet ved 14-tiden 09.12, i takt med det brede markedet (+3,0 %).",
-   "event": "–",
+   "why": "Rundt $449 10.12, ned 1,8 % på døgnet. BNB Chains nye blokkjede ventes i andre halvår 2027, senere enn planlagt i juli.",
+   "event": "Nullstilling av utviklernett 14.12",
    "src": [
     {
-     "t": "CryptoTicker 09.12",
-     "u": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/"
     }
    ]
   },
@@ -121,7 +117,7 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "blandet",
-   "why": "Opp 3,9 % på døgnet 09.12. Eieravstemningen ga over 99 % støtte til kvantesikring, men utvikleren ZODL avviser den som bindende.",
+   "why": "Opp 3,9 % på døgnet 09.12, men Zcash-ETF-en hadde uttak samme dag ($0,8 mill.). Over 99 % støttet kvantesikring i eieravstemningen.",
    "event": "Bonsai-signaturer «innen uker»",
    "src": [
     {
@@ -129,8 +125,8 @@
      "u": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
     },
     {
-     "t": "KuCoin 08.12",
-     "u": "https://www.kucoin.com/news/flash/zcash-holders-vote-over-99-support-for-three-post-quantum-security-measures"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/71879"
     }
    ]
   },
@@ -139,16 +135,16 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "opp",
-   "why": "Rundt $63,4 ved 17.30-tiden 09.12 og blant de sterkeste store myntene. Kjøpte tilbake egne tokens for $96 mill. på 30 dager.",
+   "why": "Rundt $63,9 10.12, stabil mens bitcoin falt. Rekordhøy ukeinntekt på $32,8 mill. 30.11–06.12 og liten ETF-inngang 09.12.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/crypto-market-today-bitcoin-price-bitway-hyperliquid/"
     },
     {
-     "t": "CoinDesk marked 09.12",
-     "u": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/71879"
     }
    ]
   },
@@ -188,13 +184,13 @@
    "nm": "Chainlink",
    "name": "Chainlink",
    "grp": "top",
-   "dir": "ned",
-   "why": "Rundt $7,18 morgen 09.12, ned 3,5 % på døgnet og blant de svakeste store myntene.",
+   "dir": "blandet",
+   "why": "Rundt $7,42 før KPI 10.12, ned ca. 0,5 % på døgnet, bedre enn bitcoin.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 09.12",
-     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
+     "t": "crypto.news kurser 10.12",
+     "u": "https://crypto.news/"
     }
    ]
   },
@@ -230,17 +226,17 @@
    "nm": "NEAR",
    "name": "NEAR",
    "grp": "top",
-   "dir": "opp",
-   "why": "Rundt $3,29 04.12, opp ca. 6–10 % siste døgn mens resten av markedet falt.",
+   "dir": "blandet",
+   "why": "Lite ferske nyheter. NEAR-ETF-en fikk inn $0,14 mill. 09.12. Kursen var rundt $3,29 04.12.",
    "event": "–",
    "src": [
     {
-     "t": "Bitcoin Sistemi 04.12",
-     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/71879"
     },
     {
-     "t": "The Library 04.12",
-     "u": "https://thelibraryestate.com/cryptocurrency-markets-global-crypto-morning-brief-bitcoin-extends-its-slide-as-etf-outflows-accelerate-and-risk-aversion-spreads-dec-4-2026/"
+     "t": "Bitcoin Sistemi 04.12",
+     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
     }
    ]
   },
@@ -323,12 +319,12 @@
    "name": "Gram (Toncoin)",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $0,75 morgen 09.12, ned 5,1 % på døgnet og svakest blant de store myntene, etter opplåsingen 06.12.",
+   "why": "Rundt $0,76 før KPI 10.12, ned ca. 2 % på døgnet, omtrent på linje med bitcoin.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 09.12",
-     "u": "https://crypto.news/bitcoin-price-binance-inflows-fed-rate-decision"
+     "t": "crypto.news kurser 10.12",
+     "u": "https://crypto.news/"
     }
    ]
   },
@@ -336,17 +332,17 @@
    "nm": "SpaceX",
    "name": "SpaceX",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Steg ca. 2 % til $138 ettermiddag 09.12 etter at salgssperren for opptil 797,6 mill. aksjer utløp. BNP Paribas startet dekning med undervekt og kursmål $100.",
+   "dir": "opp",
+   "why": "Sluttet på $137,98 (+2,1 %) 09.12 til tross for utløpt salgssperre. Et fylke i Arizona godkjente 10.12 KI-anlegg til rundt $50 mrd.",
    "event": "Opplåsing etter Q4-tall (ingen dato)",
    "src": [
     {
-     "t": "24/7 Wall St. (BNP) 09.12",
-     "u": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/"
+     "t": "Reuters/Yahoo 10.12",
+     "u": "https://finance.yahoo.com/technology/ai/articles/spacex-says-arizona-county-approves-074609938.html"
     },
     {
-     "t": "24/7 Wall St. 09.12",
-     "u": "https://247wallst.com/investing/2026/12/09/spacex-stock-rallied-into-its-lockup-expiration-just-like-it-did-in-august/"
+     "t": "JournalArta 10.12",
+     "u": "https://journalarta.com/en/2026/12/10/spacex-spcx-rises-2-11-after-ipo-lockup-expiry-and-halted-tesla-merger-talks"
     }
    ]
   },
@@ -355,16 +351,16 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 3,7 % til $460 ved 17-tiden 09.12. Cleveland Research peker på problemer med Copilot og Microsoft 365, nylig driftsstans og svakere gjennomslag i sky og KI.",
+   "why": "Sluttet på $457,89 (−4,0 %) 09.12 og er ned ca. 14 % på en måned. Uro for Copilot, høye KI-investeringer og svakere vekst hos OpenAI.",
    "event": "–",
    "src": [
     {
-     "t": "GuruFocus 09.12",
-     "u": "https://www.gurufocus.com/news/9248205/microsoft-msft-shares-drop-37-on-analyst-warning-over-outage-and-ai-win-rates"
+     "t": "JournalArta 10.12",
+     "u": "https://journalarta.com/en/2026/12/10/microsoft-msft-stock-slides-3-98-down-14/"
     },
     {
-     "t": "Seeking Alpha 09.12",
-     "u": "https://seekingalpha.com/news/4680863-microsoft-shares-fall-as-cleveland-research-highlights"
+     "t": "24/7 Wall St. 10.12",
+     "u": "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/"
     }
    ]
   },
@@ -390,17 +386,17 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Opp ca. 2 % til rundt $132 ettermiddag 09.12. Semafor melder at den forsinkede 10-Q-rapporten er i rute; svakheter i internkontrollen er varslet.",
-   "event": "10-Q-frist 09.12 kl. 23.30; høring 10.12",
+   "dir": "ned",
+   "why": "Den forsinkede 10-Q-rapporten 09.12 viser stevning fra storjury og mulige, vesentlige eksportbøter. Nvidia-støttede Nscale har satt et datasenter på pause.",
+   "event": "Lukket høring 10.12 kl. 20",
    "src": [
     {
-     "t": "Yahoo Finance 09.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-2-amid-151804073.html"
+     "t": "StockAnalysis 10.12",
+     "u": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
     },
     {
-     "t": "Yahoo Finance marked 09.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/p-500-today-investors-know-151620914.html"
+     "t": "Reuters/Duke FM 10.12",
+     "u": "https://duke.fm/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
     }
    ]
   }
