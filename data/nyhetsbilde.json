@@ -1,18 +1,18 @@
 {
- "updated": "10.12.2026 kl. 19:46",
- "note": "Bakteppe: Børsfallet har økt videre 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 19.25-tiden var Dow ned 2,7 %, Nasdaq 2,5 % og S&P 500 2,5 %. Dollarindeksen var tidligere på sitt høyeste siden mars 2025.",
+ "updated": "10.12.2026 kl. 20:46",
+ "note": "Bakteppe: Kraftig børsfall 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 20.35-tiden var Dow ned 2,6 %, Nasdaq 2,5 % og S&P 500 2,4 %. Tiårsrenten er 4,92 % etter en topp på 4,99 %.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Gullprisen (terminkontrakt) rundt $3 746 ved 19.25-tiden 10.12, ned 1,5 %. Dollaren steg opptil 0,9 %, og Fed varsler flere hevinger i 2027.",
+   "why": "Gullprisen (terminkontrakt) rundt $3 734 ved 20.35-tiden 10.12, ned 1,8 %. Dollaren steg opptil 0,9 %, og Fed varsler flere hevinger i 2027.",
    "event": "Fed-møte i januar",
    "src": [
     {
      "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     }
    ]
   },
@@ -21,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $47 640 ved 19.25-tiden 10.12, ned 6,4 % på døgnet. Faller med aksjer etter Fed-hevingen, men ETF-ene hadde inngang tre dager på rad til og med 09.12.",
+   "why": "Rundt $47 410 ved 20.35-tiden 10.12, ned 5,0 %. Likvideringer i hele kryptomarkedet passerte $528 mill., hvorav over $367 mill. i kjøpsposisjoner.",
    "event": "Fed-møte i januar",
    "src": [
     {
      "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
-     "t": "Crypto Briefing 10.12",
-     "u": "https://cryptobriefing.com/bitcoin-etfs-three-day-inflows-810-million"
+     "t": "Bitcoin.com 10.12",
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
     }
    ]
   },
@@ -39,12 +39,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 466 ved 17.40-tiden 10.12, ned 2,5 % mot bitcoins 4,9 %. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
+   "why": "Rundt $1 469 ved 18.30-tiden 10.12, ned 0,7 % på døgnet mot bitcoins 4,5 %. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Bloomberg/SWI 10.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-ai-jitters,-fed-bets-rattle-trading:-markets-wrap/92516573"
+     "t": "Bitcoin.com 10.12",
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
     },
     {
      "t": "Crypto Times 10.12",
@@ -107,12 +107,12 @@
    "name": "TRON",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $0,27 ved 17.30-tiden 09.12, opp 1,2 % på døgnet. Steg klart mindre enn bitcoin (+6,6 %).",
+   "why": "Rundt $0,27 ved 18.30-tiden 10.12, ned 0,3 % på døgnet. Faller klart mindre enn bitcoin (−4,5 %).",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 09.12",
-     "u": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike"
+     "t": "Bitcoin.com 10.12",
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
     }
    ]
   },
@@ -399,12 +399,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 5,2 % ved 19.25-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
-   "event": "Lukket høring 10.12 kl. 20",
+   "why": "Ned ca. 4,7 % ved 20.35-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
+   "event": "Lutnick i Kongressen 17.12",
    "src": [
     {
      "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
      "t": "StockAnalysis 10.12",
