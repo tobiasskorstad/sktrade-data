@@ -1,18 +1,18 @@
 {
- "updated": "10.12.2026 kl. 17:41",
- "note": "Bakteppe: Børsfallet har økt 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 17.40-tiden var Dow ned 2,2 %, S&P 500 1,9 % og Nasdaq 1,8 %. Tiårsrenten er rundt 4,93 % og amerikansk olje rundt $82.",
+ "updated": "10.12.2026 kl. 18:46",
+ "note": "Bakteppe: Børsfallet har økt 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 18.15-tiden var Dow ned 2,4 %, S&P 500 2,1 % og Nasdaq 2,0 %. Markedet priser ca. 80 % sjanse for ny renteheving i januar.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Spotgull rundt $3 772 ved 15-tiden 10.12, ned ca. 1,6 %. Fed varsler flere hevinger i 2027, og dollarindeksen er rundt 104,6.",
+   "dir": "ned",
+   "why": "Spotgull rundt $3 734 ved 17.40-tiden 10.12, ned 2,6 %. Dollaren er opp 0,7 %, og Fed varsler flere hevinger i 2027.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Kitco 10.12",
-     "u": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
+     "t": "Bloomberg/SWI 10.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-ai-jitters,-fed-bets-rattle-trading:-markets-wrap/92516573"
     }
    ]
   },
@@ -20,13 +20,13 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $47 500 ved 17.40-tiden 10.12, ned ca. 6 % mens aksjer faller. Bitcoin-ETF-er fikk inn $177 mill. 09.12, tredje dag på rad.",
+   "dir": "ned",
+   "why": "Rundt $47 600 10.12, ned ca. 6 % på døgnet. Likvideringer i kryptomarkedet passerte $528 mill. ETF-ene hadde derimot inngang tre dager på rad til og med 09.12.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+     "t": "Bitcoin.com 10.12",
+     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
     },
     {
      "t": "Crypto Briefing 10.12",
@@ -39,9 +39,13 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 468 ved 15-tiden 10.12, ned 0,3 % på døgnet mot bitcoins 3,2 %. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
+   "why": "Rundt $1 466 ved 17.40-tiden 10.12, ned 2,5 % mot bitcoins 4,9 %. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
    "event": "Fed-møte i januar",
    "src": [
+    {
+     "t": "Bloomberg/SWI 10.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-ai-jitters,-fed-bets-rattle-trading:-markets-wrap/92516573"
+    },
     {
      "t": "Crypto Times 10.12",
      "u": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/"
@@ -53,12 +57,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $60,3 ettermiddag 10.12, ned ca. 30 % på en måned. Solana-ETF-er hadde $9,4 mill. i uttak 09.12.",
+   "why": "Under $60, rundt $59,4 10.12. Solana-ETF-er hadde $9,4 mill. i uttak 09.12, og kursen har falt kraftig siste måned.",
    "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+     "t": "CoinGecko 10.12",
+     "u": "https://www.coingecko.com/"
     },
     {
      "t": "TokenPost 10.12",
@@ -231,16 +235,16 @@
    "name": "NEAR",
    "grp": "top",
    "dir": "blandet",
-   "why": "Lite ferske nyheter. NEAR-ETF-en fikk inn $0,14 mill. 09.12. Kursen var rundt $3,29 04.12.",
+   "why": "Rundt $2,71 10.12, ned fra ca. $3,29 04.12. NEAR-ETF-en fikk inn $0,14 mill. 09.12.",
    "event": "–",
    "src": [
     {
-     "t": "TokenPost 10.12",
-     "u": "https://www.tokenpost.com/news/investing/71879"
+     "t": "CoinGecko 10.12",
+     "u": "https://www.coingecko.com/"
     },
     {
-     "t": "Bitcoin Sistemi 04.12",
-     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
+     "t": "TokenPost 10.12",
+     "u": "https://www.tokenpost.com/news/investing/71879"
     }
    ]
   },
@@ -345,16 +349,16 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "opp",
-   "why": "Sluttet på $137,98 (+2,1 %) 09.12 til tross for utløpt salgssperre. KI-anlegg til $50 mrd. i Arizona fikk første planklarering, men trenger flere godkjenninger.",
-   "event": "Opplåsing etter Q4-tall (ingen dato)",
+   "why": "Rundt $139,8 ved 17.20-tiden 10.12, opp 1,3 % i et fallende marked. Cochise County godkjente arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
+   "event": "NROL-53-oppskyting 11.12",
    "src": [
     {
-     "t": "TipRanks 10.12",
-     "u": "https://www.tipranks.com/news/why-is-spacex-stock-spcx-rising-in-pre-market-today-december-10"
+     "t": "Benzinga 10.12",
+     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64042024/spacex-stock-climbs-whats-going-on"
     },
     {
-     "t": "JournalArta 10.12",
-     "u": "https://journalarta.com/en/2026/12/10/spacex-spcx-rises-2-11-after-ipo-lockup-expiry-and-halted-tesla-merger-talks"
+     "t": "Bloomberg/SWI 10.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-ai-jitters,-fed-bets-rattle-trading:-markets-wrap/92516573"
     }
    ]
   },
@@ -395,12 +399,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 4,1 % ved 17.40-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
+   "why": "Ned ca. 4,3 % ved 18.15-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
    "event": "Lukket høring 10.12 kl. 20",
    "src": [
     {
-     "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
+     "t": "FinanceFeeds 10.12",
+     "u": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi"
     },
     {
      "t": "StockAnalysis 10.12",
