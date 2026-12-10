@@ -1,6 +1,6 @@
 {
- "updated": "10.12.2026 kl. 16:41",
- "note": "Bakteppe: Børsene faller 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 16.20-tiden var Dow ned 1,7 %, S&P 500 1,1 % og Nasdaq 0,8 %. Tiårsrenten er rundt 4,96 % og Brent rundt $90.",
+ "updated": "10.12.2026 kl. 17:41",
+ "note": "Bakteppe: Børsfallet har økt 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 17.40-tiden var Dow ned 2,2 %, S&P 500 1,9 % og Nasdaq 1,8 %. Tiårsrenten er rundt 4,93 % og amerikansk olje rundt $82.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -21,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $47 700 ved 16.20-tiden 10.12, ned fra over $51 000 dagen før, mens aksjer falt. Bitcoin-ETF-er fikk inn $177 mill. 09.12, tredje dag på rad.",
+   "why": "Rundt $47 500 ved 17.40-tiden 10.12, ned ca. 6 % mens aksjer faller. Bitcoin-ETF-er fikk inn $177 mill. 09.12, tredje dag på rad.",
    "event": "Fed-møte i januar",
    "src": [
     {
      "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     },
     {
      "t": "Crypto Briefing 10.12",
@@ -53,12 +53,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $60,3 før KPI 10.12, ned ca. 2,9 % på døgnet. Solana-ETF-er hadde $9,4 mill. i uttak 09.12.",
+   "why": "Rundt $60,3 ettermiddag 10.12, ned ca. 30 % på en måned. Solana-ETF-er hadde $9,4 mill. i uttak 09.12.",
    "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "crypto.news kurser 10.12",
-     "u": "https://crypto.news/"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
     },
     {
      "t": "TokenPost 10.12",
@@ -199,12 +199,16 @@
    "name": "Cardano",
    "grp": "top",
    "dir": "blandet",
-   "why": "Svak oppgang på døgnet før KPI 10.12, mens bitcoin falt over 2 %.",
+   "why": "Rundt $0,129 natt til 10.12, ned 1,4 % på døgnet. Faller med markedet etter Fed-hevingen.",
    "event": "–",
    "src": [
     {
-     "t": "Capwolf 10.12",
-     "u": "https://capwolf.com/bitcoin-price-retreats-ahead-of-us-cpi-as-altcoins-rally/"
+     "t": "The News Strike 10.12",
+     "u": "https://thenewsstrike.com/cryptocurrency-market-today-bitcoin-falls-295-to-48945-ethereum-and-major-altcoins-extend-losses"
+    },
+    {
+     "t": "Wisevoter 10.12",
+     "u": "https://wisevoter.com/world/2026/12/10/xrp-cardano-solana-selling-fed-rate-hike"
     }
    ]
   },
@@ -291,9 +295,13 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $6,10 04.12, ned 6,2 % siste døgn. Hashdex la AVAX inn i NCIQ-fondet 01.12.",
+   "why": "Rundt $5,69 natt til 10.12, ned 1,5 % på døgnet og lavere enn $6,10 04.12. Hashdex la AVAX inn i NCIQ-fondet 01.12.",
    "event": "–",
    "src": [
+    {
+     "t": "The News Strike 10.12",
+     "u": "https://thenewsstrike.com/cryptocurrency-market-today-bitcoin-falls-295-to-48945-ethereum-and-major-altcoins-extend-losses"
+    },
     {
      "t": "Bitcoin Sistemi 04.12",
      "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
@@ -387,12 +395,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 3,2 % ved 16.20-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury og mulige, vesentlige eksportbøter.",
+   "why": "Ned ca. 4,1 % ved 17.40-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
    "event": "Lukket høring 10.12 kl. 20",
    "src": [
     {
      "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html"
     },
     {
      "t": "StockAnalysis 10.12",
