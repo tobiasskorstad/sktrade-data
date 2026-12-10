@@ -1,18 +1,18 @@
 {
- "updated": "10.12.2026 kl. 15:37",
- "note": "Bakteppe: KPI for november kom som ventet, 3,7 % årsvekst og −0,1 % fra oktober, dagen etter at Fed hevet renten til 4,00–4,25 %. Likevel falt Nasdaq-futures ca. 1,2 %. Tiårsrenten er rundt 4,96 % og Brent rundt $90.",
+ "updated": "10.12.2026 kl. 16:41",
+ "note": "Bakteppe: Børsene faller 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 16.20-tiden var Dow ned 1,7 %, S&P 500 1,1 % og Nasdaq 0,8 %. Tiårsrenten er rundt 4,96 % og Brent rundt $90.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "blandet",
-   "why": "Spotgull rundt $3 778 etter KPI 10.12, ned ca. 1,4 %. Sterkere dollar og høyere renter etter Fed-hevingen trekker ned, men noe er hentet inn.",
+   "why": "Spotgull rundt $3 772 ved 15-tiden 10.12, ned ca. 1,6 %. Fed varsler flere hevinger i 2027, og dollarindeksen er rundt 104,6.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Upstox 10.12",
-     "u": "https://upstox.com/news/market-news/commodities/gold-price-tracker-dec-10-mcx-gold-mcx-silver-in-focus-after-us-fed-rate-hike-comex-gold-silver-drops-check-jewellery-stocks-today/liveblog-204781/"
+     "t": "Kitco 10.12",
+     "u": "https://www.kitco.com/news/article/2026-12-10/gold-falls-below-3800-silver-tumbles-fed-signals-more-rate-hikes-kitco-am"
     }
    ]
   },
@@ -21,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Tilbake til rundt $48 100 etter KPI 10.12, fra toppen på $51 082 dagen før. Bitcoin-ETF-er fikk inn $177 mill. 09.12, tredje dag på rad.",
+   "why": "Rundt $47 700 ved 16.20-tiden 10.12, ned fra over $51 000 dagen før, mens aksjer falt. Bitcoin-ETF-er fikk inn $177 mill. 09.12, tredje dag på rad.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Coindoo 10.12",
-     "u": "https://coindoo.com/us-cpi-holds-at-3-7-as-bitcoin-nurses-a-fed-hangover/"
+     "t": "Yahoo Finance 10.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
      "t": "Crypto Briefing 10.12",
@@ -39,12 +39,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 473 før KPI 10.12, opp ca. 0,5 % på døgnet mens bitcoin falt rundt 2 %.",
+   "why": "Rundt $1 468 ved 15-tiden 10.12, ned 0,3 % på døgnet mot bitcoins 3,2 %. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/crypto-market-today-bitcoin-price-bitway-hyperliquid/"
+     "t": "Crypto Times 10.12",
+     "u": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/"
     }
    ]
   },
@@ -117,12 +117,12 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "blandet",
-   "why": "Opp 3,9 % på døgnet 09.12, men Zcash-ETF-en hadde uttak samme dag ($0,8 mill.). Over 99 % støttet kvantesikring i eieravstemningen.",
+   "why": "Liten oppgang på døgnet før KPI 10.12 mens bitcoin falt. Zcash-ETF-en hadde uttak på $0,8 mill. 09.12.",
    "event": "Bonsai-signaturer «innen uker»",
    "src": [
     {
-     "t": "CryptoTicker 09.12",
-     "u": "https://cryptoticker.io/en/bitcoin-rally-fed-day-crypto-news-49800-dollars/"
+     "t": "Capwolf 10.12",
+     "u": "https://capwolf.com/bitcoin-price-retreats-ahead-of-us-cpi-as-altcoins-rally/"
     },
     {
      "t": "TokenPost 10.12",
@@ -199,12 +199,12 @@
    "name": "Cardano",
    "grp": "top",
    "dir": "blandet",
-   "why": "Steg mellom 3,4 og 6,2 % siste døgn til 01.12 sammen med SOL og XRP, mens bitcoin var opp 3,7 %.",
+   "why": "Svak oppgang på døgnet før KPI 10.12, mens bitcoin falt over 2 %.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoTicker 01.12",
-     "u": "https://cryptoticker.io/en/crypto-news-bitcoin-61000-ether-4-percent/"
+     "t": "Capwolf 10.12",
+     "u": "https://capwolf.com/bitcoin-price-retreats-ahead-of-us-cpi-as-altcoins-rally/"
     }
    ]
   },
@@ -305,9 +305,13 @@
    "name": "Sui",
    "grp": "top",
    "dir": "blandet",
-   "why": "Hashdex la SUI inn i NCIQ-fondet 01.12, sammen med BNB, LTC og AVAX. Ellers følger SUI det brede krypto-fallet.",
+   "why": "Oppgraderte hovednettet til versjon 145 med støtte for kvantesikre signaturer, meldt 10.12. Hashdex la SUI inn i NCIQ-fondet 01.12.",
    "event": "–",
    "src": [
+    {
+     "t": "KuCoin 10.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
+    },
     {
      "t": "Bitcoin Sistemi 04.12",
      "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
@@ -333,12 +337,12 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "opp",
-   "why": "Sluttet på $137,98 (+2,1 %) 09.12 til tross for utløpt salgssperre. Et fylke i Arizona godkjente 10.12 KI-anlegg til rundt $50 mrd.",
+   "why": "Sluttet på $137,98 (+2,1 %) 09.12 til tross for utløpt salgssperre. KI-anlegg til $50 mrd. i Arizona fikk første planklarering, men trenger flere godkjenninger.",
    "event": "Opplåsing etter Q4-tall (ingen dato)",
    "src": [
     {
-     "t": "Reuters/Yahoo 10.12",
-     "u": "https://finance.yahoo.com/technology/ai/articles/spacex-says-arizona-county-approves-074609938.html"
+     "t": "TipRanks 10.12",
+     "u": "https://www.tipranks.com/news/why-is-spacex-stock-spcx-rising-in-pre-market-today-december-10"
     },
     {
      "t": "JournalArta 10.12",
@@ -351,16 +355,16 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Sluttet på $457,89 (−4,0 %) 09.12 og er ned ca. 14 % på en måned. Uro for Copilot, høye KI-investeringer og svakere vekst hos OpenAI.",
+   "why": "Falt videre fra åpningen 10.12, etter −4,0 % til $457,89 dagen før. Nscale-datasenteret på pause og uro for Copilot og Azure trekker ned.",
    "event": "–",
    "src": [
     {
-     "t": "JournalArta 10.12",
-     "u": "https://journalarta.com/en/2026/12/10/microsoft-msft-stock-slides-3-98-down-14/"
+     "t": "Briefs 10.12",
+     "u": "https://www.briefs.co/news/stocks-fall-after-cpi-keeps-pressure-on-the-fed/"
     },
     {
-     "t": "24/7 Wall St. 10.12",
-     "u": "https://247wallst.com/investing/2026/12/10/microsofts-spending-warning-has-wall-street-worried-again-investors-have-seen-this-pivot-before/"
+     "t": "JournalArta 10.12",
+     "u": "https://journalarta.com/en/2026/12/10/microsoft-msft-stock-slides-3-98-down-14/"
     }
    ]
   },
@@ -369,16 +373,12 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 1–2 % til rundt $360 ved 17.30-tiden 09.12, etter −10,4 % 07.12 da fusjonssamtalene med SpaceX ble avsluttet. BNP Paribas har nedgradert, med kursmål $268.",
+   "why": "Rundt $352 før åpning 10.12 (+0,9 %), etter et fall på nesten $76 over fire dager da fusjonssamtalene med SpaceX ble avsluttet.",
    "event": "Q4-tall slutten av jan.",
    "src": [
     {
-     "t": "Yahoo Finance 09.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-slides-again-spacex-163425015.html"
-    },
-    {
-     "t": "Investing.com 09.12",
-     "u": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119"
+     "t": "CM Elite Group 10.12",
+     "u": "https://www.cmelitegroup.com/trends-and-insights/tesla-edges-higher-premarket-after-four-day-slide-tied-to-end-of-spacex-merger-talks/"
     }
    ]
   },
@@ -387,16 +387,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Den forsinkede 10-Q-rapporten 09.12 viser stevning fra storjury og mulige, vesentlige eksportbøter. Nvidia-støttede Nscale har satt et datasenter på pause.",
+   "why": "Ned ca. 3,2 % ved 16.20-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury og mulige, vesentlige eksportbøter.",
    "event": "Lukket høring 10.12 kl. 20",
    "src": [
     {
-     "t": "StockAnalysis 10.12",
-     "u": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
+     "t": "Yahoo Finance 10.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
     },
     {
-     "t": "Reuters/Duke FM 10.12",
-     "u": "https://duke.fm/2026/12/10/wall-st-futures-drop-as-nvidia-warning-hawkish-fed-sap-sentiment/"
+     "t": "StockAnalysis 10.12",
+     "u": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
     }
    ]
   }
