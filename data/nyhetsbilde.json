@@ -1,6 +1,6 @@
 {
- "updated": "10.12.2026 kl. 20:46",
- "note": "Bakteppe: Kraftig børsfall 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 20.35-tiden var Dow ned 2,6 %, Nasdaq 2,5 % og S&P 500 2,4 %. Tiårsrenten er 4,92 % etter en topp på 4,99 %.",
+ "updated": "10.12.2026 kl. 21:47",
+ "note": "Bakteppe: Kraftig børsfall 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 20.35-tiden var Dow ned 2,6 % og Nasdaq 2,5 %; sluttall er ikke bekreftet. Markedet priser 80 % sjanse for ny renteheving i januar.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -38,13 +38,13 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $1 469 ved 18.30-tiden 10.12, ned 0,7 % på døgnet mot bitcoins 4,5 %. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
+   "dir": "ned",
+   "why": "Rundt $1 468 10.12, ned 2,8 % på døgnet, mindre enn bitcoin. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Bitcoin.com 10.12",
-     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
+     "t": "Wisevoter 10.12",
+     "u": "https://wisevoter.com/world/2026/12/10/bitcoin-ethereum-prices-fall-liquidations"
     },
     {
      "t": "Crypto Times 10.12",
@@ -57,12 +57,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "ned",
-   "why": "Under $60, rundt $59,4 10.12. Solana-ETF-er hadde $9,4 mill. i uttak 09.12, og kursen har falt kraftig siste måned.",
+   "why": "Rundt $59,4 ved 16.30-tiden 10.12, ned 5,5 % på døgnet og 30 % siden 10.11. Solana-ETF-er hadde $9,4 mill. i uttak 09.12.",
    "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "CoinGecko 10.12",
-     "u": "https://www.coingecko.com/"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
     },
     {
      "t": "TokenPost 10.12",
@@ -74,13 +74,13 @@
    "nm": "XRP",
    "name": "XRP",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $0,80 før KPI 10.12, ned ca. 1 % på døgnet. XRP-ETF-ene hadde ingen netto strømmer 09.12.",
+   "dir": "ned",
+   "why": "Rundt $0,80 ved 16.30-tiden 10.12, ned 3,5 % på døgnet. XRP-ETF-ene hadde ingen netto strømmer 09.12.",
    "event": "–",
    "src": [
     {
      "t": "crypto.news 10.12",
-     "u": "https://crypto.news/crypto-market-today-bitcoin-price-bitway-hyperliquid/"
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
     },
     {
      "t": "TokenPost 10.12",
@@ -92,10 +92,14 @@
    "nm": "BNB",
    "name": "BNB",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $449 10.12, ned 1,8 % på døgnet. BNB Chains nye blokkjede ventes i andre halvår 2027, senere enn planlagt i juli.",
+   "dir": "ned",
+   "why": "Rundt $444,5 ved 16.30-tiden 10.12, ned 4,1 % på døgnet. BNB Chains nye blokkjede ventes i andre halvår 2027, senere enn planlagt.",
    "event": "Nullstilling av utviklernett 14.12",
    "src": [
+    {
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+    },
     {
      "t": "crypto.news 10.12",
      "u": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/"
@@ -188,13 +192,13 @@
    "nm": "Chainlink",
    "name": "Chainlink",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $7,42 før KPI 10.12, ned ca. 0,5 % på døgnet, bedre enn bitcoin.",
+   "dir": "ned",
+   "why": "Rundt $7,27 ved 16.30-tiden 10.12, ned 4,8 % på døgnet. Faller med resten av kryptomarkedet.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news kurser 10.12",
-     "u": "https://crypto.news/"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
     }
    ]
   },
@@ -202,13 +206,13 @@
    "nm": "Cardano",
    "name": "Cardano",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $0,129 natt til 10.12, ned 1,4 % på døgnet. Faller med markedet etter Fed-hevingen.",
+   "dir": "ned",
+   "why": "Rundt $0,128 ved 16.30-tiden 10.12, ned 3,7 % på døgnet. Faller med markedet etter Fed-hevingen.",
    "event": "–",
    "src": [
     {
-     "t": "The News Strike 10.12",
-     "u": "https://thenewsstrike.com/cryptocurrency-market-today-bitcoin-falls-295-to-48945-ethereum-and-major-altcoins-extend-losses"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
     },
     {
      "t": "Wisevoter 10.12",
@@ -221,12 +225,12 @@
    "name": "Stellar",
    "grp": "top",
    "dir": "blandet",
-   "why": "Lite ferske nyheter. Følger i hovedsak resten av kryptomarkedet.",
+   "why": "Rundt $0,122 morgen 10.12. Kursen ligger under snittet for siste 50 dager ($0,140), ellers lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "CoinMarketCap",
-     "u": "https://coinmarketcap.com/ja/cmc-ai/stellar/latest-updates/"
+     "t": "FXStreet 10.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-dogecoin-ripple-stellar-asian-wrap-10-december-202612100732"
     }
    ]
   },
@@ -335,12 +339,12 @@
    "name": "Gram (Toncoin)",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $0,76 før KPI 10.12, ned ca. 2 % på døgnet, omtrent på linje med bitcoin.",
+   "why": "Rundt $0,748 ved 16.30-tiden 10.12, ned 5,5 % på døgnet, omtrent på linje med bitcoin.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news kurser 10.12",
-     "u": "https://crypto.news/"
+     "t": "crypto.news 10.12",
+     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
     }
    ]
   },
@@ -367,12 +371,12 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "ned",
-   "why": "Faller videre 10.12 med markedet, etter −4,0 % til $457,89 dagen før. Cleveland Research tviler på Copilot-etterspørselen og ser svakere Azure-salg innen KI.",
+   "why": "Rundt $441,7 10.12, ned 3,5 % i handelen etter −4,0 % dagen før. Cleveland Research tviler på Copilot-etterspørselen og ser svakere Azure-salg innen KI.",
    "event": "–",
    "src": [
     {
-     "t": "AOL 10.12",
-     "u": "https://www.aol.com/articles/stock-market-sell-off-wipes-175229000.html"
+     "t": "Trading Economics 10.12",
+     "u": "https://tradingeconomics.com/united-states/stock-market"
     },
     {
      "t": "Yahoo/GuruFocus 10.12",
@@ -385,9 +389,13 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Har gitt fra seg det meste av dagens oppgang, meldt ved 19-tiden 10.12. Ned ca. 15 % i desember etter at fusjonssamtalene med SpaceX brøt sammen mandag.",
+   "why": "Rundt $347 10.12, ned 0,5 % i handelen og klart mindre enn markedet. Ned ca. 15 % i desember etter at fusjonssamtalene med SpaceX brøt sammen.",
    "event": "Q4-tall slutten av jan.",
    "src": [
+    {
+     "t": "Trading Economics 10.12",
+     "u": "https://tradingeconomics.com/united-states/stock-market"
+    },
     {
      "t": "AOL 10.12",
      "u": "https://www.aol.com/articles/stock-market-sell-off-wipes-175229000.html"
@@ -399,16 +407,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 4,7 % ved 20.35-tiden 10.12. Den forsinkede 10-Q-rapporten viser stevning fra storjury, mulige eksportbøter og risiko for at Huang slutter.",
+   "why": "Ned ca. 4,7 % 10.12 etter at 10-Q-rapporten varslet mulige eksportbøter. Huang sa i lukket høring at han tar ansvar for brikker som havnet i Kina.",
    "event": "Lutnick i Kongressen 17.12",
    "src": [
     {
-     "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "t": "The National 10.12",
+     "u": "https://thenationalnews.com/future/technology/2026/12/10/jensen-huang-statement-hearing-congress"
     },
     {
-     "t": "StockAnalysis 10.12",
-     "u": "https://stockanalysis.com/news/nvidia-10-q-grand-jury-subpoena-export-fines/"
+     "t": "Trading Economics 10.12",
+     "u": "https://tradingeconomics.com/united-states/stock-market"
     }
    ]
   }
