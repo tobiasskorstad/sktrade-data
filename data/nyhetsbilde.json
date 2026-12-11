@@ -1,5 +1,5 @@
 {
- "updated": "11.12.2026 kl. 16:36",
+ "updated": "11.12.2026 kl. 17:41",
  "note": "Bakteppe: Wall Street åpnet flatt 11.12 etter fallet på nær 3 % 10.12. Brent falt over 5 % til $83, laveste på fire måneder, og 10-årsrenten gikk ned til 4,88 %. Fed hevet til 4,00–4,25 % 09.12 og varsler mer.",
  "items": [
   {
@@ -349,12 +349,12 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Har gitt fra seg det meste av dagens oppgang, meldt ved 19-tiden 10.12. Cochise County godkjente arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
-   "event": "NROL-53-oppskyting 11.12",
+   "why": "Skjøt opp NROL-53 fra Vandenberg 11.12 kl. 15 norsk tid, oppført som vellykket. Cochise County godkjente 10.12 arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
+   "event": "–",
    "src": [
     {
-     "t": "AOL 10.12",
-     "u": "https://www.aol.com/articles/stock-market-sell-off-wipes-175229000.html"
+     "t": "Next Spaceflight 11.12",
+     "u": "https://nextspaceflight.com/launches/details/8477"
     },
     {
      "t": "Benzinga 10.12",
