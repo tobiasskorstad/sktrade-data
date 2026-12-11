@@ -1,22 +1,22 @@
 {
- "updated": "11.12.2026 kl. 15:45",
- "note": "Bakteppe: Dow falt 3,1 %, S&P 500 2,9 % og Nasdaq 3,0 % 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Dollaren er på 21-måneders topp, og terminene pekte ned morgen 11.12. Kryptomarkedet er ned 5,8 % på døgnet til $1,74 bill.",
+ "updated": "11.12.2026 kl. 16:36",
+ "note": "Bakteppe: Wall Street åpnet flatt 11.12 etter fallet på nær 3 % 10.12. Brent falt over 5 % til $83, laveste på fire måneder, og 10-årsrenten gikk ned til 4,88 %. Fed hevet til 4,00–4,25 % 09.12 og varsler mer.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Dollaren nådde 21-måneders topp etter KPI 10.12, og Fed varsler flere hevinger. Gull hentet seg litt inn fra ukens bunn morgen 11.12.",
+   "why": "Rundt $3 727 ved børsåpning 11.12, ned 0,5 %. Sterk dollar og Fed-signaler om flere hevinger veier tyngre enn lavere lange renter.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "FXStreet 11.12",
-     "u": "https://www.fxstreet.com/news/dow-jones-futures-fall-as-fed-rate-outlook-ai-sustainability-fears-trigger-tech-selloff-202612110722"
+     "t": "Yahoo Finance 11.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
-     "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "t": "FXStreet 11.12",
+     "u": "https://www.fxstreet.com/news/dow-jones-futures-fall-as-fed-rate-outlook-ai-sustainability-fears-trigger-tech-selloff-202612110722"
     }
    ]
   },
@@ -25,16 +25,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $46 635 kl. 14 norsk tid 11.12, ned 3,1 % på døgnet og drøyt 8 % siden Fed-hevingen. Bitcoin-ETF-er hadde $41 mill. i uttak 10.12.",
+   "why": "Rundt $45 700 ved børsåpning 11.12, ned 4,5 % på døgnet. Spot-ETF-er har likevel netto $768 mill. inn denne uka til og med 10.12.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Company Chronicle 11.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
+     "t": "Yahoo Finance 11.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
-     "t": "CoinStats 11.12",
-     "u": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
+     "t": "FXStreet 11.12",
+     "u": "https://fxstreet.com/cryptocurrencies/news/bitcoin-weekly-forecast-btc-sell-off-looks-far-from-over-despite-renewed-etf-inflows-202612110932"
     }
    ]
   },
@@ -403,16 +403,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned ca. 4,7 % 10.12 etter at 10-Q-rapporten varslet mulige eksportbøter. Huang sa i lukket høring at han tar ansvar for brikker som havnet i Kina.",
+   "why": "Faller videre 11.12 og er nesten halvert fra toppen i oktober. Huangs uttalelser 10.12 om eksportkontroll bekymrer, etter fall på ca. 4,7 % 10.12.",
    "event": "Lutnick i Kongressen 17.12",
    "src": [
     {
-     "t": "The National 10.12",
-     "u": "https://thenationalnews.com/future/technology/2026/12/10/jensen-huang-statement-hearing-congress"
+     "t": "Yahoo Finance 11.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
     },
     {
-     "t": "Trading Economics 10.12",
-     "u": "https://tradingeconomics.com/united-states/stock-market"
+     "t": "The National 10.12",
+     "u": "https://thenationalnews.com/future/technology/2026/12/10/jensen-huang-statement-hearing-congress"
     }
    ]
   }
