@@ -1,15 +1,19 @@
 {
- "updated": "10.12.2026 kl. 21:47",
- "note": "Bakteppe: Kraftig børsfall 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Ved 20.35-tiden var Dow ned 2,6 % og Nasdaq 2,5 %; sluttall er ikke bekreftet. Markedet priser 80 % sjanse for ny renteheving i januar.",
+ "updated": "11.12.2026 kl. 15:45",
+ "note": "Bakteppe: Dow falt 3,1 %, S&P 500 2,9 % og Nasdaq 3,0 % 10.12 etter Fed-hevingen til 4,00–4,25 % og KPI på 3,7 %. Dollaren er på 21-måneders topp, og terminene pekte ned morgen 11.12. Kryptomarkedet er ned 5,8 % på døgnet til $1,74 bill.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Gullprisen (terminkontrakt) rundt $3 734 ved 20.35-tiden 10.12, ned 1,8 %. Dollaren steg opptil 0,9 %, og Fed varsler flere hevinger i 2027.",
+   "why": "Dollaren nådde 21-måneders topp etter KPI 10.12, og Fed varsler flere hevinger. Gull hentet seg litt inn fra ukens bunn morgen 11.12.",
    "event": "Fed-møte i januar",
    "src": [
+    {
+     "t": "FXStreet 11.12",
+     "u": "https://www.fxstreet.com/news/dow-jones-futures-fall-as-fed-rate-outlook-ai-sustainability-fears-trigger-tech-selloff-202612110722"
+    },
     {
      "t": "Yahoo Finance 10.12",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
@@ -21,16 +25,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $47 410 ved 20.35-tiden 10.12, ned 5,0 %. Likvideringer i hele kryptomarkedet passerte $528 mill., hvorav over $367 mill. i kjøpsposisjoner.",
+   "why": "Rundt $46 635 kl. 14 norsk tid 11.12, ned 3,1 % på døgnet og drøyt 8 % siden Fed-hevingen. Bitcoin-ETF-er hadde $41 mill. i uttak 10.12.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Yahoo Finance 10.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     },
     {
-     "t": "Bitcoin.com 10.12",
-     "u": "https://news.bitcoin.com/market-updates/bitcoin-price-falls-below-48k-fed-rate-hike-cpi-weigh-markets/"
+     "t": "CoinStats 11.12",
+     "u": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
     }
    ]
   },
@@ -39,16 +43,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $1 468 10.12, ned 2,8 % på døgnet, mindre enn bitcoin. Ether-ETF-er fikk inn $6,1 mill. siste dag.",
+   "why": "Rundt $1 449 11.12, ned 1,4 % på døgnet. Køen for å forlate staking var ca. 1,4 mill. ETH 10.12, høyest siden desember 2025.",
    "event": "Fed-møte i januar",
    "src": [
     {
-     "t": "Wisevoter 10.12",
-     "u": "https://wisevoter.com/world/2026/12/10/bitcoin-ethereum-prices-fall-liquidations"
+     "t": "CoinStats 11.12",
+     "u": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
     },
     {
-     "t": "Crypto Times 10.12",
-     "u": "https://www.cryptotimes.io/2026/12/10/us-cpi-falls-0-1-bitcoin-below-50k-ethereum-hits-1-47k/"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     }
    ]
   },
@@ -57,16 +61,16 @@
    "name": "Solana",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $59,4 ved 16.30-tiden 10.12, ned 5,5 % på døgnet og 30 % siden 10.11. Solana-ETF-er hadde $9,4 mill. i uttak 09.12.",
+   "why": "Rundt $57,2 kl. 14 norsk tid 11.12, ned 5,0 % på døgnet og svakest blant de store myntene.",
    "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     },
     {
-     "t": "TokenPost 10.12",
-     "u": "https://www.tokenpost.com/news/investing/71879"
+     "t": "TokenPost 11.12",
+     "u": "https://www.tokenpost.com/news/investing/73199"
     }
    ]
   },
@@ -75,16 +79,16 @@
    "name": "XRP",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $0,80 ved 16.30-tiden 10.12, ned 3,5 % på døgnet. XRP-ETF-ene hadde ingen netto strømmer 09.12.",
+   "why": "Rundt $0,776 kl. 14 norsk tid 11.12, ned 3,7 % på døgnet. Nattens bunn var $0,773.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     },
     {
-     "t": "TokenPost 10.12",
-     "u": "https://www.tokenpost.com/news/investing/71879"
+     "t": "CoinStats 11.12",
+     "u": "https://coinstats.app/news/395a74deb6e84eb309803badba34457aa16510b350fba75953eec45cbd2574e7_Crypto-market-December-11-2026-Bitcoin-at-46700-after-Fed-hike-Ether-exit-queue-swells/"
     }
    ]
   },
@@ -93,12 +97,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $444,5 ved 16.30-tiden 10.12, ned 4,1 % på døgnet. BNB Chains nye blokkjede ventes i andre halvår 2027, senere enn planlagt.",
+   "why": "Rundt $442 natt til 11.12, ned 1,8 % på døgnet. BNB Chains nye blokkjede ventes i andre halvår 2027, senere enn planlagt.",
    "event": "Nullstilling av utviklernett 14.12",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+     "t": "TokenPost 11.12",
+     "u": "https://www.tokenpost.com/news/investing/73199"
     },
     {
      "t": "crypto.news 10.12",
@@ -161,12 +165,12 @@
    "name": "Dogecoin",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $0,048 ved 17.30-tiden 10.12, ned 4,3 % på døgnet. Nesten alle DOGE-likvideringer siste 12 timer ($0,66 mill.) var kjøpsposisjoner.",
+   "why": "Rundt $0,047 kl. 14 norsk tid 11.12, ned 2,8 % på døgnet. Faller med resten av kryptomarkedet.",
    "event": "–",
    "src": [
     {
-     "t": "TokenPost 10.12",
-     "u": "https://www.tokenpost.com/news/investing/72295"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     }
    ]
   },
@@ -193,12 +197,12 @@
    "name": "Chainlink",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $7,27 ved 16.30-tiden 10.12, ned 4,8 % på døgnet. Faller med resten av kryptomarkedet.",
+   "why": "Rundt $7,06 kl. 14 norsk tid 11.12, ned 4,7 % på døgnet og ca. 18 % lavere enn 03.12.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     }
    ]
   },
@@ -207,16 +211,12 @@
    "name": "Cardano",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $0,128 ved 16.30-tiden 10.12, ned 3,7 % på døgnet. Faller med markedet etter Fed-hevingen.",
+   "why": "Rundt $0,125 kl. 14 norsk tid 11.12, ned 3,3 % på døgnet. Faller med markedet etter Fed-hevingen.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
-    },
-    {
-     "t": "Wisevoter 10.12",
-     "u": "https://wisevoter.com/world/2026/12/10/xrp-cardano-solana-selling-fed-rate-hike"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     }
    ]
   },
@@ -303,16 +303,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $5,69 natt til 10.12, ned 1,5 % på døgnet og lavere enn $6,10 04.12. Hashdex la AVAX inn i NCIQ-fondet 01.12.",
+   "why": "Rundt $5,64 kl. 14 norsk tid 11.12, ned 1,5 % på døgnet, men opp 3,7 % på uka.",
    "event": "–",
    "src": [
     {
-     "t": "The News Strike 10.12",
-     "u": "https://thenewsstrike.com/cryptocurrency-market-today-bitcoin-falls-295-to-48945-ethereum-and-major-altcoins-extend-losses"
-    },
-    {
-     "t": "Bitcoin Sistemi 04.12",
-     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
+     "t": "Company Chronicle 11.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-11-2026"
     }
    ]
   },
