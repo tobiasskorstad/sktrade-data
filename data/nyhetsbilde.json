@@ -1,5 +1,5 @@
 {
- "updated": "14.12.2026 kl. 15:45",
+ "updated": "14.12.2026 kl. 16:41",
  "note": "Bakteppe: Wall Street endte blandet 11.12 (S&P 500 +0,3 %, Nasdaq +1,1 %), men alle tre indeksene falt 2,5–3,5 % forrige uke. Terminene steg litt 14.12, Brent +1 % til $85,7 og 10-årsrenten er 4,90 %. Markedet venter flere Fed-hevinger; produsentpriser (PPI) kommer 15.12.",
  "items": [
   {
@@ -111,12 +111,12 @@
    "name": "TRON",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $0,269 11.12, ned 0,7 % på døgnet. Opp 7,9 % på uka til 13.12, bedre enn de fleste store mynter.",
+   "why": "Rundt $0,269 11.12 og opp 7,9 % på uka til 13.12. USDT-mengden på TRON har økt med $9,5 mrd. i år, ifølge Token Terminal (meldt 14.12).",
    "event": "–",
    "src": [
     {
-     "t": "RTTNews 11.12",
-     "u": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
+     "t": "Crypto Briefing 14.12",
+     "u": "https://cryptobriefing.com/category/finance"
     },
     {
      "t": "The Daily Coins 13.12",
