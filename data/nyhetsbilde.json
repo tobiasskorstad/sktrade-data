@@ -1,22 +1,18 @@
 {
- "updated": "14.12.2026 kl. 16:41",
- "note": "Bakteppe: Wall Street endte blandet 11.12 (S&P 500 +0,3 %, Nasdaq +1,1 %), men alle tre indeksene falt 2,5–3,5 % forrige uke. Terminene steg litt 14.12, Brent +1 % til $85,7 og 10-årsrenten er 4,90 %. Markedet venter flere Fed-hevinger; produsentpriser (PPI) kommer 15.12.",
+ "updated": "14.12.2026 kl. 17:40",
+ "note": "Bakteppe: Wall Street åpnet opp 14.12 etter forrige ukes fall på 2,5–3,5 %; ved 16.17 norsk tid var S&P 500 +0,7 % og Nasdaq +1,1 %. Dollarindeksen er ca. 105,8, nær 21-månedershøy, og Brent er rundt $85,9. Fed hevet til 4–4,25 % 09.12; produsentpriser (PPI) kommer 15.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $3 726 morgen 14.12, ned 0,4 %, etter $3 753 (+0,2 %) 11.12. Forventninger om flere Fed-hevinger holder igjen, mens lavere dollar ga litt støtte fredag.",
+   "dir": "ned",
+   "why": "Rundt $3 699 kl. 13.20 norsk tid 14.12, ned ca. 0,9 %. Dollarindeksen nær 21-månedershøy (105,8) og ventede Fed-hevinger presser.",
    "event": "PPI 15.12",
    "src": [
     {
-     "t": "IC Markets 14.12",
-     "u": "https://www.ic.com/blog/u-s-stock-futures-rise-as-wall-street-eyes-recovery-14th-december-2026-ic/"
-    },
-    {
-     "t": "Tapeboard 11.12",
-     "u": "https://tapeboard.com/blog/market-pulse-2026-12-11"
+     "t": "Company Chronicle 14.12",
+     "u": "https://thecompanychronicle.com/story/gold-slips-dollar-21-month-high-december-14-2026"
     }
    ]
   },
@@ -25,16 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Ukeslutt $47 587 13.12, første uke opp etter ni på rad med fall. Ned 2,4 % til ca. $47 300 morgen 14.12. Spot-ETF-er fikk netto $571 mill. inn 07.–11.12.",
+   "why": "Rundt $46 758 kl. 14 norsk tid 14.12, ned 2,3 % på døgnet. Strategy kjøpte 500 BTC 07.–13.12. Spot-ETF-er fikk $571 mill. inn forrige uke, men $238 mill. ut 10.–11.12.",
    "event": "PPI 15.12",
    "src": [
     {
-     "t": "The Library 14.12",
-     "u": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-slips-in-early-monday-trading-after-the-weekly-close-ended-its-nine-week-losing-streak-dec-13-2026/"
-    },
-    {
-     "t": "Company Chronicle 13.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-13-2026"
+     "t": "Company Chronicle 14.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
     }
    ]
   },
@@ -43,16 +35,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $1 471 morgen 14.12, omtrent uendret. Glamsterdam-oppgraderingen aktiveres på Hoodi-testnettet 15.12, hovednett ventes tidlig i 2027.",
+   "why": "Rundt $1 449 kl. 14 norsk tid 14.12, ned 2,1 % på døgnet. Spot-ETF-er for ether hadde ellevte uke på rad med uttak ($21,8 mill.).",
    "event": "Glamsterdam på testnett 15.12",
    "src": [
     {
-     "t": "The Library 14.12",
-     "u": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-slips-in-early-monday-trading-after-the-weekly-close-ended-its-nine-week-losing-streak-dec-13-2026/"
+     "t": "Company Chronicle 14.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-14-2026"
     },
     {
-     "t": "Company Chronicle 13.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-13-2026"
+     "t": "The Library 14.12",
+     "u": "https://thelibraryestate.com/cryptocurrency-markets-overnight-report-bitcoin-slips-in-early-monday-trading-after-the-weekly-close-ended-its-nine-week-losing-streak-dec-13-2026/"
     }
    ]
   },
@@ -380,13 +372,13 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Opp 1,6 % før børsåpning 14.12 etter fall på opptil 14 % forrige uke, da fusjonsplanen med SpaceX ble skrinlagt.",
+   "dir": "opp",
+   "why": "Opp 4,5 % ved 16.17 norsk tid 14.12, etter fall på over 14 % forrige uke da fusjonsplanen med SpaceX ble skrinlagt.",
    "event": "Q4-tall slutten av jan.",
    "src": [
     {
-     "t": "Reuters/KELO 14.12",
-     "u": "https://kelo.com/2026/12/14/us-stock-futures-muted-as-ai-stocks-steady-after-selloff/"
+     "t": "GV Wire 14.12",
+     "u": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
     }
    ]
   },
@@ -395,12 +387,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Falt over 8 % forrige uke og var nesten uendret før åpning 14.12. Granskes for Huangs bånd til en leder mistenkt for kontakt med kinesisk etterretning.",
+   "why": "Nesten uendret ved 16.17 norsk tid 14.12 etter over 8 % fall forrige uke. Granskes for Huangs bånd til en leder mistenkt for kontakt med kinesisk etterretning.",
    "event": "Lutnick i Kongressen 17.12",
    "src": [
     {
-     "t": "IC Markets 14.12",
-     "u": "https://www.ic.com/blog/u-s-stock-futures-rise-as-wall-street-eyes-recovery-14th-december-2026-ic/"
+     "t": "GV Wire 14.12",
+     "u": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
     },
     {
      "t": "Reuters/KELO 14.12",
