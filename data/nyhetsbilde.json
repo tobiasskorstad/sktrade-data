@@ -1,5 +1,5 @@
 {
- "updated": "15.12.2026 kl. 18:40",
+ "updated": "15.12.2026 kl. 19:40",
  "note": "Bakteppe: Fed hevet renten til 4,00–4,25 % 10.12 og signaliserer flere økninger i 2027. Kjerne-PPI steg 0,4 % i november (ventet 0,2 %), 10-års rente 4,87 % og dollarindeksen ca. 106. WTI-olje ca. $76,9; detaljhandelstall kommer 16.12.",
  "items": [
   {
@@ -337,12 +337,12 @@
    "name": "SpaceX",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Skjøt opp NROL-53 fra Vandenberg 11.12 kl. 15 norsk tid, oppført som vellykket. Cochise County godkjente 10.12 arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
-   "event": "Starship Flight 16 tidligst 16.12 (ubekreftet)",
+   "why": "Starship Flight 16 er nå oppført med mål 20.12 etter fullført statisk testfyring 11.12. Cochise County godkjente 10.12 arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
+   "event": "Starship Flight 16 mål 20.12 (kan endres)",
    "src": [
     {
-     "t": "Next Spaceflight 11.12",
-     "u": "https://nextspaceflight.com/launches/details/8477"
+     "t": "RocketLaunch.Live 15.12",
+     "u": "https://www.rocketlaunch.live/launch/starship-flight-16"
     },
     {
      "t": "Gotrade 10.12",
