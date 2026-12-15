@@ -1,6 +1,6 @@
 {
- "updated": "15.12.2026 kl. 17:45",
- "note": "Bakteppe: Fed hevet renten til 4,00–4,25 % 10.12 og signaliserer flere økninger i 2027. S&P 500 falt 1,15 % 14.12; produsentprisene falt 0,1 % i november, men kjernen steg 0,4 %. Dollaren er på høyeste siden april 2025, 10-års rente ca. 4,86 %, og detaljhandelstall kommer 16.12.",
+ "updated": "15.12.2026 kl. 18:40",
+ "note": "Bakteppe: Fed hevet renten til 4,00–4,25 % 10.12 og signaliserer flere økninger i 2027. Kjerne-PPI steg 0,4 % i november (ventet 0,2 %), 10-års rente 4,87 % og dollarindeksen ca. 106. WTI-olje ca. $76,9; detaljhandelstall kommer 16.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -338,15 +338,15 @@
    "grp": "stk",
    "dir": "blandet",
    "why": "Skjøt opp NROL-53 fra Vandenberg 11.12 kl. 15 norsk tid, oppført som vellykket. Cochise County godkjente 10.12 arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
-   "event": "–",
+   "event": "Starship Flight 16 tidligst 16.12 (ubekreftet)",
    "src": [
     {
      "t": "Next Spaceflight 11.12",
      "u": "https://nextspaceflight.com/launches/details/8477"
     },
     {
-     "t": "Benzinga 10.12",
-     "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64042024/spacex-stock-climbs-whats-going-on"
+     "t": "Gotrade 10.12",
+     "u": "https://www.heygotrade.com/en/news/spacex-ipo-stock-starship-flight-16-energy-build-out/"
     }
    ]
   },
@@ -354,17 +354,13 @@
    "nm": "Microsoft",
    "name": "Microsoft",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Opp ca. 1 % før åpning 15.12 etter fallet 09.–10.12 på Copilot- og Azure-tvil. Oracle steg over 3 % før åpning etter sterke kvartalstall.",
+   "dir": "opp",
+   "why": "Steg ca. 1,5 % tidlig 15.12 etter at JPMorgan satte aksjen på sin Analyst Focus List, etter fallet 09.–10.12 på Copilot- og Azure-tvil.",
    "event": "–",
    "src": [
     {
-     "t": "Khanlist 15.12",
-     "u": "https://khanlist.com/story/futures-rise-after-oracle-beat-masks-24-billion-cash-39f2db30"
-    },
-    {
-     "t": "TradingKey 15.12",
-     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey"
+     "t": "Schwab 15.12",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
     }
    ]
   },
@@ -391,16 +387,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Stengte på $123,62 14.12, laveste siden mai 2025. Reuters melder at Nvidia har stanset leveranser av tillatte KI-brikker (bl.a. L20, RTX Pro 6000D) til Kina.",
+   "why": "Ned ca. 2 % til $120,70 kl. 16.48 norsk tid 15.12, under bunnene fra november, etter $123,62 14.12. Reuters: stanser salg av tillatte KI-brikker til Kina.",
    "event": "Lutnick i Kongressen 17.12",
    "src": [
     {
-     "t": "TradingKey 15.12",
-     "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey"
+     "t": "24/7 Wall St. 15.12",
+     "u": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
     },
     {
-     "t": "Khanlist 15.12",
-     "u": "https://khanlist.com/story/futures-rise-after-oracle-beat-masks-24-billion-cash-39f2db30"
+     "t": "Schwab 15.12",
+     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
     }
    ]
   }
