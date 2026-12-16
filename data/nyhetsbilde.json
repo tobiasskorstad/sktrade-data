@@ -1,18 +1,22 @@
 {
- "updated": "15.12.2026 kl. 21:36",
- "note": "Bakteppe: Fed hevet renten til 4,00–4,25 % 10.12 og signaliserer flere økninger i 2027. Kjerne-PPI steg 0,4 % i november; 10-års rente falt 3 punkter til 4,825 % kl. 19.29 norsk tid 15.12, mens Dow var ned 1,2 %. Dollarindeksen rundt 106; detaljhandelstall kommer 16.12.",
+ "updated": "16.12.2026 kl. 15:37",
+ "note": "Bakteppe: Detaljhandelen i USA var uendret i november som ventet, men kontrollgruppen steg 0,7 % (ventet 0,4 %); 10-års rente rundt 4,88 %. Dollarindeksen nær 105,6, høyeste på 21 måneder, og Fed signaliserer flere renteøkninger i 2027. Olje steg 16.12 etter at to tankskip ble truffet i Hormuzstredet.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Hentet seg fra bunnen på $3 652 til over $3 700 15.12 (topp ca. $3 712). Dollaren er på høyeste nivå siden april 2025, og Australias sentralbank solgte ca. 36 tonn.",
-   "event": "Detaljhandel USA 16.12",
+   "dir": "ned",
+   "why": "Spotgull falt over 2 % til $3 633 16.12, fra over $3 700 dagen før. Sterk dollar (indeks 105,6, 21-måneders topp) og høyere oljepris holder renteøkninger i fokus.",
+   "event": "ECB og BoE rentemøte 17.12",
    "src": [
     {
-     "t": "Khanlist 15.12",
-     "u": "https://khanlist.com/story/futures-rise-after-oracle-beat-masks-24-billion-cash-39f2db30"
+     "t": "ROIC.ai 16.12",
+     "u": "https://www.roic.ai/news/gold-slumps-over-2-as-strong-dollar-sticky-inflation-keep-fed-hikes-in-focus-12-16-2026"
+    },
+    {
+     "t": "Yahoo Finance 16.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
     }
    ]
   },
@@ -21,16 +25,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $45 500 kl. 19.29 norsk tid 15.12, opp fra intradagsbunn på $43 670, men ned ca. 5 % på døgnet. Likvidasjoner på $742 mill. siste døgn.",
-   "event": "Detaljhandel USA 16.12",
+   "why": "Rundt $43 400 ved 13.20-tiden norsk tid 16.12, ned ca. 3,5 % på døgnet. Om lag 60,7 % av tilbudet er nå i tap, og Strategy kjøpte bare 500 BTC sist uke.",
+   "event": "ECB og BoE rentemøte 17.12",
    "src": [
     {
-     "t": "CoinDesk 15.12",
-     "u": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain"
+     "t": "CoinDesk 16.12",
+     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
     },
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
+     "t": "KuCoin 16.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
     }
    ]
   },
@@ -39,16 +43,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $1 402 kl. 14.06 norsk tid 15.12, ned 3,4 % på døgnet, etter å ha brutt gulvet på $1 401 fra de fem foregående dagene.",
+   "why": "Rundt $1 342–1 366 16.12, ned ca. 3,4 % på døgnet. USDT ($172 mrd.) har gått forbi ETH ($167 mrd.) som nest største kryptoeiendel etter markedsverdi.",
    "event": "Glamsterdam på testnett 15.12",
    "src": [
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
-    },
-    {
-     "t": "The Crypto Basic 15.12",
-     "u": "https://thecryptobasic.com/2026/12/15/crypto-price-analysis-btc-eth-zec-near-and-ondo-dec-15-bitcoin-tests-45000-as-ethereum-loses-1400-and-zcash-falls-nearly-12/"
+     "t": "CoinDesk 16.12",
+     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
     }
    ]
   },
@@ -57,12 +57,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $56,3 kl. 14.06 norsk tid 15.12, ned 2,2 % på døgnet og 4,8 % på sju dager. En prototype med kvantesikker kryptografi klarte 18 000 transaksjoner per sekund.",
+   "why": "Rundt $54,6 16.12, ned 2,3 % på døgnet, etter $56,3 15.12. Prototype med kvantesikker kryptografi klarte 18 000 transaksjoner per sekund (meldt 15.12).",
    "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
+     "t": "CoinDesk 16.12",
+     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
     },
     {
      "t": "KuCoin 15.12",
@@ -75,12 +75,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,755 kl. 14.06 norsk tid 15.12, ned 2,7 % på døgnet og 4,1 % på sju dager, under bunnen fra 11.12. Lite ferske nyheter.",
+   "why": "Rundt $0,72 16.12, ned 2,9 % på døgnet og under bunnen fra 11.12. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
+     "t": "CoinDesk 16.12",
+     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
     }
    ]
   },
@@ -107,16 +107,16 @@
    "name": "TRON",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $0,269 11.12 og opp 7,9 % på uka til 13.12. USDT-mengden på TRON har økt med $9,5 mrd. i år, ifølge Token Terminal (meldt 14.12).",
+   "why": "Rundt $0,28 16.12, opp 0,7 % på døgnet mens bitcoin falt. USDT-mengden på TRON har økt med $9,5 mrd. i år, ifølge Token Terminal (meldt 14.12).",
    "event": "–",
    "src": [
     {
-     "t": "Crypto Briefing 14.12",
-     "u": "https://cryptobriefing.com/category/finance"
+     "t": "CoinDesk 16.12",
+     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
     },
     {
-     "t": "The Daily Coins 13.12",
-     "u": "https://thedailycoins.io/2026/12/crypto-week-in-review-2026-12-13/"
+     "t": "Crypto Briefing 14.12",
+     "u": "https://cryptobriefing.com/category/finance"
     }
    ]
   },
@@ -143,9 +143,13 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "blandet",
-   "why": "Falt 7,6 % til $58,9 11.12, og ETF-ene hadde uttak på $1 mill. Fortsatt opp 132 % hittil i år og rekordhøy ukeinntekt 30.11–06.12.",
+   "why": "Rundt $62,0 16.12, opp 0,5 % på døgnet mens bitcoin falt ca. 3,5 %. Falt 7,6 % 11.12, men er fortsatt opp over 130 % hittil i år.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
+    {
+     "t": "CoinDesk 16.12",
+     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+    },
     {
      "t": "RTTNews 11.12",
      "u": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
@@ -386,17 +390,17 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Ned ca. 2 % til $120,70 kl. 16.48 norsk tid 15.12, under bunnene fra november, etter $123,62 14.12. Reuters: stanser salg av tillatte KI-brikker til Kina.",
-   "event": "Lutnick i Kongressen 17.12",
+   "dir": "blandet",
+   "why": "Opp over 1 % før åpning 16.12 etter −3,56 % 15.12, ca. 50 % under oktobertoppen. Trump kalte Huang «10 år foran» konkurrentene og nevnte to nye brikker.",
+   "event": "Lutnick i Senatets bankkomité 17.12",
    "src": [
     {
-     "t": "24/7 Wall St. 15.12",
-     "u": "https://247wallst.com/investing/2026/12/15/anthropic-has-got-stock-thats-for-sale-out-the-wazoo-says-jim-cramer-anthropic-just-rose-5-as-303-million-shares-unlock/"
+     "t": "TipRanks 16.12",
+     "u": "https://www.tipranks.com/news/nvidia-stock-is-rising-premarket-as-trump-calls-jensen-huang-10-years-ahead-and-teases-two-new-chips"
     },
     {
-     "t": "Schwab 15.12",
-     "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+     "t": "Yahoo Finance 16.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
     }
    ]
   }
