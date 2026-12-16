@@ -1,6 +1,6 @@
 {
- "updated": "16.12.2026 kl. 19:45",
- "note": "Bakteppe: Nasdaq opp ca. 1 % og S&P 500 opp 0,5 % ved 16.30-tiden 16.12, drevet av brikkeaksjer, mens 10-års rente ligger rundt 4,85 %. Dollarindeksen nær 105,6 og Fed signaliserer flere renteøkninger i 2027; ECB og BoE har rentemøte 17.12. WTI-olje opp 2,2 % til $77,76 etter tankskipangrep i Hormuzstredet.",
+ "updated": "16.12.2026 kl. 20:45",
+ "note": "Bakteppe: Nasdaq opp ca. 1 % 16.12, drevet av brikkeaksjer, mens de fleste aksjer falt; 10-års rente 4,87 %. Foreløpig PMI viser krymping i amerikansk industri i desember for første gang på over 1,5 år. Dollaren nær 21-måneders topp, Fed signaliserer flere renteøkninger i 2027, og ECB og BoE har rentemøte 17.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -25,12 +25,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $43 100 ved 16.30-tiden norsk tid 16.12, ned 4,2 % på døgnet. Om lag 60,7 % av tilbudet er i tap, og Strategy kjøpte bare 500 BTC sist uke.",
+   "why": "Rundt $42 700 kl. 17.05 norsk tid 16.12, ned 5 % på døgnet og laveste siden februar 2024. Spot-ETF-ene har tapt ca. $780 mill. på fire handelsdager.",
    "event": "ECB og BoE rentemøte 17.12",
    "src": [
     {
-     "t": "Around Prague 16.12",
-     "u": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
+     "t": "Cointelegraph 16.12",
+     "u": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
     },
     {
      "t": "CoinDesk 16.12",
@@ -43,9 +43,13 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "ned",
-   "why": "Rundt $1 342–1 366 16.12, ned ca. 3,4 % på døgnet. USDT ($172 mrd.) har gått forbi ETH ($167 mrd.) som nest største kryptoeiendel etter markedsverdi.",
+   "why": "Rundt $1 318 16.12, ned 4,5 % på døgnet. USDT ($172 mrd.) har gått forbi ETH ($167 mrd.) som nest største kryptoeiendel etter markedsverdi.",
    "event": "Glamsterdam på testnett 15.12",
    "src": [
+    {
+     "t": "Cointelegraph 16.12",
+     "u": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+    },
     {
      "t": "CoinDesk 16.12",
      "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
