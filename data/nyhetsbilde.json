@@ -1,6 +1,6 @@
 {
- "updated": "16.12.2026 kl. 18:36",
- "note": "Bakteppe: Nasdaq opp ca. 1 % og S&P 500 opp 0,5 % ved 16.30-tiden 16.12, drevet av brikkeaksjer, mens 10-års rente ligger rundt 4,85 %. Dollarindeksen nær 105,6 og Fed signaliserer flere renteøkninger i 2027. WTI-olje opp 2,2 % til $77,76 etter tankskipangrep i Hormuzstredet.",
+ "updated": "16.12.2026 kl. 19:45",
+ "note": "Bakteppe: Nasdaq opp ca. 1 % og S&P 500 opp 0,5 % ved 16.30-tiden 16.12, drevet av brikkeaksjer, mens 10-års rente ligger rundt 4,85 %. Dollarindeksen nær 105,6 og Fed signaliserer flere renteøkninger i 2027; ECB og BoE har rentemøte 17.12. WTI-olje opp 2,2 % til $77,76 etter tankskipangrep i Hormuzstredet.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -125,16 +125,16 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "ned",
-   "why": "Rundt $629 15.12, ned 11,7 % på døgnet etter brudd under fredagens bunn på $688. NU8-oppgraderingen med kvantesikre Bonsai-adresser ventes aktivert om ca. tre dager.",
-   "event": "NU8 på hovednettet ca. 18.12",
+   "why": "Rundt $629 15.12, ned 11,7 % på døgnet etter brudd under fredagens bunn på $688. NU8 med kvantesikre Bonsai-adresser og stopp for nye Sapling-innskudd aktiveres 17.12.",
+   "event": "NU8 på hovednettet 17.12 (blokk 3 685 000)",
    "src": [
     {
      "t": "The Crypto Basic 15.12",
      "u": "https://thecryptobasic.com/2026/12/15/crypto-price-analysis-btc-eth-zec-near-and-ondo-dec-15-bitcoin-tests-45000-as-ethereum-loses-1400-and-zcash-falls-nearly-12/"
     },
     {
-     "t": "KuCoin 15.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026"
+     "t": "Crypto Briefing 14.12",
+     "u": "https://cryptobriefing.com/zcash-nu8-mainnet-upgrade-december-17/"
     }
    ]
   },
