@@ -1,22 +1,22 @@
 {
- "updated": "16.12.2026 kl. 21:40",
- "note": "Bakteppe: Nasdaq opp ca. 1 % 16.12, drevet av brikkeaksjer, mens de fleste aksjer falt; 10-års rente 4,87 %. Foreløpig PMI viser krymping i amerikansk industri i desember for første gang på over 1,5 år. Dollaren nær 21-måneders topp, Fed signaliserer flere renteøkninger i 2027, og ECB og BoE har rentemøte 17.12.",
+ "updated": "17.12.2026 kl. 15:45",
+ "note": "Bakteppe: ECB hevet innskuddsrenten 0,25 pp til 2,75 % 17.12, mens Bank of England overrasket med å holde 4 % (5–4). Nasdaq-futures opp 1,9 % før åpning, 10-års rente 4,90 %, og olje opp ca. 2 % etter meldte tankskipbranner nær Hormuz. Micron legger fram tall etter stengning.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "ned",
-   "why": "Spotgull falt over 2 % til $3 633 16.12, fra over $3 700 dagen før. Sterk dollar (indeks 105,6, 21-måneders topp) og høyere oljepris holder renteøkninger i fokus.",
-   "event": "ECB og BoE rentemøte 17.12",
+   "dir": "blandet",
+   "why": "Spotgull $3 676 kl. 12.00 norsk tid 17.12, opp 0,4 % etter fallet 16.12. ECB hevet renten 0,25 pp til 2,75 %, mens Bank of England holdt 4 %.",
+   "event": "PCE og BNP (USA) 23.12",
    "src": [
     {
-     "t": "ROIC.ai 16.12",
-     "u": "https://www.roic.ai/news/gold-slumps-over-2-as-strong-dollar-sticky-inflation-keep-fed-hikes-in-focus-12-16-2026"
+     "t": "Yahoo Finance 17.12",
+     "u": "https://finance.yahoo.com/markets/commodities/articles/gold-price-today-december-17-110904457.html"
     },
     {
-     "t": "Yahoo Finance 16.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+     "t": "Euronews 17.12",
+     "u": "https://euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"
     }
    ]
   },
@@ -24,17 +24,17 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $42 700 kl. 17.05 norsk tid 16.12, ned 5 % på døgnet og laveste siden februar 2024. Spot-ETF-ene har tapt ca. $780 mill. på fire handelsdager.",
-   "event": "ECB og BoE rentemøte 17.12",
+   "dir": "blandet",
+   "why": "Tilbake over $45 000 formiddag 17.12, opp ca. 2 % på døgnet. Spot-ETF-ene hadde $282 mill. i utstrømming 16.12, $1,06 mrd. på fem dager.",
+   "event": "PCE og BNP (USA) 23.12",
    "src": [
     {
-     "t": "Cointelegraph 16.12",
-     "u": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     },
     {
-     "t": "CoinDesk 16.12",
-     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+     "t": "FXStreet 17.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
     }
    ]
   },
@@ -42,17 +42,17 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $1 318 16.12, ned 4,5 % på døgnet. USDT ($172 mrd.) har gått forbi ETH ($167 mrd.) som nest største kryptoeiendel etter markedsverdi.",
-   "event": "Glamsterdam på testnett 15.12",
+   "dir": "blandet",
+   "why": "Rundt $1 410 formiddag 17.12, opp 2,1 % på døgnet og tilbake over $1 400. ETH-ETF-ene hadde $12 mill. i utstrømming 16.12.",
+   "event": "–",
    "src": [
     {
-     "t": "Cointelegraph 16.12",
-     "u": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     },
     {
-     "t": "CoinDesk 16.12",
-     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+     "t": "FXStreet 17.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
     }
    ]
   },
@@ -60,17 +60,13 @@
    "nm": "Solana",
    "name": "Solana",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $54,6 16.12, ned 2,3 % på døgnet, etter $56,3 15.12. Prototype med kvantesikker kryptografi klarte 18 000 transaksjoner per sekund (meldt 15.12).",
+   "dir": "blandet",
+   "why": "Rundt $56,8 17.12, opp 2,8 % på døgnet i bred kryptorekyl.",
    "event": "Kvantebeskyttelse 31.03.2027",
    "src": [
     {
-     "t": "CoinDesk 16.12",
-     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
-    },
-    {
-     "t": "KuCoin 15.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-15-2026"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -79,12 +75,16 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,72 16.12, ned 2,9 % på døgnet og under bunnen fra 11.12. Lite ferske nyheter.",
+   "why": "Rundt $0,76 17.12, opp 3,4 % på døgnet. XRP-ETF-ene hadde ingen strømmer 15.–16.12 etter $5 mill. ut 14.12.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 16.12",
-     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
+    },
+    {
+     "t": "FXStreet 17.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
     }
    ]
   },
@@ -93,16 +93,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $450 13.12, opp 5,4 % på uka. BNB Chains nye blokkjede ventes i andre halvår 2027, senere enn planlagt.",
-   "event": "Devnet-3 for ny kjede 14.12",
+   "why": "Rundt $434 17.12, opp 2,0 % på døgnet, men under nivået rundt $450 13.12. Lite ferske nyheter.",
+   "event": "–",
    "src": [
     {
-     "t": "The Daily Coins 13.12",
-     "u": "https://thedailycoins.io/2026/12/crypto-week-in-review-2026-12-13/"
-    },
-    {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/bnb-chain-schedules-devnet-3-rollout-for-new-layer-1-on-december-14/"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -128,17 +124,13 @@
    "nm": "Zcash",
    "name": "Zcash",
    "grp": "top",
-   "dir": "ned",
-   "why": "Rundt $629 15.12, ned 11,7 % på døgnet etter brudd under fredagens bunn på $688. NU8 med kvantesikre Bonsai-adresser og stopp for nye Sapling-innskudd aktiveres 17.12.",
+   "dir": "blandet",
+   "why": "Rundt $661 17.12, opp 7,6 % på døgnet. Zebra 8.0.0 er sluppet før NU8-oppgraderingen ved blokk 3 685 000 17.12; aktivering ikke bekreftet ennå.",
    "event": "NU8 på hovednettet 17.12 (blokk 3 685 000)",
    "src": [
     {
-     "t": "The Crypto Basic 15.12",
-     "u": "https://thecryptobasic.com/2026/12/15/crypto-price-analysis-btc-eth-zec-near-and-ondo-dec-15-bitcoin-tests-45000-as-ethereum-loses-1400-and-zcash-falls-nearly-12/"
-    },
-    {
-     "t": "Crypto Briefing 14.12",
-     "u": "https://cryptobriefing.com/zcash-nu8-mainnet-upgrade-december-17/"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -147,16 +139,12 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $62,0 16.12, opp 0,5 % på døgnet mens bitcoin falt ca. 3,5 %. Falt 7,6 % 11.12, men er fortsatt opp over 130 % hittil i år.",
+   "why": "Rundt $66,2 17.12, opp 2,9 % på døgnet og fortsatt sterkere enn bitcoin denne uka.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "CoinDesk 16.12",
-     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
-    },
-    {
-     "t": "RTTNews 11.12",
-     "u": "https://www.rttnews.com/3722704/cryptos-dragged-down-by-quantum-fears-ai-worries.aspx"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -192,13 +180,13 @@
    "nm": "Chainlink",
    "name": "Chainlink",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $6,96 kl. 14.06 norsk tid 15.12, ned 3,6 % på døgnet og 6,0 % på sju dager. Lite ferske nyheter.",
+   "dir": "opp",
+   "why": "Rundt $7,43 17.12, opp 6,7 % på døgnet og blant vinnerne i dagens rekyl. Ingen konkret nyhet oppgitt.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -206,13 +194,13 @@
    "nm": "Cardano",
    "name": "Cardano",
    "grp": "top",
-   "dir": "blandet",
-   "why": "Rundt $0,122 kl. 14.06 norsk tid 15.12, ned 1,6 % på døgnet og 5,6 % på sju dager. Lite ferske nyheter.",
+   "dir": "opp",
+   "why": "Rundt $0,127 17.12, opp ca. 5 % på døgnet i bred kryptorekyl. Ingen konkret nyhet oppgitt.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -299,12 +287,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $5,57 kl. 14.06 norsk tid 15.12, ned 2,4 % på døgnet og omtrent uendret (+0,1 %) på sju dager. Lite ferske nyheter.",
+   "why": "Rundt $5,88 17.12, opp 5,2 % på døgnet i bred kryptorekyl. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 15.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-15-2026"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -313,16 +301,16 @@
    "name": "Sui",
    "grp": "top",
    "dir": "blandet",
-   "why": "Oppgraderte hovednettet til versjon 145 med støtte for kvantesikre signaturer, meldt 10.12. Hashdex la SUI inn i NCIQ-fondet 01.12.",
+   "why": "Rundt $0,552 17.12, opp 4,2 % på døgnet. Hovednettet fikk støtte for kvantesikre signaturer (versjon 145), meldt 10.12.",
    "event": "–",
    "src": [
     {
-     "t": "KuCoin 10.12",
-     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     },
     {
-     "t": "Bitcoin Sistemi 04.12",
-     "u": "https://en.bitcoinsistemi.com/live/live-december-4-2026-bitcoin-and-crypto-news-daily-highlights/"
+     "t": "KuCoin 10.12",
+     "u": "https://kucoin.com/news/articles/crypto-daily-market-report-december-10-2026"
     }
    ]
   },
@@ -330,13 +318,13 @@
    "nm": "Gram (Toncoin)",
    "name": "Gram (Toncoin)",
    "grp": "top",
-   "dir": "ned",
-   "why": "Rundt $0,748 ved 16.30-tiden 10.12, ned 5,5 % på døgnet, omtrent på linje med bitcoin.",
+   "dir": "opp",
+   "why": "Rundt $0,762 17.12, opp 7,8 % på døgnet, sterkere enn bitcoin. Ingen konkret nyhet oppgitt.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 10.12",
-     "u": "https://crypto.news/solana-price-monthly-decline-30-percent/"
+     "t": "crypto.news 17.12",
+     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
     }
    ]
   },
@@ -394,17 +382,13 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Opp 2,3 % ved 16.30-tiden norsk tid 16.12, etter fall over 3 % til ny bunn for 2026 dagen før. Brikkeaksjer ledet oppgangen; Trump kalte Huang «10 år foran».",
-   "event": "Lutnick i Senatets bankkomité 17.12",
+   "dir": "opp",
+   "why": "Opp ca. 5,4 % før åpning 17.12 (kl. 12.39 norsk tid) mens Nasdaq-futures steg 1,9 %. Handelsminister Lutnick vitner i Senatet om brikkesmugling til Kina samme dag.",
+   "event": "Micron-tall etter stengning 17.12",
    "src": [
     {
-     "t": "Around Prague 16.12",
-     "u": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
-    },
-    {
-     "t": "Yahoo Finance 16.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+     "t": "Company Chronicle 17.12",
+     "u": "https://thecompanychronicle.com/story/before-the-bell-december-17-2026"
     }
    ]
   }
