@@ -1,5 +1,5 @@
 {
-  "updated": "18.12.2026 kl. 18:41",
+  "updated": "18.12.2026 kl. 19:50",
   "note": "Bakteppe: Nasdaq og S&P 500 var opp ca. 1 % midt på dagen 18.12, mens dollarindeksen steg over 106,3 og WTI-olje tok seg opp mot $80. BoJ hevet renten til 1,5 % samme dag. Bitcoin hentet seg inn over $45 000.",
   "items": [
     {
@@ -317,16 +317,16 @@
       "name": "SpaceX",
       "grp": "stk",
       "dir": "blandet",
-      "why": "Starship Flight 16 er nå oppført med mål 20.12 etter fullført statisk testfyring 11.12. Cochise County godkjente 10.12 arealbruk for KI-anlegg til ca. $50 mrd. i Arizona.",
-      "event": "Starship Flight 16 mål 20.12 (kan endres)",
+      "why": "FAA ga revidert Starship-lisens gjeldende fra 14.12. Flight 16 sikter mot 20.12 kl. 22.00 norsk tid, med første forsøk på å fange både booster og skip.",
+      "event": "Starship Flight 16 20.12 (reserve 21.–22.12)",
       "src": [
+        {
+          "t": "Drive Tesla Canada 15.12",
+          "u": "https://driveteslacanada.ca/news/faa-starship-licence-flight-16-double-catch/"
+        },
         {
           "t": "RocketLaunch.Live 15.12",
           "u": "https://www.rocketlaunch.live/launch/starship-flight-16"
-        },
-        {
-          "t": "Gotrade 10.12",
-          "u": "https://www.heygotrade.com/en/news/spacex-ipo-stock-starship-flight-16-energy-build-out/"
         }
       ]
     },
@@ -349,16 +349,16 @@
       "name": "Tesla",
       "grp": "stk",
       "dir": "opp",
-      "why": "Opp 2,0 % til $369,90 før åpning 15.12, etter +3,8 % 14.12. Nettsiden åpnet for FSD Supervised-abonnement i Kina, og EU-land skal ha godkjent assistert kjøring.",
+      "why": "EU-landene stemte 15.12 for å godkjenne Teslas assisterte kjøring; utrulling når EU-kommisjonen publiserer vedtaket. Morningstar holdt virkelig verdi $475 (16.12), aksjen er ned 18 % i år.",
       "event": "Q4-tall slutten av jan.",
       "src": [
         {
-          "t": "TradingKey 15.12",
-          "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey"
+          "t": "Stocktwits 16.12",
+          "u": "https://stocktwits.com/news-articles/markets/equity/tesla-chair-tsla-stake-hits-49-million-with-zero-shares-sold-morningstar-sees-30-upside-after-eu-fsd-win/cNdGPqURaRx"
         },
         {
-          "t": "Khanlist 15.12",
-          "u": "https://khanlist.com/story/futures-rise-after-oracle-beat-masks-24-billion-cash-39f2db30"
+          "t": "TradingKey 15.12",
+          "u": "https://www.tradingkey.com/analysis/stocks/us-stocks/262349594-stock-ppi-orcl-spacex-pre-ant-tsla-tradingkey"
         }
       ]
     },
