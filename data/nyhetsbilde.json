@@ -1,6 +1,6 @@
 {
- "updated": "17.12.2026 kl. 21:40",
- "note": "Bakteppe: ECB hevet innskuddsrenten 0,25 pp til 2,75 % 17.12, mens Bank of England holdt 4 %. Wall Street åpnet sterkt med Nasdaq opp nær 3 %, og bitcoin er tilbake over $45 000. Olje opp ca. 2,5 % (Brent rundt $88); Micron legger fram tall etter stengning.",
+ "updated": "18.12.2026 kl. 15:37",
+ "note": "Bakteppe: Bank of Japan hevet renten til 1,5 % (7–2) 18.12, men yenen er svak rundt 161 per dollar. Teknologifutures ned 0,5 % etter torsdagens rally på nær 4,5 %; Micron ned ca. 5 % tross rekordtall. Bitcoin tilbake rundt $44 300.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -25,16 +25,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $45 300 kl. 16.31 norsk tid 17.12, opp 5,8 % på døgnet i bred risikovilje. CleanSpark solgte ca. 7 442 BTC for $372 mill. Spot-ETF-ene hadde $282 mill. ut 16.12.",
+   "why": "Rundt $44 340 ettermiddag 18.12, ned 3,5 % og ga tilbake mye av torsdagens rekyl. Shortinteressen i IBIT steg til ca. 4,2 % av andelene, ifølge JPMorgan.",
    "event": "PCE og BNP (USA) 23.12",
    "src": [
     {
-     "t": "CoinDesk 17.12",
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-    },
-    {
-     "t": "FXStreet 17.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     }
    ]
   },
@@ -42,17 +38,13 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "opp",
-   "why": "Rundt $1 458 ettermiddag 17.12, opp 11 % på døgnet og klart sterkere enn bitcoin. ETH-ETF-ene hadde $12 mill. i utstrømming 16.12.",
+   "dir": "blandet",
+   "why": "Rundt $1 440 ettermiddag 18.12, ned 2,7 % på døgnet etter torsdagens hopp på 11 %.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 17.12",
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-    },
-    {
-     "t": "FXStreet 17.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     }
    ]
   },
@@ -61,12 +53,16 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $57,1 ettermiddag 17.12, opp 6,5 % på døgnet i bred kryptorekyl.",
-   "event": "Kvantebeskyttelse 31.03.2027",
+   "why": "Rundt $55,15 ettermiddag 18.12, ned 4,5 % på døgnet. Målet for kvantesikring er flyttet fram til februar 2027.",
+   "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "CoinDesk 17.12",
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+    },
+    {
+     "t": "KuCoin 18.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
     }
    ]
   },
@@ -75,16 +71,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,76 ettermiddag 17.12, opp 6,6 % på døgnet. XRP-ETF-ene hadde ingen strømmer 15.–16.12 etter $5 mill. ut 14.12.",
+   "why": "Rundt $0,75 ettermiddag 18.12, ned 2,6 % på døgnet etter torsdagens rekyl.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 17.12",
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-    },
-    {
-     "t": "FXStreet 17.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/crypto-today-bitcoin-ethereum-xrp-rebound-despite-capital-outflows-202612171022"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     }
    ]
   },
@@ -107,16 +99,12 @@
    "name": "TRON",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $0,28 16.12, opp 0,7 % på døgnet mens bitcoin falt. USDT-mengden på TRON har økt med $9,5 mrd. i år, ifølge Token Terminal (meldt 14.12).",
+   "why": "Rundt $0,28 ettermiddag 18.12, omtrent uendret mens resten av markedet falt.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 16.12",
-     "u": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token"
-    },
-    {
-     "t": "Crypto Briefing 14.12",
-     "u": "https://cryptobriefing.com/category/finance"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     }
    ]
   },
@@ -139,12 +127,12 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $65,8 ettermiddag 17.12, opp 7,0 % på døgnet og fortsatt sterkere enn bitcoin denne uka.",
+   "why": "Rundt $63,35 ettermiddag 18.12, ned 4,5 % på døgnet etter +7 % 17.12.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "CoinDesk 17.12",
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     }
    ]
   },
@@ -180,13 +168,13 @@
    "nm": "Chainlink",
    "name": "Chainlink",
    "grp": "top",
-   "dir": "opp",
-   "why": "Rundt $7,43 17.12, opp 6,7 % på døgnet og blant vinnerne i dagens rekyl. Ingen konkret nyhet oppgitt.",
+   "dir": "blandet",
+   "why": "Ondo Perps tok i bruk Chainlink Data Streams for 16 amerikanske aksjeperpetuals (meldt 18.12). LINK steg 6,7 % til ca. $7,43 17.12.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 17.12",
-     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
+     "t": "KuCoin 18.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
     }
    ]
   },
@@ -269,16 +257,12 @@
    "name": "Uniswap",
    "grp": "top",
    "dir": "blandet",
-   "why": "Hackeren flyttet 7,0 mill. UNI 29.10, og UNI falt med markedet 30.10. Standard Chartered venter skifte mot desentraliserte børser og holder kursmål $100 for 2030.",
+   "why": "Uniswap-grunnleggeren har foreslått hashbasert gjenoppretting av eiendeler mot kvantetrusler (meldt 18.12). Ingen ferske kurstall.",
    "event": "–",
    "src": [
     {
-     "t": "CoinDesk 30.10",
-     "u": "https://www.coindesk.com/markets/2026/10/30/usd6-billion-binance-hack-sends-bitcoin-ether-tumbling-standard-chartered-sees-more-losses-ahead"
-    },
-    {
-     "t": "CryptoTicker 29.10",
-     "u": "https://cryptoticker.io/en/crypto-crash-binance-hack-timeline-liquidations"
+     "t": "KuCoin 18.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
     }
    ]
   },
@@ -287,12 +271,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "Rundt $5,88 17.12, opp 5,2 % på døgnet i bred kryptorekyl. Lite ferske nyheter.",
+   "why": "Avalanche lanserte Quill, et kvantesikkert signaturskjema for multisig-lommebøker (meldt 18.12). Rundt $5,88 17.12, opp 5,2 %.",
    "event": "–",
    "src": [
     {
-     "t": "crypto.news 17.12",
-     "u": "https://crypto.news/bitcoin-price-zcash-chainlink-rally-etf-outflows/"
+     "t": "KuCoin 18.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
     }
    ]
   },
@@ -382,17 +366,13 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "opp",
-   "why": "Opp ca. 8 % etter åpning 17.12 mens Nasdaq steg nær 3 %. Michael Burry skal ha kjøpt kjøpsopsjoner, og Anthropic skal ifølge rykter søke ca. $17 mrd. i lån til Nvidia-brikker.",
-   "event": "Micron-tall etter stengning 17.12",
+   "dir": "blandet",
+   "why": "Rundt $136 og ca. 1 % ned før åpning 18.12 etter oppgangen på ca. 11 % 17.12. Micron falt ca. 5 % tross rekordomsetning $63,6 mrd.",
+   "event": "PCE og BNP (USA) 23.12",
    "src": [
     {
-     "t": "CoinDesk 17.12",
-     "u": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
-    },
-    {
-     "t": "KuCoin 17.12",
-     "u": "https://www.kucoin.com/news/flash/u-s-stock-futures-rise-amid-nvidia-rally-uk-rate-hold-and-ecb-decision"
+     "t": "CoinDesk 18.12",
+     "u": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
     }
    ]
   }
