@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:05+00:00",
+ "updated": "2026-12-19T06:52+00:00",
  "failed": [],
  "markets": [
   {
@@ -79,8 +79,8 @@
    "tv": "SP:SPX",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "NDX",
@@ -89,8 +89,8 @@
    "tv": "NASDAQ:NDX",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "EUR",
@@ -99,8 +99,8 @@
    "tv": "FX:EURUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20805,
-   "n": 4920
+   "last": 20806,
+   "n": 4921
   },
   {
    "key": "JPY",
@@ -119,8 +119,8 @@
    "tv": "NASDAQ:GOOGL",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "NVDA",
@@ -129,8 +129,8 @@
    "tv": "NASDAQ:NVDA",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "AMZN",
@@ -139,8 +139,8 @@
    "tv": "NASDAQ:AMZN",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "TSLA",
@@ -149,8 +149,8 @@
    "tv": "NASDAQ:TSLA",
    "src": "Yahoo",
    "first": 14789,
-   "last": 20804,
-   "n": 4144
+   "last": 20805,
+   "n": 4145
   },
   {
    "key": "INTC",
@@ -159,8 +159,8 @@
    "tv": "NASDAQ:INTC",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "MSFT",
@@ -169,8 +169,8 @@
    "tv": "NASDAQ:MSFT",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20804,
-   "n": 4771
+   "last": 20805,
+   "n": 4772
   },
   {
    "key": "BABA",
@@ -179,8 +179,8 @@
    "tv": "NYSE:BABA",
    "src": "Yahoo",
    "first": 16332,
-   "last": 20804,
-   "n": 3080
+   "last": 20805,
+   "n": 3081
   },
   {
    "key": "HIMS",
@@ -189,8 +189,8 @@
    "tv": "NYSE:HIMS",
    "src": "Yahoo",
    "first": 18152,
-   "last": 20804,
-   "n": 1826
+   "last": 20805,
+   "n": 1827
   }
  ]
 }
