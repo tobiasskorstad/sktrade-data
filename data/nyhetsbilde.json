@@ -1,22 +1,22 @@
 {
-  "updated": "21.12.2026 kl. 17:41",
-  "note": "Bakteppe: Tiårsrenten i USA er over 5 % (5,03 %) for første gang på to uker, dollaren er nær 21 måneders topp og oljen rundt $82. S&P 500 var opp ca. 0,5 % kl. 16.30 norsk tid 21.12, mens krypto falt. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "21.12.2026 kl. 18:46",
+  "note": "Bakteppe: Tiårsrenten i USA er rundt 5,02 % og oljen var rundt $82 tidligere i dag. S&P 500 var opp 0,45 % kl. 17.36 norsk tid 21.12, mens krypto falt. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
       "name": "Gull",
       "grp": "core",
       "dir": "ned",
-      "why": "Rundt $3 620 kl. 16.20 norsk tid 21.12, ned ca. 1 % på dagen. Sterk dollar og tiårsrente over 5 % tynger, og markedet priser ca. 83 % sjanse for renteheving i januar.",
+      "why": "$3 619 kl. 17.31 norsk tid 21.12, ned 0,9 % på dagen. Sterk dollar og tiårsrente over 5 % tynger, og markedet priser ca. 83 % sjanse for renteheving i januar.",
       "event": "PCE og BNP (USA) 23.12",
       "src": [
         {
-          "t": "FX Leaders 21.12",
-          "u": "https://www.fxleaders.com/news/2026/12/21/gold-price-forecast-xau-usd-slips-below-trendline-tests-3615-before-pce/"
+          "t": "Motley Fool 21.12",
+          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
         },
         {
-          "t": "Yahoo Finance 21.12",
-          "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+          "t": "FX Leaders 21.12",
+          "u": "https://www.fxleaders.com/news/2026/12/21/gold-price-forecast-xau-usd-slips-below-trendline-tests-3615-before-pce/"
         }
       ]
     },
@@ -25,12 +25,12 @@
       "name": "Bitcoin",
       "grp": "core",
       "dir": "ned",
-      "why": "Falt til $44 824 kl. 15.12 norsk tid 21.12, ned 5,5 % fra helgens topp, da oppgangen fra fredag snudde. Strategy kjøpte 1 500 BTC for $68,3 mill. 14.–20.12.",
+      "why": "$44 861 kl. 15.53 norsk tid 21.12, ned 2,9 %. Bitcoin-ETF-ene hadde netto uttak på ca. $902 mill. forrige uke. Strategy kjøpte 1 500 BTC for $68,3 mill. 14.–20.12.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Bitcoin Magazine 21.12",
-          "u": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend"
+          "t": "Investing.com 21.12",
+          "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
         },
         {
           "t": "Bitcoin Magazine (Strategy) 21.12",
@@ -43,16 +43,16 @@
       "name": "Ethereum",
       "grp": "core",
       "dir": "blandet",
-      "why": "$1 488 kl. 14.10 norsk tid 21.12, ned 4,8 % på døgnet, men opp 1,3 % på uka. Ether-ETF-ene fikk inn $47,8 mill. forrige uke. Bitmine har nådd målet om 5 % av ETH.",
+      "why": "$1 476 kl. 15.53 norsk tid 21.12, ned 3,1 %. Ether-ETF-ene fikk derimot inn $43 mill. 18.12 og endte forrige uke med netto innstrømming.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Investing.com 21.12",
+          "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
         },
         {
-          "t": "CoinDesk 21.12",
-          "u": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+          "t": "Crypto Times 21.12",
+          "u": "https://www.cryptotimes.io/2026/12/21/ethereum-price-drops-below-1500-after-rally-stalls-near-1590/"
         }
       ]
     },
@@ -93,16 +93,16 @@
       "name": "BNB",
       "grp": "core",
       "dir": "blandet",
-      "why": "Hooke-oppgraderingen med kvantesikre signaturer ble aktivert på testnettet 21.12. BNB rundt $446 kl. 06.05 norsk tid, ned 0,9 % på døgnet.",
+      "why": "$438 kl. 14.22 norsk tid 21.12, ned 3,6 % på døgnet i bredt kryptofall. Hooke-oppgraderingen med kvantesikre signaturer ble aktivert på testnettet 21.12.",
       "event": "–",
       "src": [
         {
-          "t": "KuCoin 21.12",
-          "u": "https://www.kucoin.com/news/flash/bnb-chain-launches-hooke-hard-fork-on-testnet-with-post-quantum-signatures"
+          "t": "The Circuitry 21.12",
+          "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
         },
         {
-          "t": "The Daily Coins 21.12",
-          "u": "https://thedailycoins.io/coins/"
+          "t": "KuCoin 21.12",
+          "u": "https://www.kucoin.com/news/flash/bnb-chain-launches-hooke-hard-fork-on-testnet-with-post-quantum-signatures"
         }
       ]
     },
@@ -124,13 +124,13 @@
       "nm": "Zcash",
       "name": "Zcash",
       "grp": "top",
-      "dir": "blandet",
-      "why": "Rundt $660 kl. 06.05 norsk tid 21.12, uendret på døgnet, men ned 8,3 % på uka til tross for at NU8-oppgraderingen ble aktivert 17.12.",
+      "dir": "ned",
+      "why": "$644 kl. 14.22 norsk tid 21.12, ned 5,2 % på døgnet i bredt kryptofall. NU8-oppgraderingen ble aktivert 17.12.",
       "event": "–",
       "src": [
         {
-          "t": "The Daily Coins 21.12",
-          "u": "https://thedailycoins.io/coins/"
+          "t": "The Circuitry 21.12",
+          "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
         },
         {
           "t": "CoinCentral 17.12",
@@ -143,16 +143,16 @@
       "name": "Hyperliquid",
       "grp": "top",
       "dir": "opp",
-      "why": "Rundt $67,50 kl. 06.05 norsk tid 21.12, opp 2,3 % på døgnet og 10,6 % på uka. Kvantesikre signaturer er tatt i bruk på testnettet, men ikke på hovednettet.",
+      "why": "$65,91 kl. 14.22 norsk tid 21.12, ned 1,4 % på døgnet, mindre enn de andre store myntene. Var opp 10,6 % på uka tidligere på dagen.",
       "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
       "src": [
         {
-          "t": "The Daily Coins 21.12",
-          "u": "https://thedailycoins.io/coins/"
+          "t": "The Circuitry 21.12",
+          "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
         },
         {
-          "t": "KuCoin 21.12",
-          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
+          "t": "The Daily Coins 21.12",
+          "u": "https://thedailycoins.io/coins/"
         }
       ]
     },
@@ -225,12 +225,12 @@
       "name": "Stellar",
       "grp": "top",
       "dir": "ned",
-      "why": "Rundt $0,114 kl. 06.05 norsk tid 21.12, ned 3,0 % på døgnet og 6,9 % på uka. Ingen konkret nyhet oppgitt.",
+      "why": "Ned 7,3 % på døgnet kl. 14.22 norsk tid 21.12, mest blant de store myntene i oversikten. Ingen konkret nyhet oppgitt.",
       "event": "–",
       "src": [
         {
-          "t": "The Daily Coins 21.12",
-          "u": "https://thedailycoins.io/coins/"
+          "t": "The Circuitry 21.12",
+          "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
         }
       ]
     },
@@ -353,12 +353,12 @@
       "name": "SpaceX",
       "grp": "stk",
       "dir": "blandet",
-      "why": "$152,04 like etter børsåpning 21.12, ned 1,3 %. Starship Flight 16 ble avbrutt 20.12 etter en drivstofflekkasje på bakken. Nytt forsøk 21.12 fra kl. 22.00 norsk tid.",
+      "why": "Rundt $152 midt på dagen i New York 21.12, ned 1,3 %. Starship Flight 16 ble avbrutt 20.12 etter en drivstofflekkasje på bakken. Nytt forsøk 21.12 fra kl. 22.00 norsk tid.",
       "event": "Starship Flight 16 21.12 kl. 22.00 (reserve 22.12)",
       "src": [
         {
-          "t": "Reuters/Investing 21.12",
-          "u": "https://investing.com/news/stock-market-news/wall-st-opens-higher-as-megacaps-boost-yearend-rally-hopes-5098478"
+          "t": "Motley Fool 21.12",
+          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
         },
         {
           "t": "FinanceFeeds 21.12",
@@ -370,17 +370,17 @@
       "nm": "Microsoft",
       "name": "Microsoft",
       "grp": "stk",
-      "dir": "blandet",
-      "why": "Opp ca. 7 % på tre handelsdager etter høstens laveste sluttkurs 15.12, men fortsatt rundt 19 % under rekorden fra 04.11.",
+      "dir": "opp",
+      "why": "$461 21.12, opp ca. 2 %. Investing.com knytter oppgangen til Nadellas utspill om KI og cybersikkerhet. Aksjen har steget siden høstens laveste sluttkurs 15.12.",
       "event": "Kvartalstall 27.01",
       "src": [
         {
-          "t": "Trefis 21.12",
-          "u": "https://www.trefis.com/stock/msft/articles/637165/will-microsoft-stock-recover-its-bounces-say-wait/2026-12-21"
+          "t": "Investing.com 21.12",
+          "u": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-gaining-today-93CH-5098520"
         },
         {
-          "t": "Coinpedia 21.12",
-          "u": "https://coinpedia.org/crypto-live-news/microsoft-stock-attracts-26-6m-bullish-options-bet-amid-recovery-hopes/"
+          "t": "Trefis 21.12",
+          "u": "https://www.trefis.com/stock/msft/articles/637165/will-microsoft-stock-recover-its-bounces-say-wait/2026-12-21"
         }
       ]
     },
@@ -388,13 +388,13 @@
       "nm": "Tesla",
       "name": "Tesla",
       "grp": "stk",
-      "dir": "opp",
-      "why": "Rundt $400 kl. 16.20 norsk tid 21.12, opp ca. 1 % uten klar egen utløser, etter +4,6 % 18.12. Deutsche Bank gjentok kjøpsanbefalingen og venter bedre leveranser i fjerde kvartal.",
+      "dir": "blandet",
+      "why": "Rundt $394 midt på dagen i New York 21.12, nær uendret etter å ha vært rundt $400 tidligere. Deutsche Bank gjentok kjøpsanbefalingen og venter bedre leveranser i fjerde kvartal.",
       "event": "Leveransetall tidlig i jan.",
       "src": [
         {
-          "t": "Invezz 21.12",
-          "u": "https://invezz.com/news/2026/12/21/tesla-stock-trades-around-400-as-investors-weigh-growth-prospects-without-spacex/"
+          "t": "Motley Fool 21.12",
+          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
         },
         {
           "t": "Oninvest 21.12",
@@ -407,12 +407,12 @@
       "name": "Nvidia",
       "grp": "stk",
       "dir": "blandet",
-      "why": "$143,31 like etter børsåpning 21.12, opp 1,5 %. Senatet vedtok eksportkontroll for AI-brikker 20.12; Representantenes hus var ventet å stemme 21.12 (krever to tredels flertall).",
+      "why": "Opp bare 0,1 % til ca. $141 midt på dagen i New York 21.12, etter +1,5 % ved åpning. Representantenes hus skal stemme om eksportkontroll for AI-brikker 21.12 (krever to tredels flertall).",
       "event": "Avstemning om AI-brikker 21.12",
       "src": [
         {
-          "t": "Reuters/Investing 21.12",
-          "u": "https://investing.com/news/stock-market-news/wall-st-opens-higher-as-megacaps-boost-yearend-rally-hopes-5098478"
+          "t": "Motley Fool 21.12",
+          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
         },
         {
           "t": "Yahoo Finance 21.12",
