@@ -1,6 +1,6 @@
 {
-  "updated": "21.12.2026 kl. 18:46",
-  "note": "Bakteppe: Tiårsrenten i USA er rundt 5,02 % og oljen var rundt $82 tidligere i dag. S&P 500 var opp 0,45 % kl. 17.36 norsk tid 21.12, mens krypto falt. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "21.12.2026 kl. 19:41",
+  "note": "Bakteppe: Tiårsrenten i USA er rundt 5,03 % og oljen (WTI) var rundt $82 tidligere i dag. S&P 500 var opp 0,45 % kl. 17.36 norsk tid 21.12, mens krypto falt. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
@@ -25,12 +25,12 @@
       "name": "Bitcoin",
       "grp": "core",
       "dir": "ned",
-      "why": "$44 861 kl. 15.53 norsk tid 21.12, ned 2,9 %. Bitcoin-ETF-ene hadde netto uttak på ca. $902 mill. forrige uke. Strategy kjøpte 1 500 BTC for $68,3 mill. 14.–20.12.",
+      "why": "Rundt $44 800 ved 18-tiden norsk tid 21.12, ned 4,1 % på døgnet. Kryptoposisjoner for $270 mill. ble tvangslukket, og Bitcoin-ETF-ene hadde uttak på ca. $1 mrd. siste uke. Strategy kjøpte 1 500 BTC.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Investing.com 21.12",
-          "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
+          "t": "Bitcoin.com News 21.12",
+          "u": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
         },
         {
           "t": "Bitcoin Magazine (Strategy) 21.12",
@@ -43,16 +43,16 @@
       "name": "Ethereum",
       "grp": "core",
       "dir": "blandet",
-      "why": "$1 476 kl. 15.53 norsk tid 21.12, ned 3,1 %. Ether-ETF-ene fikk derimot inn $43 mill. 18.12 og endte forrige uke med netto innstrømming.",
+      "why": "Rundt $1 479 ved 18-tiden norsk tid 21.12, ned 4,1 % på døgnet. Ether-ETF-ene fikk derimot inn $43 mill. 18.12.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Investing.com 21.12",
-          "u": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-46000-as-etf-outflows-security-fears-weigh-5097449"
+          "t": "Bitcoin.com News 21.12",
+          "u": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
         },
         {
           "t": "Crypto Times 21.12",
-          "u": "https://www.cryptotimes.io/2026/12/21/ethereum-price-drops-below-1500-after-rally-stalls-near-1590/"
+          "u": "https://www.cryptotimes.io/2026/12/21/crypto-market-falls-5-3-to-1-732t-as-bitcoin-drops-2-and-ether-sheds-3/"
         }
       ]
     },
@@ -225,12 +225,16 @@
       "name": "Stellar",
       "grp": "top",
       "dir": "ned",
-      "why": "Ned 7,3 % på døgnet kl. 14.22 norsk tid 21.12, mest blant de store myntene i oversikten. Ingen konkret nyhet oppgitt.",
+      "why": "Ned 7,3 % på døgnet kl. 14.22 norsk tid 21.12. Stiftelsens utdeling av ca. 461 mill. XLM fra oktober til desember trekkes fram som mulig press på kursen.",
       "event": "–",
       "src": [
         {
           "t": "The Circuitry 21.12",
           "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
+        },
+        {
+          "t": "Bitcoin Foundation 21.12",
+          "u": "https://bitcoinfoundation.org/news/altcoins/stellars-chainlink-bet-faces-a-reality-check-as-xlm-drops-5/"
         }
       ]
     },
@@ -389,7 +393,7 @@
       "name": "Tesla",
       "grp": "stk",
       "dir": "blandet",
-      "why": "Rundt $394 midt på dagen i New York 21.12, nær uendret etter å ha vært rundt $400 tidligere. Deutsche Bank gjentok kjøpsanbefalingen og venter bedre leveranser i fjerde kvartal.",
+      "why": "Rundt $394 midt på dagen i New York 21.12, nær uendret etter ca. 13 % oppgang forrige uke. EU-landene støttet 15.12 bredere bruk av Teslas førerassistent.",
       "event": "Leveransetall tidlig i jan.",
       "src": [
         {
@@ -397,8 +401,8 @@
           "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
         },
         {
-          "t": "Oninvest 21.12",
-          "u": "https://en.oninvest.com/article/morning-in-new-york-buyers-remain-in-the-majority"
+          "t": "Blockonomi 21.12",
+          "u": "https://blockonomi.com/tesla-tsla-stock-rises-13-in-a-week-as-eu-and-california-robotaxi-news-lands/"
         }
       ]
     },
