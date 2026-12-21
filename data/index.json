@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:59+00:00",
+ "updated": "2026-12-21T07:47+00:00",
  "failed": [],
  "markets": [
   {
@@ -9,8 +9,8 @@
    "tv": "TVC:SILVER",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4771
+   "last": 20808,
+   "n": 4772
   },
   {
    "key": "COPPER",
@@ -19,8 +19,8 @@
    "tv": "COMEX:HG1!",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4772
+   "last": 20808,
+   "n": 4773
   },
   {
    "key": "PLATINUM",
@@ -29,8 +29,8 @@
    "tv": "TVC:PLATINUM",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4487
+   "last": 20808,
+   "n": 4488
   },
   {
    "key": "WTI",
@@ -39,8 +39,8 @@
    "tv": "TVC:USOIL",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4770
+   "last": 20808,
+   "n": 4771
   },
   {
    "key": "BRENT",
@@ -49,8 +49,8 @@
    "tv": "TVC:UKOIL",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4720
+   "last": 20808,
+   "n": 4721
   },
   {
    "key": "NATGAS",
@@ -59,8 +59,8 @@
    "tv": "NYMEX:NG1!",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4773
+   "last": 20808,
+   "n": 4774
   },
   {
    "key": "WHEAT",
@@ -69,8 +69,8 @@
    "tv": "CBOT:ZW1!",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20805,
-   "n": 4771
+   "last": 20808,
+   "n": 4772
   },
   {
    "key": "SP500",
@@ -99,7 +99,7 @@
    "tv": "FX:EURUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20806,
+   "last": 20808,
    "n": 4921
   },
   {
@@ -109,8 +109,8 @@
    "tv": "FX_IDC:JPYUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20805,
-   "n": 4920
+   "last": 20808,
+   "n": 4921
   },
   {
    "key": "GOOGL",
