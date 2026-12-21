@@ -1,6 +1,6 @@
 {
-  "updated": "21.12.2026 kl. 20:36",
-  "note": "Bakteppe: Tiårsrenten i USA var 5,02 % kl. 19.52 norsk tid 21.12, opp fra 4,98 % fredag. S&P 500 var opp 0,5 %, men halvlederindeksen falt 1,8 % og krypto er ned. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "21.12.2026 kl. 21:41",
+  "note": "Bakteppe: Tiårsrenten i USA var 5,02 % kl. 19.52 norsk tid 21.12, opp fra 4,98 % fredag, og Brent-oljen kostet $90,37 kl. 19.43. S&P 500 var opp 0,5 %, men halvlederindeksen falt 1,8 % og krypto er ned. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
@@ -25,16 +25,16 @@
       "name": "Bitcoin",
       "grp": "core",
       "dir": "ned",
-      "why": "Rundt $44 800 ved 18-tiden norsk tid 21.12, ned 4,1 % på døgnet. Bitcoin-ETF-ene hadde uttak på $902 mill. forrige uke, men $12,6 mill. inn 18.12.",
+      "why": "Rundt $45 000 ved 18.40-tiden norsk tid 21.12, ned 3,2 % på døgnet og 24 % så langt i desember. Strategy kjøpte 1 500 BTC for $68,3 mill. forrige uke.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Bitcoin.com News 21.12",
-          "u": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+          "t": "FXStreet 21.12",
+          "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-xrp-ethereum-cryptos-american-wrap-21-december-202612211739"
         },
         {
-          "t": "Bitcoin.com News (ETF) 21.12",
-          "u": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
+          "t": "Invezz 21.12",
+          "u": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
         }
       ]
     },
@@ -357,16 +357,16 @@
       "name": "SpaceX",
       "grp": "stk",
       "dir": "blandet",
-      "why": "Rundt $152 midt på dagen i New York 21.12, ned 1,3 %. Starship Flight 16 ble avbrutt 20.12 etter en drivstofflekkasje på bakken. Nytt forsøk 21.12 fra kl. 22.00 norsk tid.",
-      "event": "Starship Flight 16 21.12 kl. 22.00 (reserve 22.12)",
+      "why": "$151,83 kl. 19.30 norsk tid 21.12, ned 1,4 %. Starship Flight 16 fikk klarsignal for drivstoffylling etter lekkasjen 20.12, med oppskyting planlagt kl. 22.10 norsk tid.",
+      "event": "Starship Flight 16 21.12 kl. 22.10 (reserve 22.12)",
       "src": [
         {
-          "t": "Motley Fool 21.12",
-          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
+          "t": "Starlust 21.12",
+          "u": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k"
         },
         {
-          "t": "FinanceFeeds 21.12",
-          "u": "https://financefeeds.com/spacex-spcx-stock-154-monday-starship-flight-16-second-attempt-after-fuel-leak-scrub-bull-172-bear-141/"
+          "t": "Nacionale 21.12",
+          "u": "https://www.nacionale.com/en/articles/whats-going-on-with-spacex-stock-today-december-21-spcx-down-starship-flight-16"
         }
       ]
     },
