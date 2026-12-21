@@ -1,18 +1,22 @@
 {
-  "updated": "21.12.2026 kl. 16:41",
-  "note": "Bakteppe: Tiårsrenten i USA ligger på 5,02 %, dollarindeksen rundt 106,2 og WTI-olje nær $82. S&P 500 åpnet opp 0,6 % 21.12, mens krypto falt bredt. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "21.12.2026 kl. 17:41",
+  "note": "Bakteppe: Tiårsrenten i USA er over 5 % (5,03 %) for første gang på to uker, dollaren er nær 21 måneders topp og oljen rundt $82. S&P 500 var opp ca. 0,5 % kl. 16.30 norsk tid 21.12, mens krypto falt. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
       "name": "Gull",
       "grp": "core",
       "dir": "ned",
-      "why": "$3 640 kl. 14.34 norsk tid 21.12, ned 0,45 % etter to ukers fall på rad. Tiårsrenten er tilbake på 5 %, og markedet priser ca. 84 % sjanse for renteheving i januar.",
+      "why": "Rundt $3 620 kl. 16.20 norsk tid 21.12, ned ca. 1 % på dagen. Sterk dollar og tiårsrente over 5 % tynger, og markedet priser ca. 83 % sjanse for renteheving i januar.",
       "event": "PCE og BNP (USA) 23.12",
       "src": [
         {
-          "t": "Kitco 21.12",
-          "u": "https://www.kitco.com/news/article/2026-12-21/gold-and-silver-prices-ease-treasury-yields-breach-5-investors-await-pce"
+          "t": "FX Leaders 21.12",
+          "u": "https://www.fxleaders.com/news/2026/12/21/gold-price-forecast-xau-usd-slips-below-trendline-tests-3615-before-pce/"
+        },
+        {
+          "t": "Yahoo Finance 21.12",
+          "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
         }
       ]
     },
@@ -21,16 +25,16 @@
       "name": "Bitcoin",
       "grp": "core",
       "dir": "ned",
-      "why": "$45 080 kl. 14.10 norsk tid 21.12, ned 4,2 % på døgnet. Bitcoin-ETF-ene hadde netto utstrømning på $902 mill. forrige uke, og rundt $329 mill. i belånte kryptoposisjoner ble tvangslukket.",
+      "why": "Falt til $44 824 kl. 15.12 norsk tid 21.12, ned 5,5 % fra helgens topp, da oppgangen fra fredag snudde. Strategy kjøpte 1 500 BTC for $68,3 mill. 14.–20.12.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Bitcoin Magazine 21.12",
+          "u": "https://bitcoinmagazine.com/markets/bitcoin-price-falls-below-45000-weekend"
         },
         {
-          "t": "Altcoin Buzz 21.12",
-          "u": "https://www.altcoinbuzz.io/why-is-crypto-down-today-bitcoin-loss"
+          "t": "Bitcoin Magazine (Strategy) 21.12",
+          "u": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551"
         }
       ]
     },
@@ -71,12 +75,16 @@
       "name": "XRP",
       "grp": "core",
       "dir": "ned",
-      "why": "$0,755 kl. 14.10 norsk tid 21.12, ned 5,0 % på døgnet og 3,8 % på uka i bredt kryptofall. Ingen egen utløser oppgitt.",
-      "event": "–",
+      "why": "$0,755 kl. 14.10 norsk tid 21.12, ned 5,0 % på døgnet og 3,8 % på uka. Klarte ikke å stenge over $0,80 i helgen, og XRP-ETF-ene hadde null netto strøm 18.12.",
+      "event": "Mulig XRPL-oppdatering 31.12",
       "src": [
         {
           "t": "Company Chronicle 21.12",
           "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+        },
+        {
+          "t": "crypto.news 21.12",
+          "u": "https://crypto.news/xrp-price-lost-0-80-again-what-would-make-the-next-rally-stick/"
         }
       ]
     },
@@ -135,12 +143,16 @@
       "name": "Hyperliquid",
       "grp": "top",
       "dir": "opp",
-      "why": "Rundt $67,50 kl. 06.05 norsk tid 21.12, opp 2,3 % på døgnet og 10,6 % på uka, sterkere enn resten av markedet.",
+      "why": "Rundt $67,50 kl. 06.05 norsk tid 21.12, opp 2,3 % på døgnet og 10,6 % på uka. Kvantesikre signaturer er tatt i bruk på testnettet, men ikke på hovednettet.",
       "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
       "src": [
         {
           "t": "The Daily Coins 21.12",
           "u": "https://thedailycoins.io/coins/"
+        },
+        {
+          "t": "KuCoin 21.12",
+          "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-21-2026"
         }
       ]
     },
