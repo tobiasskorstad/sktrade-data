@@ -1,6 +1,6 @@
 {
-  "updated": "21.12.2026 kl. 19:41",
-  "note": "Bakteppe: Tiårsrenten i USA er rundt 5,03 % og oljen (WTI) var rundt $82 tidligere i dag. S&P 500 var opp 0,45 % kl. 17.36 norsk tid 21.12, mens krypto falt. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "21.12.2026 kl. 20:36",
+  "note": "Bakteppe: Tiårsrenten i USA var 5,02 % kl. 19.52 norsk tid 21.12, opp fra 4,98 % fredag. S&P 500 var opp 0,5 %, men halvlederindeksen falt 1,8 % og krypto er ned. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
@@ -25,7 +25,7 @@
       "name": "Bitcoin",
       "grp": "core",
       "dir": "ned",
-      "why": "Rundt $44 800 ved 18-tiden norsk tid 21.12, ned 4,1 % på døgnet. Kryptoposisjoner for $270 mill. ble tvangslukket, og Bitcoin-ETF-ene hadde uttak på ca. $1 mrd. siste uke. Strategy kjøpte 1 500 BTC.",
+      "why": "Rundt $44 800 ved 18-tiden norsk tid 21.12, ned 4,1 % på døgnet. Bitcoin-ETF-ene hadde uttak på $902 mill. forrige uke, men $12,6 mill. inn 18.12.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
@@ -33,8 +33,8 @@
           "u": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
         },
         {
-          "t": "Bitcoin Magazine (Strategy) 21.12",
-          "u": "https://bitcoinmagazine.com/news/strategy-mstr-buys-1500-bitcoin-at-45551"
+          "t": "Bitcoin.com News (ETF) 21.12",
+          "u": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
         }
       ]
     },
@@ -43,16 +43,16 @@
       "name": "Ethereum",
       "grp": "core",
       "dir": "blandet",
-      "why": "Rundt $1 479 ved 18-tiden norsk tid 21.12, ned 4,1 % på døgnet. Ether-ETF-ene fikk derimot inn $43 mill. 18.12.",
+      "why": "Rundt $1 483 kl. 18.20 norsk tid 21.12. Ether-ETF-ene fikk inn $47,8 mill. forrige uke, etter 11 uker på rad med uttak. BitMine eier nå 5 % av all ether.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Bitcoin.com News 21.12",
-          "u": "https://news.bitcoin.com/market-updates/bears-keep-tugging-bitcoin-price-below-45k-as-glassnode-flags-year-end-risks/"
+          "t": "Bitcoin.com News (ETF) 21.12",
+          "u": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
         },
         {
-          "t": "Crypto Times 21.12",
-          "u": "https://www.cryptotimes.io/2026/12/21/crypto-market-falls-5-3-to-1-732t-as-bitcoin-drops-2-and-ether-sheds-3/"
+          "t": "Blockchain Reporter 21.12",
+          "u": "https://blockchainreporter.net/bitmine-5-eth-supply-weekly-buys-slow/"
         }
       ]
     },
@@ -143,16 +143,16 @@
       "name": "Hyperliquid",
       "grp": "top",
       "dir": "opp",
-      "why": "$65,91 kl. 14.22 norsk tid 21.12, ned 1,4 % på døgnet, mindre enn de andre store myntene. Var opp 10,6 % på uka tidligere på dagen.",
+      "why": "Rundt $66 21.12, mindre fall enn de andre store myntene. Kvantesikre signaturer kom på testnettet 20.12, uten dato for hovednettet. HYPE-ETF-ene fikk inn $9,8 mill. forrige uke.",
       "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
       "src": [
         {
-          "t": "The Circuitry 21.12",
-          "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
+          "t": "The Coin Republic 21.12",
+          "u": "https://www.thecoinrepublic.com/2026/12/21/hyperliquid-price-eyes-70-as-quantum-security-upgrade-advances/"
         },
         {
-          "t": "The Daily Coins 21.12",
-          "u": "https://thedailycoins.io/coins/"
+          "t": "Bitcoin.com News (ETF) 21.12",
+          "u": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
         }
       ]
     },
@@ -375,16 +375,16 @@
       "name": "Microsoft",
       "grp": "stk",
       "dir": "opp",
-      "why": "$461 21.12, opp ca. 2 %. Investing.com knytter oppgangen til Nadellas utspill om KI og cybersikkerhet. Aksjen har steget siden høstens laveste sluttkurs 15.12.",
+      "why": "Opp 1,7 % kl. 19.52 norsk tid 21.12, ned fra +2,7 % tidligere på dagen. Investing.com knytter oppgangen til Nadellas utspill om KI og cybersikkerhet.",
       "event": "Kvartalstall 27.01",
       "src": [
         {
-          "t": "Investing.com 21.12",
-          "u": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-gaining-today-93CH-5098520"
+          "t": "MLQ.ai 21.12",
+          "u": "https://mlq.ai/news/sp-500-rises-05-at-midday-as-alphabet-gains-and-viking-sinks-27/"
         },
         {
-          "t": "Trefis 21.12",
-          "u": "https://www.trefis.com/stock/msft/articles/637165/will-microsoft-stock-recover-its-bounces-say-wait/2026-12-21"
+          "t": "Investing.com 21.12",
+          "u": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-gaining-today-93CH-5098520"
         }
       ]
     },
@@ -411,16 +411,16 @@
       "name": "Nvidia",
       "grp": "stk",
       "dir": "blandet",
-      "why": "Opp bare 0,1 % til ca. $141 midt på dagen i New York 21.12, etter +1,5 % ved åpning. Representantenes hus skal stemme om eksportkontroll for AI-brikker 21.12 (krever to tredels flertall).",
-      "event": "Avstemning om AI-brikker 21.12",
+      "why": "$141,63 kl. 19.52 norsk tid 21.12, opp 0,3 %, mens halvlederindeksen falt 1,8 %. Representantenes hus stemmer om eksportkontroll for AI-brikker rundt kl. 22.00. Krever to tredels flertall.",
+      "event": "Avstemning om AI-brikker 21.12 ca. kl. 22.00",
       "src": [
         {
-          "t": "Motley Fool 21.12",
-          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
+          "t": "MLQ.ai 21.12",
+          "u": "https://mlq.ai/news/sp-500-rises-05-at-midday-as-alphabet-gains-and-viking-sinks-27/"
         },
         {
-          "t": "Yahoo Finance 21.12",
-          "u": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+          "t": "Investing.com/Reuters 21.12",
+          "u": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
         }
       ]
     }
