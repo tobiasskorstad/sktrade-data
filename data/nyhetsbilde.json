@@ -1,22 +1,22 @@
 {
-  "updated": "22.12.2026 kl. 16:37",
-  "note": "Bakteppe: Nasdaq var ned 1,0 % og S&P 500 ned 0,5 % kl. 15.36 norsk tid 22.12, dratt ned av chipsaksjer etter at eksportloven for AI-brikker gikk til Trump. WTI-oljen steg 3,1 % til $84,21 etter skipsangrepene i Hormuzstredet 21.12. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "22.12.2026 kl. 17:45",
+  "note": "Bakteppe: Nasdaq var ned 1,1 % og S&P 500 ned 0,6 % ved åpning 22.12, dratt ned av chipsaksjer etter at eksportloven for AI-brikker gikk til Trump. Tiårsrenten står rundt 5,02 % og WTI-oljen på $84,24 (+3,2 %). Markedet venter renteheving i januar; PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
       "name": "Gull",
       "grp": "core",
       "dir": "ned",
-      "why": "Rundt $3 590 kl. 11.06 norsk tid 22.12, ned 0,9 % og nær tre ukers bunn. Tiårsrenten på 5,01 % og over 80 % sjanse for renteheving i januar tynger.",
+      "why": "Gullterminer på $3 611,50 ved børsåpning 22.12, ned 0,7 %. Tiårsrente rundt 5,02 % og forventet renteheving i januar tynger.",
       "event": "PCE og BNP (USA) 23.12",
       "src": [
         {
-          "t": "Benzinga 22.12",
-          "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
+          "t": "Yahoo Finance 22.12",
+          "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-142435233.html"
         },
         {
-          "t": "FX Leaders 22.12",
-          "u": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
+          "t": "Benzinga 22.12",
+          "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
         }
       ]
     },
