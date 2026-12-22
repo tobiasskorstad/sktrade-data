@@ -1,22 +1,22 @@
 {
-  "updated": "21.12.2026 kl. 21:41",
-  "note": "Bakteppe: Tiårsrenten i USA var 5,02 % kl. 19.52 norsk tid 21.12, opp fra 4,98 % fredag, og Brent-oljen kostet $90,37 kl. 19.43. S&P 500 var opp 0,5 %, men halvlederindeksen falt 1,8 % og krypto er ned. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "22.12.2026 kl. 15:37",
+  "note": "Bakteppe: Tiårsrenten i USA var 5,01 % og Brent-oljen $89,30 (+0,8 %) kl. 11.06 norsk tid 22.12, etter at to skip ble truffet i Hormuzstredet 21.12. Nasdaq-futures var ned 0,8 % på chipsfall. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
       "name": "Gull",
       "grp": "core",
       "dir": "ned",
-      "why": "$3 619 kl. 17.31 norsk tid 21.12, ned 0,9 % på dagen. Sterk dollar og tiårsrente over 5 % tynger, og markedet priser ca. 83 % sjanse for renteheving i januar.",
+      "why": "Rundt $3 590 kl. 11.06 norsk tid 22.12, ned 0,9 % og nær tre ukers bunn. Tiårsrenten på 5,01 % og over 80 % sjanse for renteheving i januar tynger.",
       "event": "PCE og BNP (USA) 23.12",
       "src": [
         {
-          "t": "Motley Fool 21.12",
-          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
+          "t": "Benzinga 22.12",
+          "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
         },
         {
-          "t": "FX Leaders 21.12",
-          "u": "https://www.fxleaders.com/news/2026/12/21/gold-price-forecast-xau-usd-slips-below-trendline-tests-3615-before-pce/"
+          "t": "FX Leaders 22.12",
+          "u": "https://www.fxleaders.com/news/2026/12/22/gold-price-forecast-xauusd-treasury-yields-pce-inflation/"
         }
       ]
     },
@@ -25,16 +25,12 @@
       "name": "Bitcoin",
       "grp": "core",
       "dir": "ned",
-      "why": "Rundt $45 000 ved 18.40-tiden norsk tid 21.12, ned 3,2 % på døgnet og 24 % så langt i desember. Strategy kjøpte 1 500 BTC for $68,3 mill. forrige uke.",
+      "why": "$45 207 kl. 14.09 norsk tid 22.12, opp 0,2 % på døgnet, ned 1,1 % på uka. Bitcoin-ETF-ene tapte $216,7 mill. 21.12, og frykt-indeksen står på 12.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "FXStreet 21.12",
-          "u": "https://www.fxstreet.com/cryptocurrencies/news/cryptocurrencies-price-prediction-xrp-ethereum-cryptos-american-wrap-21-december-202612211739"
-        },
-        {
-          "t": "Invezz 21.12",
-          "u": "https://invezz.com/news/2026/12/21/bitcoin-price-today-slips-from-weekend-high-strategy-triples-weekly-buy/"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         }
       ]
     },
@@ -43,12 +39,12 @@
       "name": "Ethereum",
       "grp": "core",
       "dir": "blandet",
-      "why": "Rundt $1 483 kl. 18.20 norsk tid 21.12. Ether-ETF-ene fikk inn $47,8 mill. forrige uke, etter 11 uker på rad med uttak. BitMine eier nå 5 % av all ether.",
+      "why": "$1 464 kl. 14.09 norsk tid 22.12, ned 1,8 % på døgnet, men opp 5,8 % på uka. Ether-ETF-ene fikk inn $26,6 mill. 21.12, tredje dag på rad.",
       "event": "PCE 23.12, opsjonsforfall 25.12",
       "src": [
         {
-          "t": "Bitcoin.com News (ETF) 21.12",
-          "u": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         },
         {
           "t": "Blockchain Reporter 21.12",
@@ -61,12 +57,12 @@
       "name": "Solana",
       "grp": "core",
       "dir": "blandet",
-      "why": "$57,69 kl. 14.10 norsk tid 21.12, ned 5,8 % på døgnet i bredt kryptofall, men opp 0,5 % på uka.",
+      "why": "$57,07 kl. 14.09 norsk tid 22.12, ned 1,2 % på døgnet, men opp 2,2 % på uka. Lite ferske nyheter.",
       "event": "Kvantesikring feb. 2027",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         }
       ]
     },
@@ -75,12 +71,12 @@
       "name": "XRP",
       "grp": "core",
       "dir": "ned",
-      "why": "$0,755 kl. 14.10 norsk tid 21.12, ned 5,0 % på døgnet og 3,8 % på uka. Klarte ikke å stenge over $0,80 i helgen, og XRP-ETF-ene hadde null netto strøm 18.12.",
+      "why": "$0,7405 kl. 14.09 norsk tid 22.12, ned 1,7 % på døgnet og 0,7 % på uka. Fortsatt under $0,80 etter mislykket brudd i helgen.",
       "event": "Mulig XRPL-oppdatering 31.12",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         },
         {
           "t": "crypto.news 21.12",
@@ -160,17 +156,17 @@
       "nm": "Dogecoin",
       "name": "Dogecoin",
       "grp": "top",
-      "dir": "ned",
-      "why": "Broen doge.gay ble tappet for nær $5 mill. 20.12, men Dogecoins egen kjede ble ikke rammet. DOGE $0,0479 kl. 14.10 norsk tid 21.12, ned 5,6 % på døgnet.",
+      "dir": "blandet",
+      "why": "$0,0473 kl. 14.09 norsk tid 22.12, ned 1,2 % på døgnet, men opp 3,2 % på uka. Broen doge.gay ble tappet for nær $5 mill. 20.12, kjeden ble ikke rammet.",
       "event": "–",
       "src": [
         {
-          "t": "CoinDesk 21.12",
-          "u": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         },
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "CoinDesk 21.12",
+          "u": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
         }
       ]
     },
@@ -193,12 +189,12 @@
       "name": "Chainlink",
       "grp": "top",
       "dir": "blandet",
-      "why": "$7,72 kl. 14.10 norsk tid 21.12, ned 3,7 % på døgnet, men opp 7,1 % på uka. Ondo Perps tok i bruk Chainlink Data Streams (meldt 18.12).",
+      "why": "$7,60 kl. 14.09 norsk tid 22.12, ned 1,8 % på døgnet, men opp 10,3 % på uka. Ondo Perps tok i bruk Chainlink Data Streams (meldt 18.12).",
       "event": "–",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         },
         {
           "t": "KuCoin 18.12",
@@ -211,12 +207,12 @@
       "name": "Cardano",
       "grp": "top",
       "dir": "blandet",
-      "why": "$0,127 kl. 14.10 norsk tid 21.12, ned 5,6 % på døgnet i bredt kryptofall, men opp 2,5 % på uka.",
+      "why": "$0,1236 kl. 14.09 norsk tid 22.12, ned 2,5 % på døgnet, men opp 5,1 % på uka. Lite ferske nyheter.",
       "event": "–",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         }
       ]
     },
@@ -303,12 +299,12 @@
       "name": "Avalanche",
       "grp": "top",
       "dir": "blandet",
-      "why": "$5,78 kl. 14.10 norsk tid 21.12, ned 5,0 % på døgnet, men opp 0,7 % på uka. Kvantesikre Quill-signaturer ble meldt 18.12.",
+      "why": "$5,63 kl. 14.09 norsk tid 22.12, ned 2,6 % på døgnet, men opp 1,3 % på uka. Kvantesikre Quill-signaturer ble meldt 18.12.",
       "event": "–",
       "src": [
         {
-          "t": "Company Chronicle 21.12",
-          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-21-2026"
+          "t": "Company Chronicle 22.12",
+          "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
         },
         {
           "t": "KuCoin 18.12",
@@ -356,17 +352,13 @@
       "nm": "SpaceX",
       "name": "SpaceX",
       "grp": "stk",
-      "dir": "blandet",
-      "why": "$151,83 kl. 19.30 norsk tid 21.12, ned 1,4 %. Starship Flight 16 fikk klarsignal for drivstoffylling etter lekkasjen 20.12, med oppskyting planlagt kl. 22.10 norsk tid.",
-      "event": "Starship Flight 16 21.12 kl. 22.10 (reserve 22.12)",
+      "dir": "opp",
+      "why": "Starship Flight 16 skjøt opp 21.12, og den første V3-boosteren ble fanget av tårnet. Ship 43 er i bane med 24 Starlink V3-satellitter.",
+      "event": "Fangst av Ship 43 22.12 ca. kl. 20.45",
       "src": [
         {
-          "t": "Starlust 21.12",
-          "u": "https://starlust.org/live/starship-flight-16-live-updates-from-starbase-texas-as-spacex-makes-2nd-attempt-to-catch-both-stages-mxw99b0k"
-        },
-        {
-          "t": "Nacionale 21.12",
-          "u": "https://www.nacionale.com/en/articles/whats-going-on-with-spacex-stock-today-december-21-spcx-down-starship-flight-16"
+          "t": "Elon Explained 21.12",
+          "u": "https://elonexplained.com/news/2026/12/spacex-starship-flight-16-booster-catch/"
         }
       ]
     },
@@ -393,16 +385,12 @@
       "name": "Tesla",
       "grp": "stk",
       "dir": "blandet",
-      "why": "Rundt $394 midt på dagen i New York 21.12, nær uendret etter ca. 13 % oppgang forrige uke. EU-landene støttet 15.12 bredere bruk av Teslas førerassistent.",
+      "why": "Ned 1,2 % før åpning kl. 11.06 norsk tid 22.12. Registreringene i EU, EFTA og Storbritannia steg 70,7 % til 38 923 biler i november.",
       "event": "Leveransetall tidlig i jan.",
       "src": [
         {
-          "t": "Motley Fool 21.12",
-          "u": "https://fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet"
-        },
-        {
-          "t": "Blockonomi 21.12",
-          "u": "https://blockonomi.com/tesla-tsla-stock-rises-13-in-a-week-as-eu-and-california-robotaxi-news-lands/"
+          "t": "Benzinga 22.12",
+          "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
         }
       ]
     },
@@ -410,17 +398,17 @@
       "nm": "Nvidia",
       "name": "Nvidia",
       "grp": "stk",
-      "dir": "blandet",
-      "why": "$141,63 kl. 19.52 norsk tid 21.12, opp 0,3 %, mens halvlederindeksen falt 1,8 %. Representantenes hus stemmer om eksportkontroll for AI-brikker rundt kl. 22.00. Krever to tredels flertall.",
-      "event": "Avstemning om AI-brikker 21.12 ca. kl. 22.00",
+      "dir": "ned",
+      "why": "Ned 4,1 % før åpning kl. 11.06 norsk tid 22.12. Representantenes hus vedtok 331–0 strengere eksportkontroll for AI-brikker 21.12, og loven går nå til Trump.",
+      "event": "Trumps signering av eksportloven (ingen dato)",
       "src": [
         {
-          "t": "MLQ.ai 21.12",
-          "u": "https://mlq.ai/news/sp-500-rises-05-at-midday-as-alphabet-gains-and-viking-sinks-27/"
+          "t": "Benzinga 22.12",
+          "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
         },
         {
-          "t": "Investing.com/Reuters 21.12",
-          "u": "https://www.investing.com/news/stock-market-news/us-house-to-vote-on-sweeping-chips-exportcontrol-legislation-5098584"
+          "t": "Yahoo Finance 21.12",
+          "u": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
         }
       ]
     }
