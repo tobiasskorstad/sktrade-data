@@ -1,6 +1,6 @@
 {
-  "updated": "22.12.2026 kl. 15:37",
-  "note": "Bakteppe: Tiårsrenten i USA var 5,01 % og Brent-oljen $89,30 (+0,8 %) kl. 11.06 norsk tid 22.12, etter at to skip ble truffet i Hormuzstredet 21.12. Nasdaq-futures var ned 0,8 % på chipsfall. PCE-inflasjon og BNP kommer 23.12.",
+  "updated": "22.12.2026 kl. 16:37",
+  "note": "Bakteppe: Nasdaq var ned 1,0 % og S&P 500 ned 0,5 % kl. 15.36 norsk tid 22.12, dratt ned av chipsaksjer etter at eksportloven for AI-brikker gikk til Trump. WTI-oljen steg 3,1 % til $84,21 etter skipsangrepene i Hormuzstredet 21.12. PCE-inflasjon og BNP kommer 23.12.",
   "items": [
     {
       "nm": "Gull (XAU)",
@@ -399,16 +399,16 @@
       "name": "Nvidia",
       "grp": "stk",
       "dir": "ned",
-      "why": "Ned 4,1 % før åpning kl. 11.06 norsk tid 22.12. Representantenes hus vedtok 331–0 strengere eksportkontroll for AI-brikker 21.12, og loven går nå til Trump.",
+      "why": "Ned 3,9 % til $135,88 kl. 15.36 norsk tid 22.12. Representantenes hus vedtok 331–0 strengere eksportkontroll for AI-brikker 21.12, og loven går nå til Trump.",
       "event": "Trumps signering av eksportloven (ingen dato)",
       "src": [
         {
-          "t": "Benzinga 22.12",
-          "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
+          "t": "JBizNews 22.12",
+          "u": "https://jbiznews.com/nasdaq-slides-at-the-open-as-chip-stocks-fall/"
         },
         {
-          "t": "Yahoo Finance 21.12",
-          "u": "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+          "t": "StockAnalysis 22.12",
+          "u": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
         }
       ]
     }
