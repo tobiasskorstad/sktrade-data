@@ -1,22 +1,18 @@
 {
- "updated": "23.12.2026 kl. 16:36",
- "note": "Bakteppe: PCE-inflasjonen for november steg 3,8 % på årsbasis, litt over ventet 3,7 %, mens kjerne-PCE lå på ventet 3,4 %. BNP for 3. kvartal ble stående på 4,3 %. Det styrker forventningen om høye renter lenge; Dow åpnet +0,1 % og Nasdaq −0,1 % 23.12.",
+ "updated": "23.12.2026 kl. 17:37",
+ "note": "Bakteppe: PCE-inflasjonen for november steg 3,8 % på årsbasis, litt over ventet 3,7 %; kjerne-PCE lå på ventet 3,4 %. Markedet priset rundt 84 % sjanse for renteheving i januar før tallene, og bøyde seg litt opp etterpå. Tiårsrenten ligger rundt 5,02 %, og råolje falt nær 3 % til $81,94 23.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Gullterminer på $3 611,50 ved børsåpning 22.12, ned 0,7 %. Tiårsrente rundt 5,02 % og forventet renteheving i januar tynger.",
+   "why": "Gullterminer på $3 616,50 før børsåpning 23.12, opp 0,3 %. Tiårsrente rundt 5,02 % og høy sjanse for renteheving i januar holder igjen.",
    "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 22.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-142435233.html"
-    },
-    {
-     "t": "Benzinga 22.12",
-     "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
+     "t": "Yahoo Finance 23.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html"
     }
    ]
   },
@@ -25,9 +21,13 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $47 160 kl. 06.42 norsk tid 23.12, opp ca. 4 % på døgnet etter $362 mill. i likviderte shortposisjoner. ETF-ene tapte likevel $77,4 mill. 22.12.",
+   "why": "Nærmet seg $50 000 22.12, men falt tilbake mot $46 000 etter PCE-tallene 23.12. ETF-ene tapte $77,4 mill. 22.12.",
    "event": "Opsjonsforfall 25.12",
    "src": [
+    {
+     "t": "Yahoo Finance 23.12",
+     "u": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html"
+    },
     {
      "t": "crypto.news 23.12",
      "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
@@ -116,17 +116,13 @@
    "nm": "Zcash",
    "name": "Zcash",
    "grp": "top",
-   "dir": "ned",
-   "why": "$644 kl. 14.22 norsk tid 21.12, ned 5,2 % på døgnet i bredt kryptofall. NU8-oppgraderingen ble aktivert 17.12.",
+   "dir": "opp",
+   "why": "$709 kl. 07.14 norsk tid 23.12, opp 17,8 % på døgnet, etter at Anthropic 22.12 publiserte forskningsnotater om kvantesikring av Zcash.",
    "event": "–",
    "src": [
     {
-     "t": "The Circuitry 21.12",
-     "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
-    },
-    {
-     "t": "CoinCentral 17.12",
-     "u": "https://coincentral.com/zcash-zec-price-jumps-5-as-quantum-resistant-nu8-upgrade-goes-live/"
+     "t": "crypto.news 23.12",
+     "u": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/"
     }
    ]
   },
@@ -399,16 +395,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 4,3 % til $135,37 kl. 17.46 norsk tid 22.12. Kongressen har vedtatt strengere eksportkontroll for AI-brikker; Det hvite hus sier bare at det «studerer» loven.",
-   "event": "Trumps signering av eksportloven (ingen dato)",
+   "why": "Stengte ned 4,6 % på $134,93 22.12. Trump sier eksportloven kan sende brikkeaksjer «kraftig ned», men har ikke lovet å signere; ellers blir den normalt lov etter ti dager.",
+   "event": "Frist for Trumps eksportlov (ca. ti dager)",
    "src": [
+    {
+     "t": "Yahoo Finance 23.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html"
+    },
     {
      "t": "Unusual Whales 22.12",
      "u": "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"
-    },
-    {
-     "t": "Quartz 22.12",
-     "u": "https://qz.com/nasdaq-chip-stocks-china-export-bill-122226"
     }
    ]
   }
