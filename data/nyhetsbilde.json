@@ -1,6 +1,6 @@
 {
- "updated": "22.12.2026 kl. 21:40",
- "note": "Bakteppe: Nasdaq var ned 1,1 % og S&P 500 ned 0,6 % ved åpning 22.12, dratt ned av chipsaksjer etter at eksportloven for AI-brikker gikk til Trump. Tiårsrenten står rundt 5,02 % og WTI-oljen på $84,24 (+3,2 %). Markedet venter renteheving i januar; PCE-inflasjon og BNP kommer 23.12.",
+ "updated": "23.12.2026 kl. 15:40",
+ "note": "Bakteppe: PCE-inflasjonen for november steg 3,8 % på årsbasis, litt over ventet 3,7 %, mens kjerne-PCE lå på ventet 3,4 %. BNP for 3. kvartal ble stående på 4,3 %. Det styrker forventningen om høye renter lenge; Dow åpnet +0,1 % og Nasdaq −0,1 % 23.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -8,7 +8,7 @@
    "grp": "core",
    "dir": "ned",
    "why": "Gullterminer på $3 611,50 ved børsåpning 22.12, ned 0,7 %. Tiårsrente rundt 5,02 % og forventet renteheving i januar tynger.",
-   "event": "PCE og BNP (USA) 23.12",
+   "event": "–",
    "src": [
     {
      "t": "Yahoo Finance 22.12",
@@ -24,13 +24,13 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "ned",
-   "why": "$45 207 kl. 14.09 norsk tid 22.12, opp 0,2 % på døgnet, ned 1,1 % på uka. Bitcoin-ETF-ene tapte $216,7 mill. 21.12, og frykt-indeksen står på 12.",
-   "event": "PCE 23.12, opsjonsforfall 25.12",
+   "dir": "blandet",
+   "why": "Rundt $47 160 kl. 06.42 norsk tid 23.12, opp ca. 4 % på døgnet etter $362 mill. i likviderte shortposisjoner. ETF-ene tapte likevel $77,4 mill. 22.12.",
+   "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+     "t": "crypto.news 23.12",
+     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     }
    ]
   },
@@ -39,16 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "$1 464 kl. 14.09 norsk tid 22.12, ned 1,8 % på døgnet, men opp 5,8 % på uka. Ether-ETF-ene fikk inn $26,6 mill. 21.12, tredje dag på rad.",
-   "event": "PCE 23.12, opsjonsforfall 25.12",
+   "why": "$1 519 kl. 06.44 norsk tid 23.12, opp 3,8 % på døgnet. Ether-ETF-ene har hatt innstrømming tre dager på rad (siste kjente 21.12: $26,6 mill.).",
+   "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+     "t": "crypto.news 23.12",
+     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     },
     {
-     "t": "Blockchain Reporter 21.12",
-     "u": "https://blockchainreporter.net/bitmine-5-eth-supply-weekly-buys-slow/"
+     "t": "Cointelegraph 22.12",
+     "u": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
     }
    ]
   },
@@ -57,12 +57,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "$57,07 kl. 14.09 norsk tid 22.12, ned 1,2 % på døgnet, men opp 2,2 % på uka. Lite ferske nyheter.",
+   "why": "$58,33 kl. 06.44 norsk tid 23.12, opp 2,5 % på døgnet i bred kryptooppgang. Lite ferske nyheter.",
    "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+     "t": "crypto.news 23.12",
+     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     }
    ]
   },
@@ -70,17 +70,13 @@
    "nm": "XRP",
    "name": "XRP",
    "grp": "core",
-   "dir": "ned",
-   "why": "$0,7405 kl. 14.09 norsk tid 22.12, ned 1,7 % på døgnet og 0,7 % på uka. Fortsatt under $0,80 etter mislykket brudd i helgen.",
+   "dir": "blandet",
+   "why": "$0,763 kl. 06.44 norsk tid 23.12, opp 2,8 % på døgnet, men fortsatt under $0,80.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
-    },
-    {
-     "t": "crypto.news 21.12",
-     "u": "https://crypto.news/xrp-price-lost-0-80-again-what-would-make-the-next-rally-stick/"
+     "t": "crypto.news 23.12",
+     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     }
    ]
   },
@@ -89,12 +85,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "blandet",
-   "why": "$438 kl. 14.22 norsk tid 21.12, ned 3,6 % på døgnet i bredt kryptofall. Hooke-oppgraderingen med kvantesikre signaturer ble aktivert på testnettet 21.12.",
+   "why": "$449 kl. 06.44 norsk tid 23.12, opp 2,4 % på døgnet. Hooke-oppgraderingen med kvantesikre signaturer kom på testnettet 21.12.",
    "event": "–",
    "src": [
     {
-     "t": "The Circuitry 21.12",
-     "u": "https://thecircuitry.to/article/ether-falls-53-to-1483-as-crypto-liquidations-reach-2059-million-mxxb35fp"
+     "t": "crypto.news 23.12",
+     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
     },
     {
      "t": "KuCoin 21.12",
@@ -354,7 +350,7 @@
    "grp": "stk",
    "dir": "opp",
    "why": "Booster fanget av tårnet på Starship Flight 16 21.12. Aksjen ned 1,3 % til $149,76 kl. 15.50 norsk tid 22.12, etter melding om 8,28 % rente for leie av AI-brikker.",
-   "event": "Fangst av Ship 43 22.12 ca. kl. 20.45",
+   "event": "–",
    "src": [
     {
      "t": "Cryptonomist 22.12",
