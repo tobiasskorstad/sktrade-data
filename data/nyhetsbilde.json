@@ -1,18 +1,18 @@
 {
- "updated": "23.12.2026 kl. 17:37",
- "note": "Bakteppe: PCE-inflasjonen for november steg 3,8 % på årsbasis, litt over ventet 3,7 %; kjerne-PCE lå på ventet 3,4 %. Markedet priset rundt 84 % sjanse for renteheving i januar før tallene, og bøyde seg litt opp etterpå. Tiårsrenten ligger rundt 5,02 %, og råolje falt nær 3 % til $81,94 23.12.",
+ "updated": "23.12.2026 kl. 18:40",
+ "note": "Bakteppe: Kjerne-PCE steg 3,4 % på årsbasis i november, høyeste på tre år, og BNP for 3. kvartal ble stående på 4,3 %. Tiårsrenten ligger rundt 5,02 % og dollarindeksen nær 106,3. Markedet priset 83 % sjanse for renteheving i januar før tallene, og råolje falt kraftig 23.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Gullterminer på $3 616,50 før børsåpning 23.12, opp 0,3 %. Tiårsrente rundt 5,02 % og høy sjanse for renteheving i januar holder igjen.",
+   "why": "Spot $3 576,20 kl. 15.08 norsk tid 23.12, ned 0,6 %, etter kjerne-PCE på 3,4 %. Tiårsrente rundt 5,02 % og sterkere dollar holder igjen.",
    "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 23.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html"
+     "t": "Kitco 23.12",
+     "u": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
     }
    ]
   },
@@ -21,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Nærmet seg $50 000 22.12, men falt tilbake mot $46 000 etter PCE-tallene 23.12. ETF-ene tapte $77,4 mill. 22.12.",
+   "why": "$46 697 kl. 15.31 norsk tid 23.12, opp 2,9 % på døgnet, etter å ha nærmet seg $50 000 22.12. ETF-ene tapte $77,4 mill. 22.12.",
    "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "Yahoo Finance 23.12",
-     "u": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html"
+     "t": "TokenPost 23.12",
+     "u": "https://www.tokenpost.com/news/investing/81281"
     },
     {
-     "t": "crypto.news 23.12",
-     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+     "t": "Yahoo Finance 23.12",
+     "u": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html"
     }
    ]
   },
