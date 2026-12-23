@@ -1,18 +1,18 @@
 {
- "updated": "23.12.2026 kl. 20:36",
- "note": "Bakteppe: Kjerne-PCE steg 3,4 % på årsbasis i november, høyeste på tre år, og BNP for 3. kvartal ble stående på 4,3 %. Tiårsrenten ligger rundt 5,02 % og dollarindeksen nær 106,3. Markedet priset 83 % sjanse for renteheving i januar før tallene, og råolje falt kraftig 23.12.",
+ "updated": "23.12.2026 kl. 21:37",
+ "note": "Bakteppe: PCE steg 3,8 % og kjerne-PCE 3,4 % på årsbasis i november, over forventningene på hovedtallet. Tiårsrenten ligger rundt 5 %, dollaren er fast, og markedet priser rundt 83 % sjanse for renteheving 27.01. Råolje falt 3,5 % til $81,59, mens aksjeindeksene holdt seg svakt opp.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Spot $3 576,20 kl. 15.08 norsk tid 23.12, ned 0,6 %, etter kjerne-PCE på 3,4 %. Tiårsrente rundt 5,02 % og sterkere dollar holder igjen.",
+   "why": "Rundt $3 591 kl. 18.54 norsk tid 23.12, ned 0,2 %, etter PCE på 3,8 % og kjerne-PCE på 3,4 %. Høye renter og fast dollar holder igjen.",
    "event": "–",
    "src": [
     {
-     "t": "Kitco 23.12",
-     "u": "https://www.kitco.com/news/article/2026-12-23/gold-falls-below-3580-silver-sheds-nearly-2-us-q3-gdp-holds-43-kitco-am"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     }
    ]
   },
@@ -21,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "$46 697 kl. 15.31 norsk tid 23.12, opp 2,9 % på døgnet, etter å ha nærmet seg $50 000 22.12. ETF-ene tapte $77,4 mill. 22.12.",
+   "why": "Rundt $46 700 kl. 18.54 norsk tid 23.12, ned 2,7 % på døgnet, etter et kort hopp mot $49 500. Varm PCE (3,8 %) slettet oppgangen.",
    "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "TokenPost 23.12",
-     "u": "https://www.tokenpost.com/news/investing/81281"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     },
     {
      "t": "Yahoo Finance 23.12",
@@ -39,16 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "$1 519 kl. 06.44 norsk tid 23.12, opp 3,8 % på døgnet. Ether-ETF-ene har hatt innstrømming tre dager på rad (siste kjente 21.12: $26,6 mill.).",
+   "why": "$1 501 kl. 18.54 norsk tid 23.12, ned 3,0 % på døgnet etter PCE-tallene. Ether-ETF-ene hadde innstrømming tre dager på rad til 21.12.",
    "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "crypto.news 23.12",
-     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     },
     {
-     "t": "Cointelegraph 22.12",
-     "u": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data"
+     "t": "The Coin Republic 23.12",
+     "u": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/"
     }
    ]
   },
@@ -57,12 +57,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "$58,33 kl. 06.44 norsk tid 23.12, opp 2,5 % på døgnet i bred kryptooppgang. Lite ferske nyheter.",
+   "why": "$58,59 kl. 18.54 norsk tid 23.12, ned 3,0 % på døgnet i bred nedgang etter PCE-tallene. Lite ferske nyheter.",
    "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "crypto.news 23.12",
-     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     }
    ]
   },
@@ -71,12 +71,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "$0,763 kl. 06.44 norsk tid 23.12, opp 2,8 % på døgnet, men fortsatt under $0,80.",
+   "why": "$0,762 kl. 18.54 norsk tid 23.12, ned 2,2 % på døgnet, fortsatt under $0,80.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "crypto.news 23.12",
-     "u": "https://crypto.news/why-is-bitcoin-price-up-today-anthropic-quantum/"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     }
    ]
   },
@@ -149,16 +149,12 @@
    "name": "Dogecoin",
    "grp": "top",
    "dir": "blandet",
-   "why": "$0,0473 kl. 14.09 norsk tid 22.12, ned 1,2 % på døgnet, men opp 3,2 % på uka. Broen doge.gay ble tappet for nær $5 mill. 20.12, kjeden ble ikke rammet.",
+   "why": "$0,0486 kl. 18.54 norsk tid 23.12, ned 5,1 % på døgnet, blant de svakeste store myntene etter PCE-tallene. Broen doge.gay ble tappet for nær $5 mill. 20.12.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
-    },
-    {
-     "t": "CoinDesk 21.12",
-     "u": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     }
    ]
   },
@@ -291,16 +287,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "$5,63 kl. 14.09 norsk tid 22.12, ned 2,6 % på døgnet, men opp 1,3 % på uka. Kvantesikre Quill-signaturer ble meldt 18.12.",
+   "why": "$5,68 kl. 18.54 norsk tid 23.12, ned 2,5 % på døgnet etter PCE-tallene. Kvantesikre Quill-signaturer ble meldt 18.12.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
-    },
-    {
-     "t": "KuCoin 18.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+     "t": "FXStreet 23.12",
+     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
     }
    ]
   },
