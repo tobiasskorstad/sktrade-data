@@ -1,18 +1,18 @@
 {
- "updated": "23.12.2026 kl. 21:37",
- "note": "Bakteppe: PCE steg 3,8 % og kjerne-PCE 3,4 % på årsbasis i november, over forventningene på hovedtallet. Tiårsrenten ligger rundt 5 %, dollaren er fast, og markedet priser rundt 83 % sjanse for renteheving 27.01. Råolje falt 3,5 % til $81,59, mens aksjeindeksene holdt seg svakt opp.",
+ "updated": "24.12.2026 kl. 15:45",
+ "note": "Bakteppe: Kina har forlenget handelsvåpenhvilen med USA til 10.07.2027, og aksjene steg 0,8 % (S&P 500) 23.12 med Nasdaq opp 1,2 %. Tiårsrenten er 5,03 % etter PCE på 3,8 %, og WTI ligger rundt $81. New York-børsen stenger kl. 19.00 norsk tid i dag og holder stengt 25.12.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "ned",
-   "why": "Rundt $3 591 kl. 18.54 norsk tid 23.12, ned 0,2 %, etter PCE på 3,8 % og kjerne-PCE på 3,4 %. Høye renter og fast dollar holder igjen.",
+   "dir": "blandet",
+   "why": "Februar-futures $3 660 kl. 12.25 norsk tid 24.12, opp 0,7 %, etter at Kina forlenget handelsvåpenhvilen til 10.07.2027. Tiårsrenten på 5,03 % holder igjen.",
    "event": "–",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "Company Chronicle 24.12",
+     "u": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
     }
    ]
   },
@@ -21,16 +21,16 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $46 700 kl. 18.54 norsk tid 23.12, ned 2,7 % på døgnet, etter et kort hopp mot $49 500. Varm PCE (3,8 %) slettet oppgangen.",
+   "why": "Over $48 000 kl. 12.54 norsk tid 24.12, tilbake etter PCE-fallet mot $46 000. Bitcoin-ETF-ene fikk inn netto $19,8 mill. 23.12.",
    "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
     },
     {
-     "t": "Yahoo Finance 23.12",
-     "u": "https://finance.yahoo.com/markets/crypto/articles/final-us-inflation-report-2026-154623700.html"
+     "t": "KuCoin 24.12",
+     "u": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23"
     }
    ]
   },
@@ -39,16 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "$1 501 kl. 18.54 norsk tid 23.12, ned 3,0 % på døgnet etter PCE-tallene. Ether-ETF-ene hadde innstrømming tre dager på rad til 21.12.",
+   "why": "Over $1 550 kl. 12.54 norsk tid 24.12, opp 3,3 % på døgnet. Ether-ETF-ene hadde utstrømming på $13,7 mill. 23.12, alt fra ETHA.",
    "event": "Opsjonsforfall 25.12",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
     },
     {
-     "t": "The Coin Republic 23.12",
-     "u": "https://www.thecoinrepublic.com/2026/12/23/crypto-market-stays-cautious-as-us-pce-inflation-soars-to-38-in-november/"
+     "t": "KuCoin 24.12",
+     "u": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23"
     }
    ]
   },
@@ -71,12 +71,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "$0,762 kl. 18.54 norsk tid 23.12, ned 2,2 % på døgnet, fortsatt under $0,80.",
+   "why": "Nær $0,79 kl. 12.54 norsk tid 24.12, opp fra $0,762 kvelden før, men fortsatt under $0,80.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
     }
    ]
   },
@@ -117,9 +117,13 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "opp",
-   "why": "$709 kl. 07.14 norsk tid 23.12, opp 17,8 % på døgnet, etter at Anthropic 22.12 publiserte forskningsnotater om kvantesikring av Zcash.",
+   "why": "Opp drøyt 5 % på døgnet kl. 12.54 norsk tid 24.12, etter hoppet på 17,8 % 23.12 da Anthropic publiserte forskning om kvantesikring av Zcash.",
    "event": "–",
    "src": [
+    {
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
+    },
     {
      "t": "crypto.news 23.12",
      "u": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/"
@@ -163,12 +167,12 @@
    "name": "Monero",
    "grp": "top",
    "dir": "opp",
-   "why": "Rundt $373 kl. 06.05 norsk tid 21.12, opp 11,4 % på uka, men ned 1,3 % på døgnet. Ingen konkret nyhet oppgitt.",
+   "why": "Opp drøyt 5 % på døgnet kl. 12.54 norsk tid 24.12, blant de sterkeste store myntene. Ingen konkret nyhet oppgitt.",
    "event": "–",
    "src": [
     {
-     "t": "The Daily Coins 21.12",
-     "u": "https://thedailycoins.io/coins/"
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
     }
    ]
   },
@@ -269,16 +273,12 @@
    "name": "Uniswap",
    "grp": "top",
    "dir": "opp",
-   "why": "Rundt $4,42 kl. 06.05 norsk tid 21.12, opp 11,9 % på uka etter et hopp på 8,7 % 18.12. Ingen konkret utløser oppgitt.",
+   "why": "Opp drøyt 5 % på døgnet kl. 12.54 norsk tid 24.12, etter 11,9 % oppgang uka til 21.12. Ingen konkret utløser oppgitt.",
    "event": "–",
    "src": [
     {
-     "t": "The Daily Coins 21.12",
-     "u": "https://thedailycoins.io/coins/"
-    },
-    {
-     "t": "TokenPost 18.12",
-     "u": "https://www.tokenpost.com/news/investing/78627"
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
     }
    ]
   },
@@ -287,12 +287,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "$5,68 kl. 18.54 norsk tid 23.12, ned 2,5 % på døgnet etter PCE-tallene. Kvantesikre Quill-signaturer ble meldt 18.12.",
+   "why": "Opp drøyt 5 % på døgnet kl. 12.54 norsk tid 24.12, etter fallet til $5,68 på PCE-tallene 23.12. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "CryptoPotato 24.12",
+     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
     }
    ]
   },
@@ -386,17 +386,17 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Stengte ned 4,6 % på $134,93 22.12. Trump sier eksportloven kan sende brikkeaksjer «kraftig ned», men har ikke lovet å signere; ellers blir den normalt lov etter ti dager.",
+   "dir": "blandet",
+   "why": "Steg 4,4 % til $140,81 23.12 etter at Trump sa han vil begrense salg av Blackwell og nyere brikker, smalere enn fryktet. S&P senket ratingen til AA−.",
    "event": "Frist for Trumps eksportlov (ca. ti dager)",
    "src": [
     {
-     "t": "Yahoo Finance 23.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-133315249.html"
+     "t": "Market Scholars 23.12",
+     "u": "https://www.marketscholars.com/market-outlook-december-23-2026/"
     },
     {
-     "t": "Unusual Whales 22.12",
-     "u": "https://unusualwhales.com/news/nvidia-falls-as-congress-sends-chip-export-controls-to-trump-2026-12-22"
+     "t": "Zacks/Yahoo 24.12",
+     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
     }
    ]
   }
