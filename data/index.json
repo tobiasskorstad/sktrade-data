@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T07:49+00:00",
+ "updated": "2026-12-25T08:00+00:00",
  "failed": [],
  "markets": [
   {
@@ -79,8 +79,8 @@
    "tv": "SP:SPX",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "NDX",
@@ -89,8 +89,8 @@
    "tv": "NASDAQ:NDX",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "EUR",
@@ -99,8 +99,8 @@
    "tv": "FX:EURUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20811,
-   "n": 4924
+   "last": 20812,
+   "n": 4925
   },
   {
    "key": "JPY",
@@ -109,8 +109,8 @@
    "tv": "FX_IDC:JPYUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20811,
-   "n": 4924
+   "last": 20812,
+   "n": 4925
   },
   {
    "key": "GOOGL",
@@ -119,8 +119,8 @@
    "tv": "NASDAQ:GOOGL",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "NVDA",
@@ -129,8 +129,8 @@
    "tv": "NASDAQ:NVDA",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "AMZN",
@@ -139,8 +139,8 @@
    "tv": "NASDAQ:AMZN",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "TSLA",
@@ -149,8 +149,8 @@
    "tv": "NASDAQ:TSLA",
    "src": "Yahoo",
    "first": 14789,
-   "last": 20810,
-   "n": 4148
+   "last": 20811,
+   "n": 4149
   },
   {
    "key": "INTC",
@@ -159,8 +159,8 @@
    "tv": "NASDAQ:INTC",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "MSFT",
@@ -169,8 +169,8 @@
    "tv": "NASDAQ:MSFT",
    "src": "Yahoo",
    "first": 13880,
-   "last": 20810,
-   "n": 4775
+   "last": 20811,
+   "n": 4776
   },
   {
    "key": "BABA",
@@ -179,8 +179,8 @@
    "tv": "NYSE:BABA",
    "src": "Yahoo",
    "first": 16332,
-   "last": 20810,
-   "n": 3084
+   "last": 20811,
+   "n": 3085
   },
   {
    "key": "HIMS",
@@ -189,8 +189,8 @@
    "tv": "NYSE:HIMS",
    "src": "Yahoo",
    "first": 18152,
-   "last": 20810,
-   "n": 1830
+   "last": 20811,
+   "n": 1831
   }
  ]
 }
