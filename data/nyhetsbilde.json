@@ -1,6 +1,6 @@
 {
- "updated": "24.12.2026 kl. 21:37",
- "note": "Bakteppe: Aksjene steg på julaften etter at Kina forlenget handelsvåpenhvilen med USA til 10.07.2027; S&P 500 var opp 0,2 % og Nasdaq 0,3 % kl. 15.50 norsk tid. Tiårsrenten er 5,03 % etter PCE på 3,8 %, og Brent er ned 0,9 % til under $88. New York-børsen stengte kl. 19.00 norsk tid etter kort julaftenhandel og holder stengt 25.12. Bitcoin-opsjoner for om lag $9,7 mrd. forfaller på Deribit 25.12 kl. 09.00 norsk tid.",
+ "updated": "25.12.2026 kl. 15:40",
+ "note": "Bakteppe: New York-børsen er stengt 25.12 og åpner igjen 26.12. Bitcoin steg over 4 % til nær $50 300 etter at Deribit-opsjoner for om lag $9,6 mrd. forfalt kl. 09.00 norsk tid. Tiårsrenten sto sist på 5,03 % etter PCE på 3,8 %, og Brent under $88.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -20,17 +20,13 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Over $48 000 kl. 12.54 norsk tid 24.12, tilbake etter PCE-fallet mot $46 000. Bitcoin-ETF-ene fikk inn netto $19,8 mill. 23.12.",
-   "event": "Opsjonsforfall 25.12",
+   "dir": "opp",
+   "why": "Nær $50 300 kl. 10.55 norsk tid 25.12, opp over 4 % på døgnet, etter at Deribit-opsjoner for om lag $9,6 mrd. forfalt kl. 09.00.",
+   "event": "–",
    "src": [
     {
-     "t": "CryptoPotato 24.12",
-     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
-    },
-    {
-     "t": "KuCoin 24.12",
-     "u": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23"
+     "t": "TokenPost 25.12",
+     "u": "https://tokenpost.com/news/investing/82276"
     }
    ]
   },
@@ -39,16 +35,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "Over $1 550 kl. 12.54 norsk tid 24.12, opp 3,3 % på døgnet. Ether-ETF-ene hadde utstrømming på $13,7 mill. 23.12, alt fra ETHA.",
-   "event": "Opsjonsforfall 25.12",
+   "why": "Opp om lag 1,4 % til $1 595 kl. 10.55 norsk tid 25.12, svakere enn bitcoin etter opsjonsforfallet på Deribit.",
+   "event": "–",
    "src": [
     {
-     "t": "CryptoPotato 24.12",
-     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
-    },
-    {
-     "t": "KuCoin 24.12",
-     "u": "https://www.kucoin.com/news/flash/us-bitcoin-etfs-see-19-8m-net-inflow-ethereum-etfs-record-13-7m-net-outflow-on-dec-23"
+     "t": "TokenPost 25.12",
+     "u": "https://tokenpost.com/news/investing/82276"
     }
    ]
   },
@@ -57,12 +49,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "$58,59 kl. 18.54 norsk tid 23.12, ned 3,0 % på døgnet i bred nedgang etter PCE-tallene. Lite ferske nyheter.",
+   "why": "Opp 2,6 % til $62 kl. 10.55 norsk tid 25.12, tilbake fra $58,59 etter PCE-fallet 23.12.",
    "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "TokenPost 25.12",
+     "u": "https://tokenpost.com/news/investing/82276"
     }
    ]
   },
@@ -70,13 +62,13 @@
    "nm": "XRP",
    "name": "XRP",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Nær $0,79 kl. 12.54 norsk tid 24.12, opp fra $0,762 kvelden før, men fortsatt under $0,80.",
+   "dir": "opp",
+   "why": "Opp 4,1 % til $0,82 kl. 10.55 norsk tid 25.12, over $0,80 for første gang denne uka.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "CryptoPotato 24.12",
-     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
+     "t": "TokenPost 25.12",
+     "u": "https://tokenpost.com/news/investing/82276"
     }
    ]
   },
