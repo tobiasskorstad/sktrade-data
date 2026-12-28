@@ -1,15 +1,19 @@
 {
- "updated": "28.12.2026 kl. 16:45",
- "note": "Bakteppe: USA angrep militæranlegg i Havana natt til 28.12. Dollarindeksen steg til 106,37, nær 21-måneders topp, tiårsrenten ligger over 5 % og Nasdaq-100-futures falt nesten 1 % før åpning. Fed-referatet kommer denne uka.",
+ "updated": "28.12.2026 kl. 18:36",
+ "note": "Bakteppe: USA angrep militæranlegg i Havana natt til 28.12. Wall Street falt etter åpning: S&P 500 ned 0,5 % og Nasdaq ned 0,8 %, mens dollarindeksen steg 0,4 % til 106,47 og tiårsrenten lå rundt 5,04 %. Fed-referatet kommer denne uka.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Spot ned 1,1 % til $3 601 28.12, til tross for USAs angrep på Cuba. Dollarindeksen nær 21-måneders topp og tiårsrente over 5 % presser.",
+   "why": "Spot ned 1,3 % til $3 588 28.12, til tross for USAs angrep på Cuba. Dollarindeksen opp til 106,47 og tiårsrente rundt 5,04 % presser.",
    "event": "–",
    "src": [
+    {
+     "t": "Investing.com 28.12",
+     "u": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+    },
     {
      "t": "The National 28.12",
      "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
@@ -320,10 +324,14 @@
    "nm": "SpaceX",
    "name": "SpaceX",
    "grp": "stk",
-   "dir": "opp",
-   "why": "NYT meldte 23.12 at SpaceX ligger an til å kjøpe Nvidia-brikker for om lag $250 mrd. i 2027. Aksjen opp over 1 % før åpning, om lag 11 % over IPO-kursen på $135.",
+   "dir": "blandet",
+   "why": "Ned 0,6 % til $154,16 28.12 i et svakt marked. NYT meldte 23.12 om mulige Nvidia-brikkekjøp for om lag $250 mrd. i 2027.",
    "event": "–",
    "src": [
+    {
+     "t": "Investing.com 28.12",
+     "u": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+    },
     {
      "t": "Stocktwits 23.12",
      "u": "https://stocktwits.com/news-articles/markets/equity/nvidia-spacex-reportedly-draw-closer-to-250-b-chip-deal-spcx-nvda-stocks-gain-premarket/cNdKNu3RaeK"
@@ -353,16 +361,16 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Q4-leveransene ventes rundt 02.01; Visible Alpha-konsensus er om lag 477 000 biler. EU-, EFTA- og UK-registreringene steg 70,7 % i november.",
+   "why": "Ned 2,9 % til $382,25 28.12 i et svakt teknologimarked, uten egen nyhet. Q4-leveransene ventes rundt 02.01; konsensus er om lag 477 000 biler.",
    "event": "Leveransetall ca. 02.01",
    "src": [
     {
-     "t": "Admiral Markets 23.12",
-     "u": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+     "t": "Investing.com 28.12",
+     "u": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
     },
     {
-     "t": "Benzinga 22.12",
-     "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
+     "t": "Admiral Markets 23.12",
+     "u": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
     }
    ]
   },
@@ -371,16 +379,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Trump sier han lar Kina-brikkeloven bli lov uten signatur; fristen er 01.01. Teknologi presset 28.12, Nasdaq-100-futures ned nesten 1 % før åpning.",
+   "why": "Ned 1,2 % til $140,13 28.12, etter et fall på rundt 2 % tidlig. Kina-brikkeloven, som blir lov uten Trumps signatur, og bredt teknologisalg presser.",
    "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "The National 28.12",
-     "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+     "t": "Investing.com 28.12",
+     "u": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
     },
     {
-     "t": "FinanceFeeds 24.12",
-     "u": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
+     "t": "Yahoo Finance 28.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
     }
    ]
   }
