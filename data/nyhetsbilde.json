@@ -1,18 +1,18 @@
 {
- "updated": "28.12.2026 kl. 15:40",
- "note": "Bakteppe: New York-børsen åpner 28.12 etter julehelgen, med tynn handel inn mot nyttår og Fed-referat ventet denne uka. Tiårsrenten sto sist rundt 5,0 % etter PCE på 3,8 %. Bitcoin rundt $49 300 1. juledag, med frykt-indeksen på 13 («ekstrem frykt»).",
+ "updated": "28.12.2026 kl. 16:45",
+ "note": "Bakteppe: USA angrep militæranlegg i Havana natt til 28.12. Dollarindeksen steg til 106,37, nær 21-måneders topp, tiårsrenten ligger over 5 % og Nasdaq-100-futures falt nesten 1 % før åpning. Fed-referatet kommer denne uka.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Februar-futures $3 660 kl. 12.25 norsk tid 24.12, opp 0,7 %, etter at Kina forlenget handelsvåpenhvilen til 10.07.2027. Tiårsrenten på 5,03 % holder igjen.",
+   "dir": "ned",
+   "why": "Spot ned 1,1 % til $3 601 28.12, til tross for USAs angrep på Cuba. Dollarindeksen nær 21-måneders topp og tiårsrente over 5 % presser.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 24.12",
-     "u": "https://thecompanychronicle.com/story/before-the-bell-december-24-2026"
+     "t": "The National 28.12",
+     "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
     }
    ]
   },
@@ -20,13 +20,13 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "opp",
-   "why": "Nær $50 300 kl. 10.55 norsk tid 25.12, opp over 4 % på døgnet, etter at Deribit-opsjoner for om lag $9,6 mrd. forfalt kl. 09.00.",
+   "dir": "ned",
+   "why": "$48 293 kl. 14.08 norsk tid 28.12, ned 2,6 % på døgnet. Mt. Gox-lommebøker flyttet 34 358 BTC; ETF-ene fikk inn netto $7,6 mill. i julehelgen.",
    "event": "–",
    "src": [
     {
-     "t": "TokenPost 25.12",
-     "u": "https://tokenpost.com/news/investing/82276"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -34,13 +34,13 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Opp om lag 1,4 % til $1 595 kl. 10.55 norsk tid 25.12, svakere enn bitcoin etter opsjonsforfallet på Deribit.",
+   "dir": "ned",
+   "why": "$1 536 kl. 14.08 norsk tid 28.12, ned 3,1 % på døgnet og opp 3,4 % siden 21.12.",
    "event": "–",
    "src": [
     {
-     "t": "TokenPost 25.12",
-     "u": "https://tokenpost.com/news/investing/82276"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -49,12 +49,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "Opp 2,6 % til $62 kl. 10.55 norsk tid 25.12, tilbake fra $58,59 etter PCE-fallet 23.12.",
+   "why": "$58,78 kl. 14.08 norsk tid 28.12, ned 2,2 % på døgnet, men opp 1,4 % siden 21.12.",
    "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "TokenPost 25.12",
-     "u": "https://tokenpost.com/news/investing/82276"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -62,13 +62,13 @@
    "nm": "XRP",
    "name": "XRP",
    "grp": "core",
-   "dir": "opp",
-   "why": "Opp 4,1 % til $0,82 kl. 10.55 norsk tid 25.12, over $0,80 for første gang denne uka.",
+   "dir": "ned",
+   "why": "$0,765 kl. 14.08 norsk tid 28.12, ned 4,3 % på døgnet og tilbake under $0,80.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "TokenPost 25.12",
-     "u": "https://tokenpost.com/news/investing/82276"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -108,17 +108,13 @@
    "nm": "Zcash",
    "name": "Zcash",
    "grp": "top",
-   "dir": "opp",
-   "why": "Opp drøyt 5 % på døgnet kl. 12.54 norsk tid 24.12, etter hoppet på 17,8 % 23.12 da Anthropic publiserte forskning om kvantesikring av Zcash.",
+   "dir": "blandet",
+   "why": "Rundt $795 natt til 28.12, ned 1,65 %, etter retur over $800 i julen. Grayscales Zcash-ETF fikk inn netto $20,5 mill. forrige uke.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoPotato 24.12",
-     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
-    },
-    {
-     "t": "crypto.news 23.12",
-     "u": "https://crypto.news/zcash-price-rally-anthropic-quantum-research/"
+     "t": "KuCoin 28.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
     }
    ]
   },
@@ -145,12 +141,12 @@
    "name": "Dogecoin",
    "grp": "top",
    "dir": "blandet",
-   "why": "$0,0486 kl. 18.54 norsk tid 23.12, ned 5,1 % på døgnet, blant de svakeste store myntene etter PCE-tallene. Broen doge.gay ble tappet for nær $5 mill. 20.12.",
+   "why": "$0,0472 kl. 14.08 norsk tid 28.12, ned 2,5 % på døgnet og 1,1 % siden 21.12. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "FXStreet 23.12",
-     "u": "https://www.fxstreet.com/cryptocurrencies/news/hot-pce-erases-bitcoins-anthropic-squeeze-closing-out-a-rollercoaster-2026-with-discipline-and-long-term-conviction-202612231754"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -172,17 +168,13 @@
    "nm": "Chainlink",
    "name": "Chainlink",
    "grp": "top",
-   "dir": "blandet",
-   "why": "$7,60 kl. 14.09 norsk tid 22.12, ned 1,8 % på døgnet, men opp 10,3 % på uka. Ondo Perps tok i bruk Chainlink Data Streams (meldt 18.12).",
+   "dir": "ned",
+   "why": "$7,45 kl. 14.08 norsk tid 28.12, ned 4,9 % på døgnet og 3,2 % siden 21.12.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
-    },
-    {
-     "t": "KuCoin 18.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-18-2026"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -191,12 +183,12 @@
    "name": "Cardano",
    "grp": "top",
    "dir": "blandet",
-   "why": "$0,1236 kl. 14.09 norsk tid 22.12, ned 2,5 % på døgnet, men opp 5,1 % på uka. Lite ferske nyheter.",
+   "why": "$0,1229 kl. 14.08 norsk tid 28.12, ned 2,1 % på døgnet. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 22.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-22-2026"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -279,12 +271,12 @@
    "name": "Avalanche",
    "grp": "top",
    "dir": "blandet",
-   "why": "Opp drøyt 5 % på døgnet kl. 12.54 norsk tid 24.12, etter fallet til $5,68 på PCE-tallene 23.12. Lite ferske nyheter.",
+   "why": "$5,57 kl. 14.08 norsk tid 28.12, ned 3,4 % på døgnet og 2,8 % siden 21.12. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoPotato 24.12",
-     "u": "https://cryptopotato.com/bitcoin-price-reclaims-48k-despite-pce-data-as-altcoins-pick-up-speed-market-watch/"
+     "t": "Company Chronicle 28.12",
+     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
     }
    ]
   },
@@ -378,17 +370,17 @@
    "nm": "Nvidia",
    "name": "Nvidia",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Sluttet på $141,83 24.12, ned 24 % i 2026, etter hoppet på 4,4 % 23.12 da Trumps brikkebegrensning ble smalere enn fryktet.",
-   "event": "Frist for Trumps eksportlov (ca. ti dager)",
+   "dir": "ned",
+   "why": "Trump sier han lar Kina-brikkeloven bli lov uten signatur; fristen er 01.01. Teknologi presset 28.12, Nasdaq-100-futures ned nesten 1 % før åpning.",
+   "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "FourWeekMBA 24.12",
-     "u": "https://fourweekmba.com/ai-nvidia-stock-nvda-2026-scorecard-down-24-percent-4-trading-days-left/"
+     "t": "The National 28.12",
+     "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
     },
     {
-     "t": "Market Scholars 23.12",
-     "u": "https://www.marketscholars.com/market-outlook-december-23-2026/"
+     "t": "FinanceFeeds 24.12",
+     "u": "https://financefeeds.com/trump-nvidia-chip-bill-sign-veto-january-1-deadline/"
     }
    ]
   }
