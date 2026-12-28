@@ -1,6 +1,6 @@
 {
- "updated": "25.12.2026 kl. 21:35",
- "note": "Bakteppe: New York-børsen er stengt 25.12 og åpner igjen 26.12, med tynn handel i julen. Bitcoin steg over 4 % til nær $50 300 etter at Deribit-opsjoner for om lag $9,6 mrd. forfalt. Tiårsrenten sto sist på 5,03 % etter PCE på 3,8 %, og Brent under $88.",
+ "updated": "28.12.2026 kl. 15:40",
+ "note": "Bakteppe: New York-børsen åpner 28.12 etter julehelgen, med tynn handel inn mot nyttår og Fed-referat ventet denne uka. Tiårsrenten sto sist rundt 5,0 % etter PCE på 3,8 %. Bitcoin rundt $49 300 1. juledag, med frykt-indeksen på 13 («ekstrem frykt»).",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -361,9 +361,13 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Ned 1,2 % før åpning kl. 11.06 norsk tid 22.12. Registreringene i EU, EFTA og Storbritannia steg 70,7 % til 38 923 biler i november.",
-   "event": "Leveransetall tidlig i jan.",
+   "why": "Q4-leveransene ventes rundt 02.01; Visible Alpha-konsensus er om lag 477 000 biler. EU-, EFTA- og UK-registreringene steg 70,7 % i november.",
+   "event": "Leveransetall ca. 02.01",
    "src": [
+    {
+     "t": "Admiral Markets 23.12",
+     "u": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+    },
     {
      "t": "Benzinga 22.12",
      "u": "https://www.benzinga.com/markets/equities/26/12/64366576/stock-market-today-dow-jones-sp-500-futures-trade-mixed-after-trump-announces-100-tariff-on-anthracite-coal-tsla-nvda-asml-in-focus"
@@ -375,16 +379,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Steg 4,4 % til $140,81 23.12 etter at Trump sa han vil begrense salg av Blackwell og nyere brikker, smalere enn fryktet. S&P senket ratingen til AA−.",
+   "why": "Sluttet på $141,83 24.12, ned 24 % i 2026, etter hoppet på 4,4 % 23.12 da Trumps brikkebegrensning ble smalere enn fryktet.",
    "event": "Frist for Trumps eksportlov (ca. ti dager)",
    "src": [
     {
-     "t": "Market Scholars 23.12",
-     "u": "https://www.marketscholars.com/market-outlook-december-23-2026/"
+     "t": "FourWeekMBA 24.12",
+     "u": "https://fourweekmba.com/ai-nvidia-stock-nvda-2026-scorecard-down-24-percent-4-trading-days-left/"
     },
     {
-     "t": "Zacks/Yahoo 24.12",
-     "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-24-083400101.html"
+     "t": "Market Scholars 23.12",
+     "u": "https://www.marketscholars.com/market-outlook-december-23-2026/"
     }
    ]
   }
