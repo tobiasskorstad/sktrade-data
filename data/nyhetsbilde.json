@@ -1,5 +1,5 @@
 {
- "updated": "29.12.2026 kl. 19:41",
+ "updated": "29.12.2026 kl. 20:46",
  "note": "Bakteppe: S&P 500 og Nasdaq lå ned 0,3 % kl. 17.35 norsk tid 29.12, dratt av teknologi- og reiselivsaksjer etter angrepet på Cuba; Brent $87,86. Futures priser 82 % sjanse for renteheving i januar. Fed-referatet kommer 30.12 kl. 20.00 norsk tid.",
  "items": [
   {
@@ -347,16 +347,12 @@
    "name": "Microsoft",
    "grp": "stk",
    "dir": "opp",
-   "why": "Opp 1,7 % kl. 19.52 norsk tid 21.12, ned fra +2,7 % tidligere på dagen. Investing.com knytter oppgangen til Nadellas utspill om KI og cybersikkerhet.",
+   "why": "Opp 1,4 % til $466,63 24.12 i en kort julaftenhandel, båret av brikkeaksjer og forlenget handelsvåpenhvile med Kina. Siste kvartalstall 28.10 ga $4,89 per aksje.",
    "event": "Kvartalstall 27.01",
    "src": [
     {
-     "t": "MLQ.ai 21.12",
-     "u": "https://mlq.ai/news/sp-500-rises-05-at-midday-as-alphabet-gains-and-viking-sinks-27/"
-    },
-    {
-     "t": "Investing.com 21.12",
-     "u": "https://www.investing.com/news/stock-market-news/why-is-microsoft-stock-gaining-today-93CH-5098520"
+     "t": "Kalkine 24.12",
+     "u": "https://kalkine.ca/news/technology/microsoft-nasdaqmsft-rises-14-to-46663-on-chip-strength-and-the-extended-us-china-truce"
     }
    ]
   },
