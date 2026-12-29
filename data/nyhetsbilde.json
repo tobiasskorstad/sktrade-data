@@ -1,6 +1,6 @@
 {
- "updated": "29.12.2026 kl. 17:41",
- "note": "Bakteppe: Trump kalte angrepet på Cuba «fase én», men markedene tok det relativt rolig; futures lå svakt ned før åpning 29.12. Tiårsrenten er 5,04 % og futures priser 82 % sjanse for renteheving i januar. Fed-referatet kommer 30.12 kl. 20.00 norsk tid.",
+ "updated": "29.12.2026 kl. 18:45",
+ "note": "Bakteppe: S&P 500 og Nasdaq lå ned 0,3 % kl. 17.35 norsk tid 29.12, dratt av teknologi- og reiselivsaksjer etter angrepet på Cuba; Brent $87,86. Futures priser 82 % sjanse for renteheving i januar. Fed-referatet kommer 30.12 kl. 20.00 norsk tid.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -67,12 +67,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "ned",
-   "why": "$0,772 kl. 08.42 norsk tid 29.12, ned 1,0 % på døgnet mens BTC og ETH steg.",
+   "why": "$0,7535 rundt 17.15 norsk tid 29.12, ned 1,5 % på døgnet mens BTC lå flat og ETH steg 0,8 %.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "Crypto Times 29.12",
-     "u": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
+     "t": "Altcoin Buzz 29.12",
+     "u": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k"
     }
    ]
   },
@@ -149,12 +149,12 @@
    "name": "Dogecoin",
    "grp": "top",
    "dir": "blandet",
-   "why": "$0,0472 kl. 14.08 norsk tid 28.12, ned 2,5 % på døgnet og 1,1 % siden 21.12. Lite ferske nyheter.",
+   "why": "Ned 1,5 % på døgnet rundt 17.15 norsk tid 29.12, svakest blant de store myntene. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 28.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
+     "t": "Altcoin Buzz 29.12",
+     "u": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k"
     }
    ]
   },
@@ -383,12 +383,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Flat før åpning 29.12 etter fall på 1,2 % til $140,13 28.12. Kina-brikkeloven og NYT-saken om SpaceX-rabatter, som Musk avviste 29.12, preger.",
+   "why": "Ned 0,6 % kl. 17.35 norsk tid 29.12 med andre KI- og brikkeaksjer, etter fall på 1,2 % til $140,13 28.12. Kina-brikkeloven og NYT-saken om SpaceX-rabatter preger.",
    "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "Yahoo Finance 29.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     "t": "AP/Times Tribune 29.12",
+     "u": "https://www.thetimestribune.com/news/national_news/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/article_31359987-e246-597f-b8ae-5bd7203d7bb8.html"
     },
     {
      "t": "Investing.com 28.12",
