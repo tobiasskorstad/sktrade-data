@@ -1,6 +1,6 @@
 {
- "updated": "29.12.2026 kl. 20:46",
- "note": "Bakteppe: S&P 500 og Nasdaq lå ned 0,3 % kl. 17.35 norsk tid 29.12, dratt av teknologi- og reiselivsaksjer etter angrepet på Cuba; Brent $87,86. Futures priser 82 % sjanse for renteheving i januar. Fed-referatet kommer 30.12 kl. 20.00 norsk tid.",
+ "updated": "29.12.2026 kl. 21:41",
+ "note": "Bakteppe: S&P 500 og Nasdaq lå ned 0,3 % kl. 17.35 norsk tid 29.12, dratt av teknologi- og reiselivsaksjer etter angrepet på Cuba; Brent $87,86. Nvidia var ned 1,5 % kl. 20.00 norsk tid. Futures priser 82 % sjanse for renteheving i januar; Fed-referatet kommer 30.12 kl. 20.00 norsk tid.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -53,12 +53,12 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "$60,19 kl. 08.42 norsk tid 29.12, opp 1,8 % på døgnet og tilbake over $60.",
+   "why": "$59,54 kl. 17.03 norsk tid 29.12, ned 1,0 % på døgnet og opp 2,6 % på uka. Ukentlig DEX-volum steg ca. 10 % til $7,54 mrd.",
    "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "Crypto Times 29.12",
-     "u": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
+     "t": "crypto.news 29.12",
+     "u": "https://crypto.news/solana-price-weekly-outlook-december-29-2026"
     }
    ]
   },
@@ -360,13 +360,13 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Ned 2,9 % til $382,25 28.12 i et svakt teknologimarked, uten egen nyhet. Q4-leveransene ventes rundt 02.01; konsensus er om lag 477 000 biler.",
+   "dir": "ned",
+   "why": "NHTSA utvidet 29.12 granskingen av elektroniske dørhåndtak fra ca. 174 000 Model Y til rundt 3,7 mill. biler. Aksjen var omtrent flat tidlig 29.12 etter fall 28.12.",
    "event": "Leveransetall ca. 02.01",
    "src": [
     {
-     "t": "Investing.com 28.12",
-     "u": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+     "t": "Invezz 29.12",
+     "u": "https://invezz.com/news/2026/12/29/tesla-stock-steadies-even-as-nhtsa-expands-probe/"
     },
     {
      "t": "Admiral Markets 23.12",
@@ -379,12 +379,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 0,6 % kl. 17.35 norsk tid 29.12 med andre KI- og brikkeaksjer, etter fall på 1,2 % til $140,13 28.12. Kina-brikkeloven og NYT-saken om SpaceX-rabatter preger.",
+   "why": "$139,68 kl. 20.00 norsk tid 29.12, ned 1,5 % fra $141,85, under 20-, 50- og 200-dagers snitt. Kina-brikkeloven og NYT-saken om SpaceX-rabatter preger.",
    "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "AP/Times Tribune 29.12",
-     "u": "https://www.thetimestribune.com/news/national_news/wall-street-losing-ground-as-declines-in-big-tech-and-travel-stocks-weigh-on-market/article_31359987-e246-597f-b8ae-5bd7203d7bb8.html"
+     "t": "TokenPost 29.12",
+     "u": "https://www.tokenpost.com/news/investing/83724"
     },
     {
      "t": "Investing.com 28.12",
