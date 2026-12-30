@@ -1,6 +1,6 @@
 {
- "updated": "30.12.2026 kl. 17:37",
- "note": "Bakteppe 30.12: tiårsrenten 5,08 %, høyest på nesten fire uker, og dollaren på 22-måneders topp; Brent ned ca. 2 % til $85. Futures priser rundt 85 % sjanse for renteheving i januar; Fed-referatet kommer kl. 20.00 norsk tid.",
+ "updated": "30.12.2026 kl. 18:40",
+ "note": "Bakteppe 30.12: tiårsrenten rundt 5,06–5,08 %, nær fire ukers topp, og dollaren på 22-måneders topp; WTI ned 2,2 % til $77,18. Børsene flate i tynn handel; Fed-referatet kommer kl. 20.00 norsk tid, med høy prising av renteheving i januar.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -25,9 +25,13 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "$48 656 kl. 11.31 norsk tid 30.12, opp 0,7 %. Spot-ETF-ene tapte netto $12,6 mill. 29.12 og brøt tre dager med innstrømming; desember så langt –$1,56 mrd.",
+   "why": "Rundt $48 819 ved børsåpning 30.12, opp 1,0 % på døgnet. Spot-ETF-ene tapte netto $12,6 mill. 29.12; desember så langt –$1,56 mrd.",
    "event": "–",
    "src": [
+    {
+     "t": "Yahoo Finance 30.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+    },
     {
      "t": "Investing.com 30.12",
      "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
@@ -365,16 +369,16 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "NHTSA utvidet 29.12 granskingen av elektroniske dørhåndtak fra ca. 174 000 Model Y til rundt 3,7 mill. biler. Aksjen var omtrent flat tidlig 29.12 etter fall 28.12.",
+   "why": "Opp 0,9 % kl. 15.40 norsk tid 30.12. NHTSA utvidet 29.12 granskingen av elektroniske dørhåndtak til rundt 3,7 mill. biler.",
    "event": "Leveransetall ca. 02.01",
    "src": [
     {
-     "t": "Invezz 29.12",
-     "u": "https://invezz.com/news/2026/12/29/tesla-stock-steadies-even-as-nhtsa-expands-probe/"
+     "t": "JBizNews 30.12",
+     "u": "https://jbiznews.com/stocks-open-flat-as-nvidia-slips-ahead-of-fed-minutes/"
     },
     {
-     "t": "Admiral Markets 23.12",
-     "u": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
+     "t": "Invezz 29.12",
+     "u": "https://invezz.com/news/2026/12/29/tesla-stock-steadies-even-as-nhtsa-expands-probe/"
     }
    ]
   },
@@ -383,16 +387,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "$139,68 kl. 20.00 norsk tid 29.12, ned 1,5 % fra $141,85, under 20-, 50- og 200-dagers snitt. Kina-brikkeloven og NYT-saken om SpaceX-rabatter preger.",
+   "why": "Ned 2,2 % kl. 15.40 norsk tid 30.12, etter fall til $139,68 29.12. Rapport om at Broadcom, ikke Nvidia, finansierer Oracles brikkekjøp på $15,7 mrd.",
    "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "TokenPost 29.12",
-     "u": "https://www.tokenpost.com/news/investing/83724"
+     "t": "JBizNews 30.12",
+     "u": "https://jbiznews.com/stocks-open-flat-as-nvidia-slips-ahead-of-fed-minutes/"
     },
     {
-     "t": "Investing.com 28.12",
-     "u": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+     "t": "Yahoo Finance 30.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     }
    ]
   }
