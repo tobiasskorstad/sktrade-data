@@ -1,6 +1,6 @@
 {
- "updated": "30.12.2026 kl. 16:36",
- "note": "Bakteppe: S&P 500 og Nasdaq lå ned 0,3 % 29.12, dratt av teknologi- og reiselivsaksjer etter angrepet på Cuba; Brent $87,86 og tiårsrenten rundt 5 %. Futures priser 82–85 % sjanse for renteheving i januar; Fed-referatet kommer i dag 30.12 kl. 20.00 norsk tid.",
+ "updated": "30.12.2026 kl. 17:37",
+ "note": "Bakteppe 30.12: tiårsrenten 5,08 %, høyest på nesten fire uker, og dollaren på 22-måneders topp; Brent ned ca. 2 % til $85. Futures priser rundt 85 % sjanse for renteheving i januar; Fed-referatet kommer kl. 20.00 norsk tid.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -25,12 +25,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "$49 189 kl. 08.42 norsk tid 29.12, opp 1,2 % på døgnet. Spot-ETF-ene fikk inn netto $147,8 mill. 28.12, tredje dag på rad; Mt. Gox flyttet 34 358 BTC.",
+   "why": "$48 656 kl. 11.31 norsk tid 30.12, opp 0,7 %. Spot-ETF-ene tapte netto $12,6 mill. 29.12 og brøt tre dager med innstrømming; desember så langt –$1,56 mrd.",
    "event": "–",
    "src": [
     {
-     "t": "Crypto Times 29.12",
-     "u": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
     }
    ]
   },
@@ -39,12 +39,16 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "blandet",
-   "why": "$1 582 kl. 08.42 norsk tid 29.12, opp 1,0 % på døgnet. Spot-ETF-ene tapte netto $9,7 mill. 28.12, alt fra Grayscales ETHE.",
-   "event": "–",
+   "why": "$1 572 kl. 11.31 norsk tid 30.12, opp 1,5 % på døgnet. Oppgradering av konsensuslaget som stanser automatisk slashing er satt til 07.01.",
+   "event": "Konsensusoppgradering 07.01",
    "src": [
     {
-     "t": "Crypto Times 29.12",
-     "u": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
+    },
+    {
+     "t": "KuCoin 30.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
     }
    ]
   },
@@ -53,9 +57,13 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "$59,54 kl. 17.03 norsk tid 29.12, ned 1,0 % på døgnet og opp 2,6 % på uka. Ukentlig DEX-volum steg ca. 10 % til $7,54 mrd.",
+   "why": "$61,21 kl. 11.31 norsk tid 30.12, opp 1,3 % på døgnet. Ukentlig DEX-volum steg ca. 10 % til $7,54 mrd.",
    "event": "Kvantesikring feb. 2027",
    "src": [
+    {
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
+    },
     {
      "t": "crypto.news 29.12",
      "u": "https://crypto.news/solana-price-weekly-outlook-december-29-2026"
@@ -66,13 +74,13 @@
    "nm": "XRP",
    "name": "XRP",
    "grp": "core",
-   "dir": "ned",
-   "why": "$0,7535 rundt 17.15 norsk tid 29.12, ned 1,5 % på døgnet mens BTC lå flat og ETH steg 0,8 %.",
+   "dir": "blandet",
+   "why": "$0,7552 kl. 11.31 norsk tid 30.12, ned 0,1 % på døgnet, etter svakere utvikling enn BTC og ETH 29.12.",
    "event": "Mulig XRPL-oppdatering 31.12",
    "src": [
     {
-     "t": "Altcoin Buzz 29.12",
-     "u": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k"
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
     }
    ]
   },
@@ -81,12 +89,12 @@
    "name": "BNB",
    "grp": "core",
    "dir": "blandet",
-   "why": "$463 kl. 08.42 norsk tid 29.12, opp 0,7 % på døgnet. Hooke-oppgraderingen med kvantesikre signaturer kom på testnettet 21.12.",
+   "why": "Flatt på $459,70 kl. 11.31 norsk tid 30.12. Hooke-oppgraderingen med kvantesikre signaturer kom på testnettet 21.12.",
    "event": "–",
    "src": [
     {
-     "t": "Crypto Times 29.12",
-     "u": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
     },
     {
      "t": "KuCoin 21.12",
@@ -113,16 +121,12 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "opp",
-   "why": "$818 kl. 08.42 norsk tid 29.12, opp 5,1 % på døgnet og 33 % på uka, ledet av forskning om kvantesikre oppgraderinger.",
+   "why": "Rundt $932 ved midnatt UTC 30.12, opp 14 % på døgnet. Zakura la fram kvantesikringsforslaget Hinoki for NU9; ZEC-ETF-ene fikk inn $17,9 mill. på én dag.",
    "event": "–",
    "src": [
     {
-     "t": "Crypto Times 29.12",
-     "u": "https://www.cryptotimes.io/2026/12/29/crypto-market-today-btc-reclaims-49k-etf-inflows-return-zec-leads-gains/"
-    },
-    {
-     "t": "KuCoin 28.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-28-2026"
+     "t": "KuCoin 30.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
     }
    ]
   },
@@ -149,12 +153,12 @@
    "name": "Dogecoin",
    "grp": "top",
    "dir": "blandet",
-   "why": "Ned 1,5 % på døgnet rundt 17.15 norsk tid 29.12, svakest blant de store myntene. Lite ferske nyheter.",
+   "why": "$0,04659 kl. 11.31 norsk tid 30.12, opp 0,6 % på døgnet etter fall 29.12. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "Altcoin Buzz 29.12",
-     "u": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-holds-48k"
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
     }
    ]
   },
@@ -191,12 +195,12 @@
    "name": "Cardano",
    "grp": "top",
    "dir": "blandet",
-   "why": "$0,1229 kl. 14.08 norsk tid 28.12, ned 2,1 % på døgnet. Lite ferske nyheter.",
+   "why": "$0,1244 kl. 11.31 norsk tid 30.12, opp 1,3 % på døgnet. Lite ferske nyheter.",
    "event": "–",
    "src": [
     {
-     "t": "Company Chronicle 28.12",
-     "u": "https://thecompanychronicle.com/story/crypto-prices-today-december-28-2026"
+     "t": "Investing.com 30.12",
+     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
     }
    ]
   },
@@ -293,16 +297,16 @@
    "name": "Sui",
    "grp": "top",
    "dir": "blandet",
-   "why": "Stablecoins på Sui økte med $56,9 mill. til $583,7 mill. på uka til 20.12. SUI rundt $0,584 kl. 06.05 norsk tid 21.12, ned 1,8 % på døgnet.",
-   "event": "–",
+   "why": "Tokenopplåsing på ca. 0,31 % av sirkulerende mengde (om lag $7,4 mill.) 01.01. Stablecoins på Sui økte $56,9 mill. til $583,7 mill. uka til 20.12.",
+   "event": "Tokenopplåsing 01.01",
    "src": [
+    {
+     "t": "KuCoin 30.12",
+     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+    },
     {
      "t": "CryptoNews.net 20.12",
      "u": "https://cryptonews.net/news/altcoins/33925939/"
-    },
-    {
-     "t": "The Daily Coins 21.12",
-     "u": "https://thedailycoins.io/coins/"
     }
    ]
   },
