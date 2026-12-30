@@ -1,6 +1,6 @@
 {
- "updated": "30.12.2026 kl. 19:41",
- "note": "Bakteppe 30.12: tiårsrenten rundt 5,06–5,08 %, nær fire ukers topp, og dollaren på 22-måneders topp; WTI ned 2,2 % til $77,18. Børsene flate i tynn handel; Fed-referatet kommer kl. 20.00 norsk tid, med høy prising av renteheving i januar.",
+ "updated": "30.12.2026 kl. 20:41",
+ "note": "Bakteppe 30.12: Fed-referatet kl. 20.00 norsk tid viste at nesten alle i Fed ser oppsiderisiko for inflasjonen og behov for flere rentehevinger i 2027. Tiårsrenten lå flatt rundt 5,06 % etterpå, og S&P 500 var ned 1,2 % kl. 20.23; oljen falt rundt 2 %.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -336,17 +336,17 @@
    "nm": "SpaceX",
    "name": "SpaceX",
    "grp": "stk",
-   "dir": "blandet",
-   "why": "Musk sa 29.12 at SpaceX betaler «samme pris som alle andre» for Nvidia-brikker, etter NYT-rapporten 23.12 om rabatter og kjøp for om lag $250 mrd. i 2027.",
+   "dir": "ned",
+   "why": "Ned rundt 3,6 % 30.12 etter NYT-rapport om at SpaceX-ingeniører i det skjulte brukte Anthropics modeller til å trene Grok, og at Anthropic stengte tilgangen.",
    "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 29.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     "t": "Yahoo Finance 30.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     },
     {
-     "t": "The Next Web 23.12",
-     "u": "https://thenextweb.com/news/nvidia-spacex-rebates-discounts-musk-huang-nyt"
+     "t": "Yahoo Finance 29.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
     }
    ]
   },
