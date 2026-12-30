@@ -1,22 +1,18 @@
 {
- "updated": "30.12.2026 kl. 20:41",
- "note": "Bakteppe 30.12: Fed-referatet kl. 20.00 norsk tid viste at nesten alle i Fed ser oppsiderisiko for inflasjonen og behov for flere rentehevinger i 2027. Tiårsrenten lå flatt rundt 5,06 % etterpå, og S&P 500 var ned 1,2 % kl. 20.23; oljen falt rundt 2 %.",
+ "updated": "30.12.2026 kl. 21:41",
+ "note": "Bakteppe 30.12: Fed-referatet viste at nesten alle ser behov for flere rentehevinger, og et par ville heve 0,5 prosentpoeng i desember. Kl. 20.55 norsk tid var S&P 500 ned 1,1 %, tiårsrenten 5,06 %, dollaren på 21-månederstopp og WTI-oljen ned 3,3 %.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
    "dir": "ned",
-   "why": "Gullfutures rundt $3 602 før åpning 29.12, flatt etter fallet 28.12. Tiårsrenten på 5,04 % og 82 % sjanse for renteheving i januar presser.",
+   "why": "Spotgull ned 0,6 % 30.12 til laveste på rundt 16 måneder, etter Fed-referatet som pekte mot flere hevinger. Dollaren på 21-månederstopp presser.",
    "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 29.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
-    },
-    {
-     "t": "The National 28.12",
-     "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+     "t": "Bloomberg/Swissinfo 30.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     }
    ]
   },
@@ -25,12 +21,12 @@
    "name": "Bitcoin",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $48 819 ved børsåpning 30.12, opp 1,0 % på døgnet. Spot-ETF-ene tapte netto $12,6 mill. 29.12; desember så langt –$1,56 mrd.",
+   "why": "Rundt $48 338 sent 30.12, opp 0,5 %, og tålte Fed-referatet. Ned ca. 18 % i desember; spot-ETF-ene tapte netto $12,6 mill. 29.12.",
    "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 30.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+     "t": "Bloomberg/Swissinfo 30.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     },
     {
      "t": "Investing.com 30.12",
@@ -336,17 +332,17 @@
    "nm": "SpaceX",
    "name": "SpaceX",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Ned rundt 3,6 % 30.12 etter NYT-rapport om at SpaceX-ingeniører i det skjulte brukte Anthropics modeller til å trene Grok, og at Anthropic stengte tilgangen.",
+   "dir": "blandet",
+   "why": "Ned rundt 3,6 % 30.12 etter NYT-rapport om at Anthropic stengte SpaceX ute. Musk sier senere at partene har løst uenigheten.",
    "event": "–",
    "src": [
     {
-     "t": "Yahoo Finance 30.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+     "t": "Bloomberg/Swissinfo 30.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     },
     {
-     "t": "Yahoo Finance 29.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     "t": "Yahoo Finance 30.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
     }
    ]
   },
@@ -369,12 +365,12 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "ned",
-   "why": "Opp 0,9 % kl. 15.40 norsk tid 30.12. NHTSA utvidet 29.12 granskingen av elektroniske dørhåndtak til rundt 3,7 mill. biler.",
+   "why": "Lite endret 30.12, men på vei mot første årlige fall siden 2022 etter at SpaceX-fusjonen falt bort. NHTSA utvidet 29.12 dørhåndtak-granskingen til ca. 3,7 mill. biler.",
    "event": "Leveransetall ca. 02.01",
    "src": [
     {
-     "t": "JBizNews 30.12",
-     "u": "https://jbiznews.com/stocks-open-flat-as-nvidia-slips-ahead-of-fed-minutes/"
+     "t": "Bloomberg/Swissinfo 30.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     },
     {
      "t": "Invezz 29.12",
@@ -387,12 +383,12 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 2,2 % kl. 15.40 norsk tid 30.12, etter fall til $139,68 29.12. Rapport om at Broadcom, ikke Nvidia, finansierer Oracles brikkekjøp på $15,7 mrd.",
+   "why": "Ned 2,9 % 30.12 i bred brikkesvakhet etter Fed-referatet. Rapport om at Broadcom, ikke Nvidia, finansierer Oracles brikkekjøp på $15,7 mrd.",
    "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "JBizNews 30.12",
-     "u": "https://jbiznews.com/stocks-open-flat-as-nvidia-slips-ahead-of-fed-minutes/"
+     "t": "Bloomberg/Swissinfo 30.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     },
     {
      "t": "Yahoo Finance 30.12",
