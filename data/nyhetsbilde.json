@@ -1,6 +1,6 @@
 {
- "updated": "31.12.2026 kl. 17:45",
- "note": "Bakteppe 31.12: Wall Street åpnet svakere siste handelsdag (S&P 500 −0,3 %, Nasdaq −0,4 % tidlig), mens amerikansk råolje steg 5,6 % til $80,66 og Brent 5,8 % til $89,21 på ny Iran-uro. Fed-referatet peker mot flere hevinger, og rentene steg.",
+ "updated": "31.12.2026 kl. 18:45",
+ "note": "Bakteppe 31.12: S&P 500 lå ned ca. 1 % til 7 260 utover siste handelsdag, fjerde fall på rad, men er opp drøyt 6 % i 2026. Olje steg ca. 6 % på meldinger om mulige nye angrep på Iran. Fed-referatet peker mot flere hevinger.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -383,16 +383,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Stengte på $136,67 30.12 (−2,46 %) og $134,64 før åpning 31.12. Brikkeloven, som blant annet forbyr Blackwell-salg til Kina, ventes å bli lov rundt 01.01.",
+   "why": "Ned 0,8 % i åpningen 31.12 etter $136,67 30.12 (−2,46 %); verdien er under $3 300 mrd. Brikkeloven med Blackwell-forbud mot Kina ventes rundt 01.01.",
    "event": "Brikkeloven trer i kraft ca. 01.01",
    "src": [
     {
-     "t": "FinanceFeeds 31.12",
-     "u": "https://financefeeds.com/nvidia-nvda-stock-147-thursday-huang-senate-hearing-day-bull-160-bear-145/"
+     "t": "Invezz 31.12",
+     "u": "https://invezz.com/sg/news/2026/12/31/dow-jones-opens-232-pts-lower-as-oil-surges-in-final-session-of-2026/"
     },
     {
-     "t": "Yahoo Finance 31.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+     "t": "FinanceFeeds 31.12",
+     "u": "https://financefeeds.com/nvidia-nvda-stock-147-thursday-huang-senate-hearing-day-bull-160-bear-145/"
     }
    ]
   }
