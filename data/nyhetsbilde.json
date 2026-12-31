@@ -1,5 +1,5 @@
 {
- "updated": "31.12.2026 kl. 16:41",
+ "updated": "31.12.2026 kl. 17:45",
  "note": "Bakteppe 31.12: Wall Street åpnet svakere siste handelsdag (S&P 500 −0,3 %, Nasdaq −0,4 % tidlig), mens amerikansk råolje steg 5,6 % til $80,66 og Brent 5,8 % til $89,21 på ny Iran-uro. Fed-referatet peker mot flere hevinger, og rentene steg.",
  "items": [
   {
@@ -383,16 +383,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Avslutter 2026 som USAs fjerde mest verdifulle selskap, ca. $1,2 billioner lavere enn ved årsstart. Ned 2,9 % 30.12 i bred brikkesvakhet etter Fed-referatet.",
-   "event": "Brikkeloven trer i kraft etter 01.01",
+   "why": "Stengte på $136,67 30.12 (−2,46 %) og $134,64 før åpning 31.12. Brikkeloven, som blant annet forbyr Blackwell-salg til Kina, ventes å bli lov rundt 01.01.",
+   "event": "Brikkeloven trer i kraft ca. 01.01",
    "src": [
+    {
+     "t": "FinanceFeeds 31.12",
+     "u": "https://financefeeds.com/nvidia-nvda-stock-147-thursday-huang-senate-hearing-day-bull-160-bear-145/"
+    },
     {
      "t": "Yahoo Finance 31.12",
      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
-    },
-    {
-     "t": "Bloomberg/Swissinfo 30.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     }
    ]
   }
