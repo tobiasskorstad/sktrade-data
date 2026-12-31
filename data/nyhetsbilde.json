@@ -1,18 +1,22 @@
 {
- "updated": "30.12.2026 kl. 21:41",
- "note": "Bakteppe 30.12: Fed-referatet viste at nesten alle ser behov for flere rentehevinger, og et par ville heve 0,5 prosentpoeng i desember. Kl. 20.55 norsk tid var S&P 500 ned 1,1 %, tiårsrenten 5,06 %, dollaren på 21-månederstopp og WTI-oljen ned 3,3 %.",
+ "updated": "31.12.2026 kl. 15:42",
+ "note": "Bakteppe 31.12: Fed-referatet peker mot flere hevinger etter hevingen til 4,00–4,25 %, og markedet priser ca. 85 % sjanse for heving i januar. Oljen steg ca. 5 % før åpning på NYT-rapport om mulige nye angrep på Iran; tiårsrenten 5,06 % og S&P 500-futures ned ca. 0,5 %.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "ned",
-   "why": "Spotgull ned 0,6 % 30.12 til laveste på rundt 16 måneder, etter Fed-referatet som pekte mot flere hevinger. Dollaren på 21-månederstopp presser.",
-   "event": "–",
+   "dir": "blandet",
+   "why": "Spotgull rundt $3 558 kl. 09.50 norsk tid 31.12 etter månedsbunn nær $3 525. Gull-ETF-en GLD opp ca. 1 % før åpning da Iran-uro løftet oljen.",
+   "event": "Fed-møte januar",
    "src": [
     {
-     "t": "Bloomberg/Swissinfo 30.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
+     "t": "FinScans 31.12",
+     "u": "https://finscans.com/news/2026/12/31/gold-slips-below-3550-as-fed-minutes-signal-further-rate"
+    },
+    {
+     "t": "Yahoo Finance 31.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
     }
    ]
   },
@@ -20,17 +24,17 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Rundt $48 338 sent 30.12, opp 0,5 %, og tålte Fed-referatet. Ned ca. 18 % i desember; spot-ETF-ene tapte netto $12,6 mill. 29.12.",
+   "dir": "opp",
+   "why": "$50 871 kl. 14.45 norsk tid 31.12, opp 4,5 % på døgnet etter shortskvis (ca. $425 mill. likvidert). Spot-ETF-ene fikk inn netto $53,2 mill. 30.12; ned ca. 42 % i 2026.",
    "event": "–",
    "src": [
     {
-     "t": "Bloomberg/Swissinfo 30.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
+     "t": "Crypto Times 31.12",
+     "u": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/"
     },
     {
-     "t": "Investing.com 30.12",
-     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
+     "t": "CryptoTicker 31.12",
+     "u": "https://cryptoticker.io/en/crypto-market-december-31-2026"
     }
    ]
   },
@@ -38,17 +42,17 @@
    "nm": "Ethereum",
    "name": "Ethereum",
    "grp": "core",
-   "dir": "blandet",
-   "why": "$1 572 kl. 11.31 norsk tid 30.12, opp 1,5 % på døgnet. Oppgradering av konsensuslaget som stanser automatisk slashing er satt til 07.01.",
+   "dir": "opp",
+   "why": "$1 637 kl. 14.45 norsk tid 31.12, opp 3,8 % og høyeste siden 03.12. ETH-ETF-ene fikk inn netto $22 mill. 30.12.",
    "event": "Konsensusoppgradering 07.01",
    "src": [
     {
-     "t": "Investing.com 30.12",
-     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
+     "t": "Crypto Times 31.12",
+     "u": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/"
     },
     {
-     "t": "KuCoin 30.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+     "t": "CoinDesk 31.12",
+     "u": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
     }
    ]
   },
@@ -57,16 +61,16 @@
    "name": "Solana",
    "grp": "core",
    "dir": "blandet",
-   "why": "$61,21 kl. 11.31 norsk tid 30.12, opp 1,3 % på døgnet. Ukentlig DEX-volum steg ca. 10 % til $7,54 mrd.",
+   "why": "Rundt $61–62 tidlig 31.12, opp ca. 3,5 % på døgnet. Coinbase knyttet et hack på $87,5 mill. til en feil i Solana-innskudd.",
    "event": "Kvantesikring feb. 2027",
    "src": [
     {
-     "t": "Investing.com 30.12",
-     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
+     "t": "CryptoTicker 31.12",
+     "u": "https://cryptoticker.io/en/crypto-market-december-31-2026"
     },
     {
-     "t": "crypto.news 29.12",
-     "u": "https://crypto.news/solana-price-weekly-outlook-december-29-2026"
+     "t": "CoinDesk 31.12",
+     "u": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
     }
    ]
   },
@@ -75,12 +79,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "$0,7552 kl. 11.31 norsk tid 30.12, ned 0,1 % på døgnet, etter svakere utvikling enn BTC og ETH 29.12.",
-   "event": "Mulig XRPL-oppdatering 31.12",
+   "why": "Rundt $0,77 kl. 05 norsk tid 31.12, opp knapt 3 % på døgnet. Ripples månedlige escrow-frigivelse kommer 01.01.",
+   "event": "Escrow-frigivelse 01.01",
    "src": [
     {
-     "t": "Investing.com 30.12",
-     "u": "https://in.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5775728"
+     "t": "CryptoTicker 31.12",
+     "u": "https://cryptoticker.io/en/crypto-market-december-31-2026"
     }
    ]
   },
@@ -121,12 +125,12 @@
    "name": "Zcash",
    "grp": "top",
    "dir": "opp",
-   "why": "Rundt $932 ved midnatt UTC 30.12, opp 14 % på døgnet. Zakura la fram kvantesikringsforslaget Hinoki for NU9; ZEC-ETF-ene fikk inn $17,9 mill. på én dag.",
+   "why": "Nær $1 000 kl. 05.12 norsk tid 31.12, opp ca. 2 % etter 12 % hopp 30.12. Personvernmynter leder oppgangen.",
    "event": "–",
    "src": [
     {
-     "t": "KuCoin 30.12",
-     "u": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-30-2026"
+     "t": "CoinDesk 31.12",
+     "u": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
     }
    ]
   },
@@ -135,16 +139,12 @@
    "name": "Hyperliquid",
    "grp": "top",
    "dir": "opp",
-   "why": "Rundt $66 21.12, mindre fall enn de andre store myntene. Kvantesikre signaturer kom på testnettet 20.12, uten dato for hovednettet. HYPE-ETF-ene fikk inn $9,8 mill. forrige uke.",
+   "why": "$70,94 og opp 8,4 % i CoinDesks kursliste 31.12, blant de sterkeste store myntene. Kvantesikre signaturer på testnett siden 20.12.",
    "event": "Regulatorisk godkjenning av ICE-avtalen (ingen dato)",
    "src": [
     {
-     "t": "The Coin Republic 21.12",
-     "u": "https://www.thecoinrepublic.com/2026/12/21/hyperliquid-price-eyes-70-as-quantum-security-upgrade-advances/"
-    },
-    {
-     "t": "Bitcoin.com News (ETF) 21.12",
-     "u": "https://news.bitcoin.com/market-updates/bitcoin-etfs-lose-902m-as-ether-ends-11-week-losing-streak/"
+     "t": "CoinDesk 31.12",
+     "u": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
     }
    ]
   },
@@ -350,13 +350,13 @@
    "nm": "Microsoft",
    "name": "Microsoft",
    "grp": "stk",
-   "dir": "opp",
-   "why": "Opp 1,4 % til $466,63 24.12 i en kort julaftenhandel, båret av brikkeaksjer og forlenget handelsvåpenhvile med Kina. Siste kvartalstall 28.10 ga $4,89 per aksje.",
+   "dir": "blandet",
+   "why": "Stengte på $462,17 30.12, opp 0,07 %, uten egen nyhet. AI-sjef Mustafa Suleyman la ut 15 spådommer for 2027.",
    "event": "Kvartalstall 27.01",
    "src": [
     {
-     "t": "Kalkine 24.12",
-     "u": "https://kalkine.ca/news/technology/microsoft-nasdaqmsft-rises-14-to-46663-on-chip-strength-and-the-extended-us-china-truce"
+     "t": "Gotrade 31.12",
+     "u": "https://www.heygotrade.com/en/news/microsoft-msft-stock-news-december-31-2026/"
     }
    ]
   },
@@ -364,13 +364,13 @@
    "nm": "Tesla",
    "name": "Tesla",
    "grp": "stk",
-   "dir": "ned",
-   "why": "Lite endret 30.12, men på vei mot første årlige fall siden 2022 etter at SpaceX-fusjonen falt bort. NHTSA utvidet 29.12 dørhåndtak-granskingen til ca. 3,7 mill. biler.",
-   "event": "Leveransetall ca. 02.01",
+   "dir": "blandet",
+   "why": "Analytikere venter 481 925 leveranser i 4. kvartal, som vil bryte to års fall. Aksjen er på vei mot første årlige fall siden 2022; NHTSA-granskingen omfatter ca. 3,7 mill. biler.",
+   "event": "Leveransetall tidlig januar",
    "src": [
     {
-     "t": "Bloomberg/Swissinfo 30.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
+     "t": "GuruFocus 31.12",
+     "u": "https://www.gurufocus.com/news/9276724/tsla-tesla-q4-deliveries-seen-at-481925-vehicles"
     },
     {
      "t": "Invezz 29.12",
@@ -383,16 +383,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 2,9 % 30.12 i bred brikkesvakhet etter Fed-referatet. Rapport om at Broadcom, ikke Nvidia, finansierer Oracles brikkekjøp på $15,7 mrd.",
+   "why": "Avslutter 2026 som USAs fjerde mest verdifulle selskap, ca. $1,2 billioner lavere enn ved årsstart. Ned 2,9 % 30.12 i bred brikkesvakhet etter Fed-referatet.",
    "event": "Brikkeloven trer i kraft etter 01.01",
    "src": [
     {
-     "t": "Bloomberg/Swissinfo 30.12",
-     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
+     "t": "Yahoo Finance 31.12",
+     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
     },
     {
-     "t": "Yahoo Finance 30.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+     "t": "Bloomberg/Swissinfo 30.12",
+     "u": "https://www.swissinfo.ch/eng/stocks-fall-as-fed-minutes-show-support-for-hikes:-markets-wrap/92612489"
     }
    ]
   }
