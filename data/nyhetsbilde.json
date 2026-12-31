@@ -1,22 +1,22 @@
 {
- "updated": "31.12.2026 kl. 18:45",
- "note": "Bakteppe 31.12: S&P 500 lå ned ca. 1 % til 7 260 utover siste handelsdag, fjerde fall på rad, men er opp drøyt 6 % i 2026. Olje steg ca. 6 % på meldinger om mulige nye angrep på Iran. Fed-referatet peker mot flere hevinger.",
+ "updated": "31.12.2026 kl. 19:40",
+ "note": "Bakteppe 31.12: S&P 500 ned 1,1 % og Nasdaq ned 1,4 % siste handelsdag i 2026, fjerde fall på rad. Brent opp nesten 6 % på meldinger om mulige nye angrep på Iran, og tiårsrenten steg 10 punkter til 5,18 %.",
  "items": [
   {
    "nm": "Gull (XAU)",
    "name": "Gull",
    "grp": "core",
-   "dir": "blandet",
-   "why": "Spotgull rundt $3 558 kl. 09.50 norsk tid 31.12 etter månedsbunn nær $3 525. Gull-ETF-en GLD opp ca. 1 % før åpning da Iran-uro løftet oljen.",
+   "dir": "opp",
+   "why": "Spotgull $3 580,70 midt på dagen i New York 31.12, opp 1,6 %, da Iran-uro løftet oljen nær 6 %. Fed-referatet peker likevel mot flere hevinger.",
    "event": "Fed-møte januar",
    "src": [
     {
-     "t": "FinScans 31.12",
-     "u": "https://finscans.com/news/2026/12/31/gold-slips-below-3550-as-fed-minutes-signal-further-rate"
+     "t": "Eurasia Business News 31.12",
+     "u": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-dow-sp-500-and-nasdaq-fall-on-new-years-eve-as-iran-strike-fears-lift-oil/"
     },
     {
-     "t": "Yahoo Finance 31.12",
-     "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+     "t": "FinScans 31.12",
+     "u": "https://finscans.com/news/2026/12/31/gold-slips-below-3550-as-fed-minutes-signal-further-rate"
     }
    ]
   },
