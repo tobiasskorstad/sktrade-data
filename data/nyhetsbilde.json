@@ -1,6 +1,6 @@
 {
- "updated": "31.12.2026 kl. 21:36",
- "note": "Bakteppe 31.12: S&P 500 ned 1,1 % og Nasdaq ned 1,4 % siste handelsdag i 2026, fjerde fall på rad. Brent opp nesten 6 % på meldinger om mulige nye angrep på Iran, og tiårsrenten steg 10 punkter til 5,18 %.",
+ "updated": "01.01.2027 kl. 15:40",
+ "note": "Nyttårsdag 01.01: New York-børsen er stengt og åpner igjen mandag 04.01. 2026 endte med fire fall på rad for S&P 500, tiårsrente på 5,18 % og Iran-uro i oljen. Den nye brikkeloven med forbud mot Blackwell-salg til Kina trer i kraft rundt 01.01.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -79,12 +79,16 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,77 kl. 05 norsk tid 31.12, opp knapt 3 % på døgnet. Ripples månedlige escrow-frigivelse kommer 01.01.",
-   "event": "Escrow-frigivelse 01.01",
+   "why": "Rundt $0,77 31.12. 1 mrd. XRP blir tilgjengelig fra escrow 01.01; i 2026 la Ripple om lag 70 % av frigitt XRP tilbake i escrow.",
+   "event": "–",
    "src": [
     {
      "t": "CryptoTicker 31.12",
      "u": "https://cryptoticker.io/en/crypto-market-december-31-2026"
+    },
+    {
+     "t": "Coinpaper 22.12",
+     "u": "https://coinpaper.com/41043/ripple-s-xrp-escrow-what-happens-to-30-8-billion-locked-xrp-in-2027"
     }
    ]
   },
@@ -298,7 +302,7 @@
    "grp": "top",
    "dir": "blandet",
    "why": "Tokenopplåsing på ca. 0,31 % av sirkulerende mengde (om lag $7,4 mill.) 01.01. Stablecoins på Sui økte $56,9 mill. til $583,7 mill. uka til 20.12.",
-   "event": "Tokenopplåsing 01.01",
+   "event": "–",
    "src": [
     {
      "t": "KuCoin 30.12",
@@ -365,12 +369,12 @@
    "name": "Tesla",
    "grp": "stk",
    "dir": "blandet",
-   "why": "Analytikere venter 481 925 leveranser i 4. kvartal, som vil bryte to års fall. Aksjen er på vei mot første årlige fall siden 2022; NHTSA-granskingen omfatter ca. 3,7 mill. biler.",
+   "why": "Tesla-innsamlet konsensus (28 analytikere) er 481 871 leveranser i 4. kvartal, median 484 831. Aksjen går mot første årlige fall siden 2022.",
    "event": "Leveransetall tidlig januar",
    "src": [
     {
-     "t": "GuruFocus 31.12",
-     "u": "https://www.gurufocus.com/news/9276724/tsla-tesla-q4-deliveries-seen-at-481925-vehicles"
+     "t": "The EV Report 30.12",
+     "u": "https://theevreport.com/tesla-q4-2026-delivery-consensus"
     },
     {
      "t": "Invezz 29.12",
@@ -383,16 +387,16 @@
    "name": "Nvidia",
    "grp": "stk",
    "dir": "ned",
-   "why": "Ned 0,8 % i åpningen 31.12 etter $136,67 30.12 (−2,46 %); verdien er under $3 300 mrd. Brikkeloven med Blackwell-forbud mot Kina ventes rundt 01.01.",
-   "event": "Brikkeloven trer i kraft ca. 01.01",
+   "why": "Eksportloven trer i kraft rundt 01.01–02.01: alle lisenser for Blackwell-brikker til Kina nektes, H200 kan selges med tak på 50 %. Aksjen endte 30.12 på $136,67.",
+   "event": "Commerce-regler for skytilgang ca. 02.03",
    "src": [
+    {
+     "t": "Tech Times 29.12",
+     "u": "https://www.techtimes.com/articles/333108/20261229/trump-will-let-nvidia-blackwell-china-chip-ban-become-law-cloud-tracking-rules-wait.htm"
+    },
     {
      "t": "Invezz 31.12",
      "u": "https://invezz.com/sg/news/2026/12/31/dow-jones-opens-232-pts-lower-as-oil-surges-in-final-session-of-2026/"
-    },
-    {
-     "t": "FinanceFeeds 31.12",
-     "u": "https://financefeeds.com/nvidia-nvda-stock-147-thursday-huang-senate-hearing-day-bull-160-bear-145/"
     }
    ]
   }
