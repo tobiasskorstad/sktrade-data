@@ -1,6 +1,6 @@
 {
- "updated": "01.01.2027 kl. 18:36",
- "note": "Nyttårsdag 01.01: New York-børsen er stengt og åpner igjen mandag 04.01. 2026 endte med fire fall på rad for S&P 500, tiårsrente på 5,18 % og Iran-uro i oljen. Den nye brikkeloven med forbud mot Blackwell-salg til Kina trer i kraft rundt 01.01.",
+ "updated": "01.01.2027 kl. 19:35",
+ "note": "Nyttårsdag 01.01: New York-børsen er stengt og åpner igjen mandag 04.01. Bitcoin falt tilbake under $50 000 da Iran-uro sendte Brent opp 7,1 % til $90,33; tiårsrenten endte 2026 nær 5,2 %. Brikkeloven med forbud mot Blackwell-salg til Kina trer i kraft rundt 01.01.",
  "items": [
   {
    "nm": "Gull (XAU)",
@@ -24,17 +24,17 @@
    "nm": "Bitcoin",
    "name": "Bitcoin",
    "grp": "core",
-   "dir": "opp",
-   "why": "$50 871 kl. 14.45 norsk tid 31.12, opp 4,5 % på døgnet etter shortskvis (ca. $425 mill. likvidert). Spot-ETF-ene fikk inn netto $53,2 mill. 30.12; ned ca. 42 % i 2026.",
+   "dir": "ned",
+   "why": "$49 110 kl. 06.51 norsk tid 01.01, ned 4,0 % på døgnet etter toppen på $51 365. Long-likvidasjoner på $90 mill.; Iran-uro og Brent opp 7,1 % til $90,33.",
    "event": "–",
    "src": [
     {
-     "t": "Crypto Times 31.12",
-     "u": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/"
+     "t": "crypto.news 01.01",
+     "u": "https://crypto.news/why-bitcoin-price-down-today-january-1/"
     },
     {
-     "t": "CryptoTicker 31.12",
-     "u": "https://cryptoticker.io/en/crypto-market-december-31-2026"
+     "t": "Business Upturn 01.01",
+     "u": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-ring-in-2027-with-cautious-gains-on-new-years-morning/"
     }
    ]
   },
@@ -43,12 +43,12 @@
    "name": "Ethereum",
    "grp": "core",
    "dir": "opp",
-   "why": "$1 637 kl. 14.45 norsk tid 31.12, opp 3,8 % og høyeste siden 03.12. ETH-ETF-ene fikk inn netto $22 mill. 30.12.",
+   "why": "Rundt $1 612 01.01, ned ca. 1 % på døgnet etter oppgangen 31.12. ETH-ETF-ene fikk inn netto $22 mill. 30.12.",
    "event": "Konsensusoppgradering 07.01",
    "src": [
     {
-     "t": "Crypto Times 31.12",
-     "u": "https://www.cryptotimes.io/2026/12/31/crypto-market-surges-3-4-to-1-92t-as-bitcoin-ether-post-gains/"
+     "t": "Business Upturn 01.01",
+     "u": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-ring-in-2027-with-cautious-gains-on-new-years-morning/"
     },
     {
      "t": "CoinDesk 31.12",
@@ -79,12 +79,12 @@
    "name": "XRP",
    "grp": "core",
    "dir": "blandet",
-   "why": "Rundt $0,77 31.12. 1 mrd. XRP blir tilgjengelig fra escrow 01.01; i 2026 la Ripple om lag 70 % av frigitt XRP tilbake i escrow.",
+   "why": "Rundt $0,75 01.01. 1 mrd. XRP ble tilgjengelig fra escrow 01.01; i 2026 la Ripple om lag 70 % av frigitt XRP tilbake i escrow.",
    "event": "–",
    "src": [
     {
-     "t": "CryptoTicker 31.12",
-     "u": "https://cryptoticker.io/en/crypto-market-december-31-2026"
+     "t": "Business Upturn 01.01",
+     "u": "https://businessupturn.com/usa/money/cryptocurrency/crypto-markets-ring-in-2027-with-cautious-gains-on-new-years-morning/"
     },
     {
      "t": "Coinpaper 22.12",
