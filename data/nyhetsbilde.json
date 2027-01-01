@@ -1,5 +1,5 @@
 {
- "updated": "01.01.2027 kl. 17:36",
+ "updated": "01.01.2027 kl. 18:36",
  "note": "Nyttårsdag 01.01: New York-børsen er stengt og åpner igjen mandag 04.01. 2026 endte med fire fall på rad for S&P 500, tiårsrente på 5,18 % og Iran-uro i oljen. Den nye brikkeloven med forbud mot Blackwell-salg til Kina trer i kraft rundt 01.01.",
  "items": [
   {
@@ -370,15 +370,15 @@
    "grp": "stk",
    "dir": "blandet",
    "why": "Tesla-innsamlet konsensus (28 analytikere) er 481 871 leveranser i 4. kvartal, median 484 831. Aksjen går mot første årlige fall siden 2022.",
-   "event": "Leveransetall tidlig januar",
+   "event": "Leveransetall for 4. kv. ventet 02.01 (ev. 04.01)",
    "src": [
     {
      "t": "The EV Report 30.12",
      "u": "https://theevreport.com/tesla-q4-2026-delivery-consensus"
     },
     {
-     "t": "Invezz 29.12",
-     "u": "https://invezz.com/news/2026/12/29/tesla-stock-steadies-even-as-nhtsa-expands-probe/"
+     "t": "Admiral Markets 23.12",
+     "u": "https://admiralmarkets.com/analytics/traders-blog/tesla-q4-2026-deliveries"
     }
    ]
   },
