@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:52+00:00",
+ "updated": "2027-01-02T08:20+00:00",
  "failed": [],
  "markets": [
   {
@@ -99,8 +99,8 @@
    "tv": "FX:EURUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20819,
-   "n": 4929
+   "last": 20818,
+   "n": 4928
   },
   {
    "key": "JPY",
@@ -109,8 +109,8 @@
    "tv": "FX_IDC:JPYUSD",
    "src": "Yahoo",
    "first": 13879,
-   "last": 20819,
-   "n": 4929
+   "last": 20818,
+   "n": 4928
   },
   {
    "key": "GOOGL",
